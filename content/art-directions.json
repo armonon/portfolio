@@ -639,5 +639,253 @@
     ],
     "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M50 150H850\" stroke=\"currentColor\" opacity=\".2\"/><path d=\"M50 150.00 L58 155.25 L66 160.46 L74 165.62 L82 170.69 L90 175.64 L98 180.45 L106 185.08 L114 189.52 L122 193.74 L130 197.71 L138 201.42 L146 204.83 L154 207.94 L162 210.72 L170 213.16 L178 215.24 L186 216.96 L194 218.30 L202 219.26 L210 219.82 L218 220.00 L226 219.78 L234 219.17 L242 218.17 L250 216.79 L258 215.03 L266 212.90 L274 210.42 L282 207.61 L290 204.47 L298 201.02 L306 197.28 L314 193.28 L322 189.04 L330 184.57 L338 179.92 L346 175.09 L354 170.12 L362 165.04 L370 159.88 L378 154.66 L386 149.41 L394 144.17 L402 138.96 L410 133.81 L418 128.75 L426 123.81 L434 119.02 L442 114.41 L450 109.99 L458 105.80 L466 101.86 L474 98.18 L482 94.80 L490 91.73 L498 88.99 L506 86.59 L514 84.55 L522 82.87 L530 81.57 L538 80.66 L546 80.14 L554 80.01 L562 80.27 L570 80.92 L578 81.97 L586 83.39 L594 85.19 L602 87.36 L610 89.87 L618 92.73 L626 95.91 L634 99.39 L642 103.15 L650 107.18 L658 111.45 L666 115.94 L674 120.62 L682 125.46 L690 130.44 L698 135.53 L706 140.70 L714 145.93 L722 151.18 L730 156.42 L738 161.62 L746 166.76 L754 171.81 L762 176.73 L770 181.50 L778 186.10 L786 190.49 L794 194.66 L802 198.57 L810 202.21 L818 205.56 L826 208.59 L834 211.30 L842 213.66 L850 215.66\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/></svg>",
     "css": ".opening{padding-top:120px}.opening h1{font-size:clamp(72px,10vw,144px);max-width:17ch}.purpose-visual{border:0;background:#15313a;border-radius:120px}.story-spreads h3{font-size:38px}.release-section{background:#1c3942}"
+  },
+  {
+    "slug": "entropy",
+    "title": "Hold a moment.\nScatter its edges.",
+    "layout": "grain-observatory",
+    "motif": "custom",
+    "story": "spreads",
+    "bg": "#161d2a",
+    "ink": "#f1f2ff",
+    "accent": "#c0cff8",
+    "theme": "The granular observatory",
+    "deck": "Live capture, granular freeze and a separate spectral path. A native engine for exploring the fragments within a sound.",
+    "heads": [
+      "Capture a moving window",
+      "Take another route through the spectrum",
+      "Keep variation close"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 320\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><circle cx=\"80\" cy=\"45\" r=\"1\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"193\" cy=\"112\" r=\"2\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"306\" cy=\"179\" r=\"3\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"419\" cy=\"246\" r=\"4\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"532\" cy=\"83\" r=\"1\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"645\" cy=\"150\" r=\"2\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"758\" cy=\"217\" r=\"3\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"131\" cy=\"54\" r=\"4\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"244\" cy=\"121\" r=\"1\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"357\" cy=\"188\" r=\"2\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"470\" cy=\"255\" r=\"3\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"583\" cy=\"92\" r=\"4\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"696\" cy=\"159\" r=\"1\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"809\" cy=\"226\" r=\"2\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"182\" cy=\"63\" r=\"3\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"295\" cy=\"130\" r=\"4\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"408\" cy=\"197\" r=\"1\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"521\" cy=\"264\" r=\"2\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"634\" cy=\"101\" r=\"3\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"747\" cy=\"168\" r=\"4\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"120\" cy=\"235\" r=\"1\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"233\" cy=\"72\" r=\"2\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"346\" cy=\"139\" r=\"3\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"459\" cy=\"206\" r=\"4\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"572\" cy=\"273\" r=\"1\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"685\" cy=\"110\" r=\"2\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"798\" cy=\"177\" r=\"3\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"171\" cy=\"244\" r=\"4\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"284\" cy=\"81\" r=\"1\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"397\" cy=\"148\" r=\"2\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"510\" cy=\"215\" r=\"3\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"623\" cy=\"52\" r=\"4\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"736\" cy=\"119\" r=\"1\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"109\" cy=\"186\" r=\"2\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"222\" cy=\"253\" r=\"3\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"335\" cy=\"90\" r=\"4\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"448\" cy=\"157\" r=\"1\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"561\" cy=\"224\" r=\"2\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"674\" cy=\"61\" r=\"3\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"787\" cy=\"128\" r=\"4\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"160\" cy=\"195\" r=\"1\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"273\" cy=\"262\" r=\"2\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"386\" cy=\"99\" r=\"3\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"499\" cy=\"166\" r=\"4\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"612\" cy=\"233\" r=\"1\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"725\" cy=\"70\" r=\"2\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"98\" cy=\"137\" r=\"3\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"211\" cy=\"204\" r=\"4\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"324\" cy=\"271\" r=\"1\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"437\" cy=\"108\" r=\"2\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"550\" cy=\"175\" r=\"3\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"663\" cy=\"242\" r=\"4\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"776\" cy=\"79\" r=\"1\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"149\" cy=\"146\" r=\"2\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"262\" cy=\"213\" r=\"3\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"375\" cy=\"50\" r=\"4\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"488\" cy=\"117\" r=\"1\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"601\" cy=\"184\" r=\"2\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"714\" cy=\"251\" r=\"3\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"87\" cy=\"88\" r=\"4\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"200\" cy=\"155\" r=\"1\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"313\" cy=\"222\" r=\"2\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"426\" cy=\"59\" r=\"3\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"539\" cy=\"126\" r=\"4\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"652\" cy=\"193\" r=\"1\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"765\" cy=\"260\" r=\"2\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"138\" cy=\"97\" r=\"3\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"251\" cy=\"164\" r=\"4\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"364\" cy=\"231\" r=\"1\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"477\" cy=\"68\" r=\"2\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"590\" cy=\"135\" r=\"3\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"703\" cy=\"202\" r=\"4\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"816\" cy=\"269\" r=\"1\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"189\" cy=\"106\" r=\"2\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"302\" cy=\"173\" r=\"3\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"415\" cy=\"240\" r=\"4\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"528\" cy=\"77\" r=\"1\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"641\" cy=\"144\" r=\"2\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"754\" cy=\"211\" r=\"3\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"127\" cy=\"48\" r=\"4\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"240\" cy=\"115\" r=\"1\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"353\" cy=\"182\" r=\"2\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"466\" cy=\"249\" r=\"3\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"579\" cy=\"86\" r=\"4\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"692\" cy=\"153\" r=\"1\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"805\" cy=\"220\" r=\"2\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"178\" cy=\"57\" r=\"3\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"291\" cy=\"124\" r=\"4\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"404\" cy=\"191\" r=\"1\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"517\" cy=\"258\" r=\"2\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"630\" cy=\"95\" r=\"3\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"743\" cy=\"162\" r=\"4\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"116\" cy=\"229\" r=\"1\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"229\" cy=\"66\" r=\"2\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"342\" cy=\"133\" r=\"3\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"455\" cy=\"200\" r=\"4\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"568\" cy=\"267\" r=\"1\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"681\" cy=\"104\" r=\"2\" fill=\"currentColor\" opacity=\"0.8\"/><circle cx=\"794\" cy=\"171\" r=\"3\" fill=\"currentColor\" opacity=\"0.2\"/><circle cx=\"167\" cy=\"238\" r=\"4\" fill=\"currentColor\" opacity=\"0.30000000000000004\"/><circle cx=\"280\" cy=\"75\" r=\"1\" fill=\"currentColor\" opacity=\"0.4\"/><circle cx=\"393\" cy=\"142\" r=\"2\" fill=\"currentColor\" opacity=\"0.5\"/><circle cx=\"506\" cy=\"209\" r=\"3\" fill=\"currentColor\" opacity=\"0.6000000000000001\"/><circle cx=\"619\" cy=\"46\" r=\"4\" fill=\"currentColor\" opacity=\"0.7\"/><circle cx=\"732\" cy=\"113\" r=\"1\" fill=\"currentColor\" opacity=\"0.8\"/><path d=\"M430 20V300\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M70 285H820\" stroke=\"currentColor\" opacity=\".25\"/></svg>",
+    "css": ".opening{padding-top:120px}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(65px,9vw,130px);max-width:16ch}.purpose-visual{background:radial-gradient(ellipse at 50% 50%,#293853,transparent 70%);border:0;padding:55px}.story-spreads{grid-template-columns:repeat(3,1fr);gap:35px}.story-spreads .feature:nth-child(even){margin-top:55px}.story-spreads h3{font-family:Georgia,serif;font-size:35px}.release-section{background:#283044}"
+  },
+  {
+    "slug": "mk-ultra",
+    "title": "Four layers.\nA shifting atmosphere.",
+    "layout": "atmosphere-console",
+    "motif": "custom",
+    "story": "chapters",
+    "bg": "#211c2c",
+    "ink": "#f8edf4",
+    "accent": "#e5b8d2",
+    "theme": "The atmosphere console",
+    "deck": "A playable Web Audio experiment in foundation, texture, events and space. Capture scenes, then move between them.",
+    "heads": [
+      "Build the atmosphere in layers",
+      "Keep four scenes in reach",
+      "Begin with an explicit play action"
+    ],
+    "visual_html": "<div class=\"atmosphere-fields\"><span>Foundation</span><span>Texture</span><span>Events</span><span>Space</span></div>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening{padding-top:115px}.opening h1{font-family:Georgia,serif;font-weight:400;max-width:18ch}.purpose-visual{border:0;padding:0;background:#302439}.atmosphere-fields{display:grid;grid-template-columns:repeat(4,1fr);min-height:320px}.atmosphere-fields span{display:flex;align-items:end;padding:25px;font:12px monospace;background:radial-gradient(ellipse at 0% 0%,#85566e,transparent 75%)}.atmosphere-fields span:nth-child(2){background:repeating-linear-gradient(125deg,#a6748544 0 1px,transparent 2px 15px)}.atmosphere-fields span:nth-child(3){background:radial-gradient(circle at 30% 35%,#cea0a8 0 2%,transparent 3%),radial-gradient(circle at 65% 65%,#cea0a8 0 1%,transparent 2%)}.atmosphere-fields span:nth-child(4){background:radial-gradient(ellipse at bottom,#7b6975,transparent 75%)}.purpose-visual figcaption{padding:20px}.story-chapters h3{font-family:Georgia,serif;font-size:35px}@media(max-width:600px){.atmosphere-fields{grid-template-columns:1fr 1fr;min-height:300px}.atmosphere-fields span{padding:18px}}"
+  },
+  {
+    "slug": "poly",
+    "title": "A note editor.\nAn interaction study.",
+    "layout": "piano-roll-study",
+    "motif": "custom",
+    "story": "columns",
+    "bg": "#eeecf4",
+    "ink": "#363048",
+    "accent": "#63518b",
+    "theme": "The simulated note editor",
+    "deck": "Edit synthetic notes. Compare independent A/B banks. Explore the interaction before there is audio processing.",
+    "heads": [
+      "Edit a simulated phrase",
+      "Compare two independent banks",
+      "Keep the session local"
+    ],
+    "visual_html": "<span>Simulated-note interaction study</span>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening h1{font-size:clamp(65px,8.7vw,125px);max-width:17ch}.hero-wrap .media-section{padding:10px 45px 65px}.hero-wrap .media-section img{border:8px solid #2c2639;border-radius:10px;box-shadow:0 35px 70px -35px #40344d88}.story-columns h3{font-family:Georgia,serif;font-size:32px}.release-section{background:#dcd5ea}",
+    "hero_media": true
+  },
+  {
+    "slug": "precision-bass",
+    "title": "One sine.\nPrecisely rendered.",
+    "layout": "oscillator-laboratory",
+    "motif": "custom",
+    "story": "ledger",
+    "bg": "#eeeae1",
+    "ink": "#303a3c",
+    "accent": "#48646a",
+    "theme": "The oscillator laboratory",
+    "deck": "A local Python renderer for a tuned sine voice, pitch breakpoints and deterministic offline WAV output.",
+    "heads": [
+      "Set the tuning reference",
+      "Shape pitch and amplitude",
+      "Render and measure offline"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 320\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g stroke=\"currentColor\" fill=\"none\" opacity=\".16\"><path d=\"M50 30V285\"/><path d=\"M130 30V285\"/><path d=\"M210 30V285\"/><path d=\"M290 30V285\"/><path d=\"M370 30V285\"/><path d=\"M450 30V285\"/><path d=\"M530 30V285\"/><path d=\"M610 30V285\"/><path d=\"M690 30V285\"/><path d=\"M770 30V285\"/><path d=\"M850 30V285\"/><path d=\"M50 30H850\"/><path d=\"M50 81H850\"/><path d=\"M50 132H850\"/><path d=\"M50 183H850\"/><path d=\"M50 234H850\"/><path d=\"M50 285H850\"/></g><path d=\"M50 160.000 L54 165.492 L58 170.950 L62 176.341 L66 181.631 L70 186.788 L74 191.779 L78 196.575 L82 201.145 L86 205.461 L90 209.497 L94 213.228 L98 216.631 L102 219.685 L106 222.370 L110 224.672 L114 226.574 L118 228.066 L122 229.138 L126 229.784 L130 230.000 L134 229.784 L138 229.138 L142 228.066 L146 226.574 L150 224.672 L154 222.370 L158 219.685 L162 216.631 L166 213.228 L170 209.497 L174 205.461 L178 201.145 L182 196.575 L186 191.779 L190 186.788 L194 181.631 L198 176.341 L202 170.950 L206 165.492 L210 160.000 L214 154.508 L218 149.050 L222 143.659 L226 138.369 L230 133.212 L234 128.221 L238 123.425 L242 118.855 L246 114.539 L250 110.503 L254 106.772 L258 103.369 L262 100.315 L266 97.630 L270 95.328 L274 93.426 L278 91.934 L282 90.862 L286 90.216 L290 90.000 L294 90.216 L298 90.862 L302 91.934 L306 93.426 L310 95.328 L314 97.630 L318 100.315 L322 103.369 L326 106.772 L330 110.503 L334 114.539 L338 118.855 L342 123.425 L346 128.221 L350 133.212 L354 138.369 L358 143.659 L362 149.050 L366 154.508 L370 160.000 L374 165.492 L378 170.950 L382 176.341 L386 181.631 L390 186.788 L394 191.779 L398 196.575 L402 201.145 L406 205.461 L410 209.497 L414 213.228 L418 216.631 L422 219.685 L426 222.370 L430 224.672 L434 226.574 L438 228.066 L442 229.138 L446 229.784 L450 230.000 L454 229.784 L458 229.138 L462 228.066 L466 226.574 L470 224.672 L474 222.370 L478 219.685 L482 216.631 L486 213.228 L490 209.497 L494 205.461 L498 201.145 L502 196.575 L506 191.779 L510 186.788 L514 181.631 L518 176.341 L522 170.950 L526 165.492 L530 160.000 L534 154.508 L538 149.050 L542 143.659 L546 138.369 L550 133.212 L554 128.221 L558 123.425 L562 118.855 L566 114.539 L570 110.503 L574 106.772 L578 103.369 L582 100.315 L586 97.630 L590 95.328 L594 93.426 L598 91.934 L602 90.862 L606 90.216 L610 90.000 L614 90.216 L618 90.862 L622 91.934 L626 93.426 L630 95.328 L634 97.630 L638 100.315 L642 103.369 L646 106.772 L650 110.503 L654 114.539 L658 118.855 L662 123.425 L666 128.221 L670 133.212 L674 138.369 L678 143.659 L682 149.050 L686 154.508 L690 160.000 L694 165.492 L698 170.950 L702 176.341 L706 181.631 L710 186.788 L714 191.779 L718 196.575 L722 201.145 L726 205.461 L730 209.497 L734 213.228 L738 216.631 L742 219.685 L746 222.370 L750 224.672 L754 226.574 L758 228.066 L762 229.138 L766 229.784 L770 230.000 L774 229.784 L778 229.138 L782 228.066 L786 226.574 L790 224.672 L794 222.370 L798 219.685 L802 216.631 L806 213.228 L810 209.497 L814 205.461 L818 201.145 L822 196.575 L826 191.779 L830 186.788 L834 181.631 L838 176.341 L842 170.950 L846 165.492 L850 160.000\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+    "css": ".opening{padding-bottom:45px}.opening h1{font-family:monospace;font-weight:400;font-size:clamp(62px,7.8vw,112px);max-width:18ch}.purpose-visual{border:1px solid #8da0a1;background:#e0e4dd}.story-ledger h3{font-size:23px}.release-section{border-top:3px double var(--accent)}"
+  },
+  {
+    "slug": "binaural",
+    "title": "Two channels.\nIndependent offsets.",
+    "layout": "stereo-field",
+    "motif": "custom",
+    "story": "rows",
+    "bg": "#e6e8ed",
+    "ink": "#2e364b",
+    "accent": "#5a6386",
+    "theme": "The stereo listening field",
+    "deck": "A stereo track and two independently offset tones. Explore the source candidate with its current host and release limits clearly in view.",
+    "heads": [
+      "Set the center and difference",
+      "Balance track and tones",
+      "Understand the candidate boundary"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 320\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M450 25V295\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M65.0 155.000 L68.5 163.219 L72.0 171.254 L75.5 178.923 L79.0 186.055 L82.5 192.490 L86.0 198.083 L89.5 202.708 L93.0 206.262 L96.5 208.665 L100.0 209.862 L103.5 209.828 L107.0 208.562 L110.5 206.093 L114.0 202.477 L117.5 197.794 L121.0 192.150 L124.5 185.673 L128.0 178.506 L131.5 170.811 L135.0 162.762 L138.5 154.538 L142.0 146.324 L145.5 138.305 L149.0 130.661 L152.5 123.564 L156.0 117.173 L159.5 111.631 L163.0 107.063 L166.5 103.572 L170.0 101.236 L173.5 100.107 L177.0 100.211 L180.5 101.545 L184.0 104.080 L187.5 107.759 L191.0 112.498 L194.5 118.192 L198.0 124.712 L201.5 131.913 L205.0 139.632 L208.5 147.696 L212.0 155.925 L215.5 164.132 L219.0 172.135 L222.5 179.752 L226.0 186.814 L229.5 193.161 L233.0 198.652 L236.5 203.162 L240.0 206.590 L243.5 208.860 L247.0 209.920 L250.5 209.747 L254.0 208.344 L257.5 205.743 L261.0 202.003 L264.5 197.207 L268.0 191.463 L271.5 184.901 L275.0 177.667 L278.5 169.923 L282.0 161.845 L285.5 153.613 L289.0 145.412 L292.5 137.426 L296.0 129.836 L299.5 122.810 L303.0 116.507 L306.5 111.069 L310.0 106.617 L313.5 103.252 L317.0 101.049 L320.5 100.057 L324.0 100.300 L327.5 101.771 L331.0 104.437 L334.5 108.239 L338.0 113.091 L341.5 118.884 L345.0 125.488 L348.5 132.756 L352.0 140.522 L355.5 148.614 L359.0 156.849 L362.5 165.043 L366.0 173.011 L369.5 180.575 L373.0 187.564 L376.5 193.822 L380.0 199.208\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M515.0 198.083 L518.5 202.708 L522.0 206.262 L525.5 208.665 L529.0 209.862 L532.5 209.828 L536.0 208.562 L539.5 206.093 L543.0 202.477 L546.5 197.794 L550.0 192.150 L553.5 185.673 L557.0 178.506 L560.5 170.811 L564.0 162.762 L567.5 154.538 L571.0 146.324 L574.5 138.305 L578.0 130.661 L581.5 123.564 L585.0 117.173 L588.5 111.631 L592.0 107.063 L595.5 103.572 L599.0 101.236 L602.5 100.107 L606.0 100.211 L609.5 101.545 L613.0 104.080 L616.5 107.759 L620.0 112.498 L623.5 118.192 L627.0 124.712 L630.5 131.913 L634.0 139.632 L637.5 147.696 L641.0 155.925 L644.5 164.132 L648.0 172.135 L651.5 179.752 L655.0 186.814 L658.5 193.161 L662.0 198.652 L665.5 203.162 L669.0 206.590 L672.5 208.860 L676.0 209.920 L679.5 209.747 L683.0 208.344 L686.5 205.743 L690.0 202.003 L693.5 197.207 L697.0 191.463 L700.5 184.901 L704.0 177.667 L707.5 169.923 L711.0 161.845 L714.5 153.613 L718.0 145.412 L721.5 137.426 L725.0 129.836 L728.5 122.810 L732.0 116.507 L735.5 111.069 L739.0 106.617 L742.5 103.252 L746.0 101.049 L749.5 100.057 L753.0 100.300 L756.5 101.771 L760.0 104.437 L763.5 108.239 L767.0 113.091 L770.5 118.884 L774.0 125.488 L777.5 132.756 L781.0 140.522 L784.5 148.614 L788.0 156.849 L791.5 165.043 L795.0 173.011 L798.5 180.575 L802.0 187.564 L805.5 193.822 L809.0 199.208 L812.5 203.601 L816.0 206.903 L819.5 209.039 L823.0 209.962 L826.5 209.650 L830.0 208.111\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g fill=\"currentColor\" font-family=\"monospace\" font-size=\"22\"><text x=\"65\" y=\"55\">L</text><text x=\"515\" y=\"55\">R</text></g></svg>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening h1{font-family:Georgia,serif;font-weight:400;max-width:17ch}.purpose-visual{background:linear-gradient(90deg,#d2d9e8 50%,#e0d4e5 50%);border:0}.story-rows h3{font-family:Georgia,serif;font-size:34px}.release-section{background:#d4d9e6}"
+  },
+  {
+    "slug": "life",
+    "title": "An instrument\nstill taking shape.",
+    "layout": "future-prospectus",
+    "motif": "custom",
+    "story": "spreads",
+    "bg": "#f0eddf",
+    "ink": "#3d473c",
+    "accent": "#576d4d",
+    "theme": "A future instrument prospectus",
+    "deck": "A concept joining incoming-audio transformation with a separate generator direction. A preserved checkpoint, with the next instrument still ahead.",
+    "heads": [
+      "Transform incoming audio",
+      "Explore a separate generator"
+    ],
+    "visual_html": "<div class=\"concept-fold\"><span><small>CONCEPT / 01</small>Transform.</span><span><small>CONCEPT / 02</small>Generate.</span></div>",
+    "css": ".opening{padding-top:120px}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(65px,9vw,130px);max-width:16ch}.purpose-visual{border:1px dashed #73836b;padding:0;background:#e5e8d7}.concept-fold{display:grid;grid-template-columns:1fr 1fr}.concept-fold span{padding:65px 35px;font:clamp(32px,5.4vw,72px)/1.1 Georgia,serif;letter-spacing:-.06em}.concept-fold span+span{border-left:1px dashed #73836b;background:#d5decc}.concept-fold small{display:block;font:10px monospace;letter-spacing:.1em;margin-bottom:40px}.purpose-visual figcaption{padding:20px}.story-spreads h3{font-family:Georgia,serif;font-size:35px}.release-section{border-top:1px solid var(--accent)}@media(max-width:600px){.concept-fold{grid-template-columns:1fr}.concept-fold span{padding:35px}.concept-fold span+span{border-left:0;border-top:1px dashed #73836b}}",
+    "illustration_note": "Concept directions only. No working Life application is pictured.",
+    "platform_label": "Concept direction"
+  },
+  {
+    "slug": "modular",
+    "title": "A rack to connect.\nAn instrument to play.",
+    "layout": "patchwork-desk",
+    "motif": "custom",
+    "story": "notebook",
+    "bg": "#e8e5dd",
+    "ink": "#3a3931",
+    "accent": "#6d6542",
+    "theme": "The patchwork instrument desk",
+    "deck": "One modular rack in FX and Instrument editions. Serial effects, MIDI sources and a parallel return, with scenes and macros around the chain.",
+    "heads": [
+      "One rack, two editions",
+      "Follow the signal paths",
+      "Map, compare and return"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 320\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M65 120H835M130 120V240H760V120\"/><rect x=\"110\" y=\"85\" width=\"80\" height=\"70\" fill=\"#e8e5dd\"/><rect x=\"230\" y=\"85\" width=\"80\" height=\"70\" fill=\"#e8e5dd\"/><rect x=\"350\" y=\"85\" width=\"80\" height=\"70\" fill=\"#e8e5dd\"/><rect x=\"470\" y=\"85\" width=\"80\" height=\"70\" fill=\"#e8e5dd\"/><rect x=\"590\" y=\"85\" width=\"80\" height=\"70\" fill=\"#e8e5dd\"/><rect x=\"710\" y=\"85\" width=\"80\" height=\"70\" fill=\"#e8e5dd\"/><rect x=\"340\" y=\"205\" width=\"85\" height=\"70\" fill=\"#e8e5dd\"/><rect x=\"485\" y=\"205\" width=\"85\" height=\"70\" fill=\"#e8e5dd\"/><path d=\"M180 20V85M300 20V85\" stroke-dasharray=\"4 5\"/></g></svg>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.1fr 1fr;align-items:center}.opening{padding-right:20px}.purpose-visual{margin:50px 45px 0 0;border:0;padding:25px}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(60px,6.9vw,100px)}.purpose-visual{border:1px dashed #827d65;background:repeating-linear-gradient(0deg,transparent 0 29px,#6962410c 30px),repeating-linear-gradient(90deg,transparent 0 29px,#6962410c 30px)}.story-notebook h3{font-family:monospace;font-size:28px}.release-section{background:#d5d4c4}"
+  },
+  {
+    "slug": "morph",
+    "title": "Shift the pitch.\nChange the character.",
+    "layout": "transformation-portrait",
+    "motif": "custom",
+    "story": "spreads",
+    "bg": "#e7deda",
+    "ink": "#3c2e35",
+    "accent": "#8a4e69",
+    "theme": "The vocal transformation portrait",
+    "deck": "Pitch and formant controls, a harmony voice and a pitched-feedback echo. A native vocal-processing candidate with room for character.",
+    "heads": [
+      "Separate pitch from formant",
+      "Move between vocal modes",
+      "Add a voice or an echo"
+    ],
+    "visual_html": "<div class=\"morph-portrait\"><span>Ah.</span><span aria-hidden=\"true\">Ah.</span><span aria-hidden=\"true\">Ah.</span></div>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.1fr 1fr;align-items:center}.opening{padding-right:20px}.purpose-visual{margin:50px 45px 0 0;border:0;padding:25px}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(60px,6.7vw,97px)}.purpose-visual{background:#d6bcc5;min-height:370px}.morph-portrait{height:260px;position:relative}.morph-portrait span{position:absolute;top:30px;left:10%;font:italic clamp(130px,17vw,240px)/1 Georgia,serif;letter-spacing:-.08em}.morph-portrait span:nth-child(2){transform:translate(20px,-20px);opacity:.23}.morph-portrait span:nth-child(3){transform:translate(40px,-40px);opacity:.12}.story-spreads h3{font:34px Georgia,serif}.release-section{background:#d9c3cc}@media(max-width:600px){.morph-portrait span{font-size:140px;left:8%}.morph-portrait{height:210px}.purpose-visual{min-height:280px}}"
+  },
+  {
+    "slug": "voxsynth",
+    "title": "Your voice.\nAnother instrument.",
+    "layout": "voice-instrument",
+    "motif": "custom",
+    "story": "chapters",
+    "bg": "#1b2528",
+    "ink": "#f2f4e6",
+    "accent": "#d1d69c",
+    "theme": "The voice-controlled instrument",
+    "deck": "Detected pitch and vocal amplitude guide a synth source. Explore the oscillator, vowel-filter and MIDI directions in the native candidate.",
+    "heads": [
+      "Let the voice guide the synth",
+      "Shape the responding instrument",
+      "Explore MIDI expression"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 320\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"190\" cy=\"155\" r=\"70\"/><path d=\"M190 90V220M150 110V200M230 120V190M290 155H430M405 130L430 155L405 180\"/><rect x=\"480\" y=\"60\" width=\"300\" height=\"195\" rx=\"8\"/><path d=\"M510 155L550 95L590 215L630 95L670 215L710 95L750 155\"/></g></svg>",
+    "css": ".opening{padding-top:120px}.opening h1{font-size:clamp(70px,10vw,144px);max-width:17ch}.purpose-visual{background:#2e3b3b;border:1px solid #60706a}.story-chapters .feature{padding-block:60px}.story-chapters h3{font:28px monospace}.release-section{background:#3b4438}"
+  },
+  {
+    "slug": "scaler",
+    "title": "Begin with a note.\nThink in a scale.",
+    "layout": "harmonic-drafting",
+    "motif": "custom",
+    "story": "columns",
+    "bg": "#eee8d7",
+    "ink": "#403a2e",
+    "accent": "#776136",
+    "theme": "The harmonic drafting board",
+    "deck": "Scale snapping and chord shaping for incoming MIDI. Choose a root and scale, then explore the musical shapes around them.",
+    "heads": [
+      "Bring notes into a scale",
+      "Build the chord shape",
+      "Keep root and session context"
+    ],
+    "visual_html": "<div class=\"harmonic-cards\"><span>Root</span><span>Third</span><span>Fifth</span></div>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening h1{font-family:Georgia,serif;font-weight:400;max-width:17ch}.purpose-visual{background:#e3d6b8;border:0}.harmonic-cards{display:flex;justify-content:center;align-items:center;gap:25px;min-height:290px}.harmonic-cards span{border:1px solid var(--accent);background:#f2ebd5;padding:70px 30px;font:30px Georgia,serif;box-shadow:5px 6px 0 #c5b68c}.harmonic-cards span:nth-child(2){transform:translateY(-25px)}.harmonic-cards span:nth-child(3){transform:translateY(20px)}.story-columns h3{font-family:Georgia,serif;font-size:32px}.release-section{background:#dcd0b2}@media(max-width:600px){.harmonic-cards{gap:10px;min-height:200px}.harmonic-cards span{font-size:19px;padding:40px 13px;box-shadow:3px 4px 0 #c5b68c}}",
+    "illustration_note": "A basic triad study, not an analysis of a played performance."
+  },
+  {
+    "slug": "split",
+    "title": "One song.\nFour working stems.",
+    "layout": "stem-desk",
+    "motif": "custom",
+    "story": "rows",
+    "bg": "#1b232b",
+    "ink": "#f0f4fa",
+    "accent": "#b7d4ef",
+    "theme": "The stem mixing desk",
+    "deck": "A browser alpha workspace for separating, balancing and exporting a working stem mix. Keep the combined remainder and separation artifacts in perspective.",
+    "heads": [
+      "Separate into four channels",
+      "Make a working mix"
+    ],
+    "visual_html": "<div class=\"stem-lanes\"><div><span>Vocal</span><i style=\"--len:72%\"></i></div><div><span>Drums</span><i style=\"--len:90%\"></i></div><div><span>Bass</span><i style=\"--len:64%\"></i></div><div><span>Other instruments</span><i style=\"--len:82%\"></i></div></div>",
+    "css": ".opening h1{font-size:clamp(70px,9.5vw,136px);max-width:16ch}.purpose-visual{background:#293847;border:0}.stem-lanes{padding:20px 15px}.stem-lanes div{display:grid;grid-template-columns:160px 1fr;gap:25px;align-items:center;padding:22px 0;border-bottom:1px solid #647a8f}.stem-lanes span{font:12px monospace}.stem-lanes i{display:block;width:var(--len);height:18px;background:repeating-linear-gradient(90deg,#b7d4ef 0 2px,transparent 3px 6px);opacity:.7}.story-rows h3{font-size:34px}.release-section{background:#304051}@media(max-width:600px){.stem-lanes{padding:0}.stem-lanes div{grid-template-columns:110px 1fr;gap:15px;padding:18px 0}.stem-lanes span{font-size:10px}}"
+  },
+  {
+    "slug": "key-bpm",
+    "title": "Prepare the tracks.\nKnow the estimates.",
+    "layout": "dj-ledger",
+    "motif": "custom",
+    "story": "ledger",
+    "bg": "#e7ece8",
+    "ink": "#2e403c",
+    "accent": "#446e61",
+    "theme": "The DJ preparation ledger",
+    "deck": "Batch tempo, key and Camelot results, with sortable reports and CSV export. A useful starting point, with the uncertainty kept visible.",
+    "heads": [
+      "Read the batch together",
+      "Carry a report forward"
+    ],
+    "visual_html": "<div class=\"track-ledger\"><div><span>Track</span><span>Tempo</span><span>Key</span><span>Camelot</span></div><div aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div><div aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div><div aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div><div aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div></div>",
+    "css": ".opening{padding-bottom:45px}.opening h1{font-size:clamp(65px,8.5vw,122px);max-width:18ch}.purpose-visual{background:#d6e1d7;border:0;border-top:3px double var(--accent)}.track-ledger{padding:20px}.track-ledger>div{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:25px;padding:20px 0;border-bottom:1px solid #96b0a0}.track-ledger span{font:11px monospace;text-transform:uppercase}.track-ledger i{width:60%;height:6px;background:#72938266}.story-ledger h3{text-transform:uppercase;font-size:23px}.release-section{background:#cadbce}@media(max-width:600px){.track-ledger{padding:0}.track-ledger>div{grid-template-columns:1.4fr 1fr .7fr 1fr;gap:12px}.track-ledger span{font-size:9px}}",
+    "illustration_note": "Report structure only; no track measurements shown."
+  },
+  {
+    "slug": "vox-web",
+    "title": "One take.\nAn offline vocal study.",
+    "layout": "offline-workbench",
+    "motif": "custom",
+    "story": "notebook",
+    "bg": "#efe4dc",
+    "ink": "#423730",
+    "accent": "#865b47",
+    "theme": "The offline vocal workbench",
+    "deck": "Inspect a pitch curve, apply key-guided correction and render a vocal take. An alpha for clean monophonic recordings, with one harmony voice.",
+    "heads": [
+      "Work from a single take",
+      "Render a voice and harmony"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 320\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\"><path d=\"M80 160H820\" opacity=\".25\"/><path d=\"M100 170Q125 100 160 150T250 165T340 110T430 120T520 165T610 135T720 100T800 140\" stroke-width=\"2\"/><path d=\"M100 220H250V185H430V215H610V170H800\" opacity=\".55\" stroke-dasharray=\"7 5\" stroke-width=\"2\"/></g></svg>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.1fr 1fr;align-items:center}.opening{padding-right:20px}.purpose-visual{margin:50px 45px 0 0;border:0;padding:25px}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(60px,6.9vw,100px)}.purpose-visual{background:#e3cbbc;border:1px solid #bc9f8b}.story-notebook h3{font:32px Georgia,serif}.release-section{background:#dbc4b5}"
   }
 ]

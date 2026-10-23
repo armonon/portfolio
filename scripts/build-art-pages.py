@@ -48,12 +48,13 @@ for q in profiles:
  title=''.join('<span>'+e(t)+'</span>'for t in q['title'].split('\n'))
  note=q.get('illustration_note','')
  visual=f'<figure class="purpose-visual">{(q.get("visual_html")or motif(q["motif"]))}<figcaption class="illustration-note">Editorial {e(q["theme"].lower())} study / illustrative, not app UI{(". "+e(note))if note else ""}</figcaption></figure>'
- opening=f'<section class="opening"><p class="kicker">{e(p["name"])} / {e(q["theme"])}</p><h1>{title}</h1><p class="deck">{e(q["deck"])}</p>{live}<p class="stage-label">{e(p["status"])} · {e(" / ".join(p["platforms"]))}</p></section>'
+ opening=f'<section class="opening"><p class="kicker">{e(p["name"])} / {e(q["theme"])}</p><h1>{title}</h1><p class="deck">{e(q["deck"])}</p>{live}<p class="stage-label">{e(p["status"])} · {e(q.get("platform_label"," / ".join(p["platforms"])))}</p></section>'
  story=f'<section class="story-section" id="scope"><p class="kicker">The reviewed project scope</p><h2 class="story-heading">{e(p["summary"])}</h2><div class="story-{q["story"]}">{feature_html}</div></section>'
  release=f'<section class="release-section" id="status"><div><p class="kicker">Where it stands</p><h2>{e(p["status"])}</h2><p>{e(p["limits"])}</p></div><div><p class="kicker">Clear expectations</p><p>This page describes the reviewed project and its current boundaries. No new public installer or plugin binary is offered here.</p><p class="fine">Development status and qualified platform support are different things. Format and release limits remain as stated.</p></div></section>'
  # Reading order deliberately follows the discipline: references before mechanics,
  # or feature chapters before the visual specimen, depending on the art direction.
  order=('<div class="hero-wrap">'+opening+visual+'</div>'+media+story)if q['layout']in['record-store','reading-room']else('<div class="hero-wrap">'+opening+visual+'</div>'+story+media)
+ if q.get('hero_media')and media:order='<div class="hero-wrap">'+opening+media+'</div>'+story
  components=''
  if slug=='sattari-audio':
   items=[]
