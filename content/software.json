@@ -665,6 +665,352 @@
       ],
       "version": null,
       "related": []
+    },
+    {
+      "slug": "modular",
+      "name": "Sattari Modular",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Build a chain. Play it as an instrument.",
+      "features": [
+        "FX and Instrument editions share one modular rack.",
+        "Six serial effect slots, two MIDI source layers and a two-slot parallel return.",
+        "Eight macros with two targets each, scenes, A/B states and rack undo/redo."
+      ],
+      "limits": "Native source candidate. Public signing, licensing, host compatibility and installer release are not qualified here. This rack does not host third-party plugin binaries. High gain or feedback can clip; no output limiter is provided.",
+      "platforms": [
+        "Native source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": "0.1.1"
+    },
+    {
+      "slug": "morph",
+      "name": "Morph",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Pitch, formant and harmony in one vocal processor.",
+      "features": [
+        "Independent pitch and formant controls with drive and wet/dry mix.",
+        "Shift, session-key quantization and fixed-note Robot modes.",
+        "Optional harmony voice and Key Echo pitched feedback delay."
+      ],
+      "limits": "Native source candidate. Public signing, licensing, host compatibility and installer release are not qualified here.",
+      "platforms": [
+        "Native source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "voxsynth",
+      "name": "VoxSynth",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Turn a solo voice into a synth control source.",
+      "features": [
+        "Audio-input synth mode follows detected pitch and vocal amplitude.",
+        "Oscillator, glide, vowel-filter and talkbox controls.",
+        "MIDI-output mode includes per-note expression and a beatbox percussion map."
+      ],
+      "limits": "Native source candidate. Public signing, licensing, host compatibility and installer release are not qualified here.",
+      "platforms": [
+        "Native source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "scaler",
+      "name": "Scaler",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Shape incoming MIDI around a scale.",
+      "features": [
+        "Scale snapping for incoming MIDI notes.",
+        "Triad, seventh, power-chord and octave modes.",
+        "Root, scale and octave controls, factory presets and shared session-key following."
+      ],
+      "limits": "Native source candidate. Public signing, licensing, host compatibility and installer release are not qualified here.",
+      "platforms": [
+        "Native source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "compositor",
+      "name": "Compositor prototypes",
+      "family": "Creating Co",
+      "status": "Local prototype",
+      "summary": "Related experiments in foreground, background and native compositing.",
+      "features": [
+        "Context Compositor is a browser MVP for foreground/background context compositing and overlay experiments.",
+        "COMPOSITOR includes an earlier web interface sketch and a C++/Qt native foundation.",
+        "These prototypes are related to ScenePilot Studio; they are distinct exploratory branches of the editing family."
+      ],
+      "limits": "Prototype foundations, not a qualified production compositor. No finished desktop application or render guarantees are offered.",
+      "platforms": [
+        "Browser prototype",
+        "Native foundation"
+      ],
+      "related": [
+        "scenepilot"
+      ],
+      "version": null
+    },
+    {
+      "slug": "split",
+      "name": "Split",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Separate a song into a working stem mix.",
+      "features": [
+        "A browser stem-separation workspace with vocal, drum, bass and other-instrument channels.",
+        "Stem mixing and WAV export workflows share the standalone separator engine."
+      ],
+      "limits": "Alpha source. Separation can bleed or produce artifacts; instruments are a combined remainder, not isolated guitar. Initial model download is about 172 MB. Desktop browser and device performance vary.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "key-bpm",
+      "name": "Key & BPM",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "A starting point for tempo and key.",
+      "features": [
+        "Batch track analysis with key, BPM and Camelot results.",
+        "Sort measured results and export CSV or reopen saved reports."
+      ],
+      "limits": "Alpha source; one global key estimate per track. Tempo may be half or double time. Fixture-tested, not benchmarked against a labeled music corpus. Reports contain no audio.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "vox-web",
+      "name": "Vox \u00b7 browser",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Shape a solo vocal take offline.",
+      "features": [
+        "Pitch-curve display and key-guided correction.",
+        "A single diatonic harmony voice and rendered vocal output."
+      ],
+      "limits": "Alpha source for clean monophonic takes up to three minutes. YIN tracking and simple PSOLA can sound phasey or robotic. Processing is offline, not live monitoring. Distinct from the native VoxSynth and AutoPitch projects.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "canvas",
+      "name": "Canvas",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Make a moving visual around your music.",
+      "features": [
+        "Audio-reactive scenes, palettes and title/artist settings.",
+        "Loop timing controls and browser video export."
+      ],
+      "limits": "Alpha source. MP4 depends on browser WebCodecs support; WebM fallback records in real time with a visible tab. Loop seams have no crossfade, and simple kick detection can miss or double-count events.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "pocket",
+      "name": "Pocket",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "A small place to sketch a beat.",
+      "features": [
+        "A 16-step pattern with six synthesized drum sounds and one bass voice.",
+        "Browser pattern saving, WAV export and local StemDeck Library handoff."
+      ],
+      "limits": "Alpha source. One bar per pattern; no song chaining. Browser-local saves can be deleted with site data. Simple synthesized sounds are sketch material, and background tabs can affect timing.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "press",
+      "name": "Press",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Put your artist story into a portable page.",
+      "features": [
+        "Artist information, images, media links and press material in a browser editor.",
+        "Download a standalone HTML press kit, save a draft file or print to PDF."
+      ],
+      "limits": "Alpha source. No hosting is included. Drafts stay in this browser unless exported. Embedded players become links in print; layouts and typography choices are limited.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "clean-web",
+      "name": "Clean \u00b7 browser",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "A focused offline voice-cleanup workspace.",
+      "features": [
+        "Single-file or recorded mono-voice processing.",
+        "Spectral-gate denoise and broad-band de-essing controls with WAV export."
+      ],
+      "limits": "Alpha source. Cannot repair clipping or remove room reverb. Heavy gating can add musical noise; loudness estimates are not certified broadcast measurements. No autosave. Distinct from the native Clean processor.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "lyric",
+      "name": "Lyric",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Time the words. Shape the lyric video.",
+      "features": [
+        "Lyric text, editable timing and visual style controls.",
+        "Video, LRC and SRT export paths in the browser workspace."
+      ],
+      "limits": "Alpha source. Model-assisted transcription and alignment remain conditional on model availability and need manual review; no accuracy guarantee is offered. Browser video formats vary. No autosave; desktop-oriented.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "learn",
+      "name": "Sattari Learn",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "A song-centered practice workspace.",
+      "features": [
+        "Starter analysis, instrument-specific practice plans and a practice arranger.",
+        "Audio-analysis and session handoff controls connect the learning workspace to the wider studio."
+      ],
+      "limits": "Development source, not a guarantee of transcription or teaching accuracy. Starter material is illustrative; inferred tempo, key and chords require listening and correction. The former Loop entry redirects here.",
+      "platforms": [
+        "Browser alpha source"
+      ],
+      "related": [
+        "sattari-audio"
+      ],
+      "version": null
+    },
+    {
+      "slug": "converter",
+      "name": "Converter / Forma",
+      "family": "Creating Co",
+      "status": "Local prototype",
+      "summary": "Convert supported files on your device.",
+      "features": [
+        "Browser conversion across supported image, document, spreadsheet, media and archive formats.",
+        "Expanded adapters add selected PSD composite/layer and geometry-only mesh workflows.",
+        "Desktop source adds FFmpeg and optional installed LibreOffice or Blender integrations."
+      ],
+      "limits": "One product under two names. Formats and outputs are constrained; no OCR or PDF-to-Word reconstruction. Native Apple Silicon candidate is unsigned; no qualified installer is offered.",
+      "platforms": [
+        "Browser source",
+        "Desktop candidate"
+      ],
+      "related": [
+        "form"
+      ],
+      "version": null
+    },
+    {
+      "slug": "locker",
+      "name": "Locker",
+      "family": "Creating Co",
+      "status": "Local prototype",
+      "summary": "Keep your creative files close at hand.",
+      "features": [
+        "Add, search and filter files in a shared browser workspace.",
+        "Open, download or send supported files between Creating Co apps."
+      ],
+      "limits": "Files stay in this browser on this device. No cloud account or sync. Clearing site data removes them; download important files.",
+      "platforms": [
+        "Browser source"
+      ],
+      "related": [],
+      "version": null
+    },
+    {
+      "slug": "now-messenger",
+      "name": "NOW Messenger",
+      "family": "Creating Co",
+      "status": "Local prototype",
+      "summary": "Direct messages and private rooms, connected to Circle.",
+      "features": [
+        "Guest contact codes, direct messages and invite-only rooms in the original standalone workflow.",
+        "Message expiry choices, blocking and guest identity controls.",
+        "Later source integrates NOW into Circle; original standalone sessions and invitations remain separate."
+      ],
+      "limits": "Membership-gated messaging, not end-to-end encryption. Operators can read stored messages. Expiry hides messages on reads; physical cleanup can wait for a request or scheduled run. Current public access and deployment parity are not requalified here.",
+      "platforms": [
+        "Web / PWA source"
+      ],
+      "related": [],
+      "version": null
+    },
+    {
+      "slug": "breakthyrule",
+      "name": "BREAKTHYRULE",
+      "family": "Independent brands",
+      "status": "Local prototype",
+      "summary": "A digital grimoire for garments, symbols and printed transmissions.",
+      "features": [
+        "An expressive fashion identity spanning garments, symbolic objects and printed matter.",
+        "An editorial storefront with a collection archive and individual artifact pages.",
+        "Original project imagery and the brand\u2019s black, parchment and ritual-gold visual language."
+      ],
+      "limits": "Brand and storefront showcase. Product availability, checkout and fulfillment have not been requalified for this page.",
+      "platforms": [
+        "Brand / web showcase"
+      ],
+      "related": [],
+      "version": null
     }
   ],
   "components": [
