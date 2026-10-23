@@ -595,17 +595,24 @@
       "slug": "g-funk",
       "name": "G Funk",
       "family": "Sattari",
-      "status": "Concept",
-      "summary": "A native instrument project in preparation.",
+      "status": "Internal build",
+      "summary": "A native monophonic synth for smooth leads and warm bass.",
       "features": [
-        "A dedicated instrument plan is being prepared."
+        "Blend sine, triangle and saw oscillators with legato glide.",
+        "Shape notes with ADSR, tone and mod-wheel vibrato; six original presets.",
+        "Native MIDI note, velocity, sustain, pitch-bend, state and panic controls."
       ],
-      "limits": "No implementation, binary, audio render or screenshot is verified yet. Planned AU, VST3 and standalone formats are not current support. Distribution is on hold pending build and license qualification.",
-      "platforms": [],
-      "version": null,
+      "limits": "Internal macOS arm64 AU, VST3 and standalone targets have been built. DAW, external-validator and clean-install acceptance remain unqualified, and licensing reconciliation blocks public binary distribution. Updates are planned only: no network checking, download or install flow is operational.",
+      "platforms": [
+        "macOS arm64 native prototype"
+      ],
+      "version": "0.1.0",
       "related": [
         "sattari-audio"
-      ]
+      ],
+      "screenshot": "/software/screenshots/g-funk-native-render.png",
+      "caption": "Actual native editor component render from the prototype. This is not a desktop screenshot or DAW acceptance evidence.",
+      "audio": "/software/audio/g-funk-original-midi-demo.wav"
     },
     {
       "slug": "ghostdrop",
