@@ -21,6 +21,10 @@ body=f'''<section class="hero"><p class="eyebrow">Independent tools / an evolvin
 (OUT/'index.html').write_text(shell('Software','Creative software, audio tools and prototypes by Armon Nasiri. Explore verified features and honest development status.','/software/',body))
 for p in products:
  path=f"/software/{p['slug']}/";folder=OUT/p['slug'];folder.mkdir(exist_ok=True)
+ bespoke=ROOT/'content/pages'/f"{p['slug']}.html"
+ if bespoke.exists():
+  (folder/'index.html').write_text(bespoke.read_text())
+  continue
  features=''.join(f'<li>{e(f)}</li>' for f in p['features'])
  relations=[byid[s] for s in p['related'] if s in byid]
  if p['family']=='Sattari' and p['slug']!='sattari-audio' and not any(x['slug']=='sattari-audio' for x in relations):relations.append(byid['sattari-audio'])

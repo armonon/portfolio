@@ -602,7 +602,7 @@
         "Shape notes with ADSR, tone and mod-wheel vibrato; six original presets.",
         "Native MIDI note, velocity, sustain, pitch-bend, state and panic controls."
       ],
-      "limits": "Internal macOS arm64 AU, VST3 and standalone targets have been built. DAW, external-validator and clean-install acceptance remain unqualified, and licensing reconciliation blocks public binary distribution. Updates are planned only: no network checking, download or install flow is operational.",
+      "limits": "Internal macOS arm64 AU, VST3 and standalone targets have been built. Selected native and validator checks pass; licensing, final packaging/signing, actual DAW sessions and clean-install release acceptance remain incomplete. Updates planned only; no operational checking, download or installation flow.",
       "platforms": [
         "macOS arm64 native prototype"
       ],
@@ -610,8 +610,8 @@
       "related": [
         "sattari-audio"
       ],
-      "screenshot": "/software/screenshots/g-funk-native-render.png",
-      "caption": "Actual native editor component render from the prototype. This is not a desktop screenshot or DAW acceptance evidence.",
+      "screenshot": "/software/g-funk/assets/g-funk-game-native-ui.png",
+      "caption": "Actual native component render of the original game-style prototype; not a DAW or desktop screenshot.",
       "audio": "/software/audio/g-funk-original-midi-demo.wav"
     },
     {
@@ -949,7 +949,7 @@
         "Expanded adapters add selected PSD composite/layer and geometry-only mesh workflows.",
         "Desktop source adds FFmpeg and optional installed LibreOffice or Blender integrations."
       ],
-      "limits": "One product under two names. Formats and outputs are constrained; no OCR or PDF-to-Word reconstruction. Native Apple Silicon candidate is unsigned; no qualified installer is offered.",
+      "limits": "One product under two names. Formats and outputs are constrained; full layout/scene fidelity and universal conversion are not supported. Expanded source includes English OCR/table review, not arbitrary document reconstruction. Native Apple Silicon candidate is unsigned; no qualified installer is offered.",
       "platforms": [
         "Browser source",
         "Desktop candidate"
