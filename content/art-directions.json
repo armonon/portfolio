@@ -202,5 +202,224 @@
       "Shape the presentation",
       "Make it yours"
     ]
+  },
+  {
+    "slug": "ghostdrop",
+    "title": "A shorter life\nfor a shared file.",
+    "layout": "temporary-dispatch",
+    "motif": "custom",
+    "story": "annotations",
+    "bg": "#e8ecf0",
+    "ink": "#263343",
+    "accent": "#375e86",
+    "theme": "Temporary dispatch",
+    "deck": "An expiring-file sharing prototype, with its local review and hosted identity kept clearly separate.",
+    "heads": [
+      "An expiry-aware direction",
+      "Keep the service identity clear"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"150\" y=\"55\" width=\"300\" height=\"190\" rx=\"8\"/><path d=\"M150 55L300 155L450 55\"/><circle cx=\"620\" cy=\"150\" r=\"90\"/><path d=\"M620 95V150L665 180\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></svg>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.opening{padding-right:15px}.purpose-visual{margin:50px 45px 0 0;padding:20px;border:0}.opening h1{font-family:Georgia,serif;font-weight:400}.story-heading{font-family:Georgia,serif}.release-section{border-top:3px double var(--accent)}"
+  },
+  {
+    "slug": "sweet",
+    "title": "A studio,\nstill taking shape.",
+    "layout": "multimedia-folio",
+    "motif": "custom",
+    "story": "spreads",
+    "bg": "#f5e9e2",
+    "ink": "#3b292b",
+    "accent": "#8d3948",
+    "theme": "A multimedia studio folio",
+    "deck": "A shared-platform experiment with a landed visual phase and separate audio/video directions.",
+    "heads": [
+      "Begin in the visual workspace",
+      "See from another angle",
+      "Keep the future labeled"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"><path d=\"M0 260H900M0 200H900M0 140H900M0 80H900M150 0L300 300M450 0V300M750 0L600 300\" opacity=\".25\"/><path d=\"M300 105L450 45L600 105V225L450 280L300 225Z M450 160L600 105 M450 160L300 105 M450 160V280\"/></g></svg>",
+    "css": ".opening h1{font-size:clamp(70px,9vw,130px)}.purpose-visual{background:#edd2ca;border:0}.story-spreads .feature:first-child{grid-column:1/-1}.story-spreads .feature:first-child h3{font-size:46px}.release-section h2{font-family:Georgia,serif}"
+  },
+  {
+    "slug": "cymatic-generator",
+    "title": "See a little\nresonance.",
+    "layout": "resonance-study",
+    "motif": "custom",
+    "story": "timeline",
+    "bg": "#141c2a",
+    "ink": "#edf3ff",
+    "accent": "#b1c7ff",
+    "theme": "A pattern resonance study",
+    "deck": "A browser experiment in sound-inspired patterns. An exploration, not a physical-simulation guarantee.",
+    "heads": [
+      "Three pattern directions",
+      "Export the experiment"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><ellipse cx=\"450\" cy=\"150\" rx=\"60\" ry=\"25\" transform=\"rotate(0 450 150)\" stroke=\"currentColor\" fill=\"none\" opacity=\".65\"/><ellipse cx=\"450\" cy=\"150\" rx=\"88\" ry=\"34\" transform=\"rotate(13 450 150)\" stroke=\"currentColor\" fill=\"none\" opacity=\".65\"/><ellipse cx=\"450\" cy=\"150\" rx=\"116\" ry=\"43\" transform=\"rotate(26 450 150)\" stroke=\"currentColor\" fill=\"none\" opacity=\".65\"/><ellipse cx=\"450\" cy=\"150\" rx=\"144\" ry=\"52\" transform=\"rotate(39 450 150)\" stroke=\"currentColor\" fill=\"none\" opacity=\".65\"/><ellipse cx=\"450\" cy=\"150\" rx=\"172\" ry=\"61\" transform=\"rotate(52 450 150)\" stroke=\"currentColor\" fill=\"none\" opacity=\".65\"/><ellipse cx=\"450\" cy=\"150\" rx=\"200\" ry=\"70\" transform=\"rotate(65 450 150)\" stroke=\"currentColor\" fill=\"none\" opacity=\".65\"/><ellipse cx=\"450\" cy=\"150\" rx=\"228\" ry=\"79\" transform=\"rotate(78 450 150)\" stroke=\"currentColor\" fill=\"none\" opacity=\".65\"/><ellipse cx=\"450\" cy=\"150\" rx=\"256\" ry=\"88\" transform=\"rotate(91 450 150)\" stroke=\"currentColor\" fill=\"none\" opacity=\".65\"/></svg>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.purpose-visual{max-width:1150px}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(70px,10vw,140px)}.purpose-visual{border:0;padding-block:55px}.story-timeline{grid-template-columns:1fr 1fr}.release-section{background:#223047}"
+  },
+  {
+    "slug": "compositor",
+    "title": "A place to put\nworlds together.",
+    "layout": "compositing-folio",
+    "motif": "custom",
+    "story": "chapters",
+    "bg": "#e8eceb",
+    "ink": "#263234",
+    "accent": "#35676b",
+    "theme": "A compositing research folio",
+    "deck": "Related browser experiments and a native foundation, each with its own place in the editing family.",
+    "heads": [
+      "Context in the browser",
+      "A native foundation",
+      "Part of the ScenePilot family"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"180\" y=\"20\" width=\"380\" height=\"230\"/><rect x=\"270\" y=\"65\" width=\"380\" height=\"215\" fill=\"currentColor\" fill-opacity=\".08\"/><path d=\"M180 250L340 100L440 180L560 65\"/><circle cx=\"590\" cy=\"125\" r=\"45\"/></g></svg>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.opening{padding-right:15px}.purpose-visual{margin:50px 45px 0 0;padding:20px;border:0}.opening h1{font-size:clamp(60px,6.6vw,94px)}.purpose-visual{background-image:linear-gradient(45deg,#35676b11 25%,transparent 25%),linear-gradient(-45deg,#35676b11 25%,transparent 25%);background-size:28px 28px;padding-block:45px}.story-chapters h3{font:25px/1.25 monospace}"
+  },
+  {
+    "slug": "canvas",
+    "title": "Make the music\na moving picture.",
+    "layout": "screening-room",
+    "motif": "custom",
+    "story": "spreads",
+    "bg": "#13121c",
+    "ink": "#f5efff",
+    "accent": "#dfb6ff",
+    "theme": "A music-visual screening room",
+    "deck": "Build a visual around the track, with browser scenes, loop controls and export paths.",
+    "heads": [
+      "Choose a visual language",
+      "Find the loop"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect x=\"90\" y=\"15\" width=\"720\" height=\"270\" rx=\"4\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"450\" cy=\"150\" r=\"92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M170 145.0V155.0\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M205 98.7190958355657V201.2809041644343\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M240 94.9886415245875V205.0113584754125\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M275 137.2383995567073V162.7616004432927\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M310 103.37586275806395V196.62413724193607\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M345 92.25916489352738V207.74083510647262\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M380 129.63214759905907V170.36785240094093\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M415 108.8657370704666V191.1342629295334\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M450 90.585296435714V209.41470356428601\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M485 122.33348331170339V177.6665166882966\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M520 115.07883890108467V184.92116109891535\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M555 90.00053863971131V209.9994613602887\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M590 115.48848950997608V184.5115104900239\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M625 121.89081297453475V178.10918702546525\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M660 90.51659543678213V209.48340456321787\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M695 109.23416879135857V190.76583120864143\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/><path d=\"M730 129.1653175834214V170.8346824165786\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".4\"/></svg>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.purpose-visual{max-width:1150px}.opening{padding-block:110px 70px}.opening h1{max-width:17ch;font-size:clamp(65px,8.6vw,125px)}.purpose-visual{border:0;background:#21192f;padding:50px}.story-spreads .feature{border-top:1px solid var(--accent)}.release-section{background:#2b203a}"
+  },
+  {
+    "slug": "pocket",
+    "title": "A beat can start\nthis small.",
+    "layout": "pocket-drum-machine",
+    "motif": "custom",
+    "story": "tracklist",
+    "bg": "#d9e1d1",
+    "ink": "#26382e",
+    "accent": "#3a684f",
+    "theme": "A pocket drum machine",
+    "deck": "A 16-step bar, synthesized drums and a bass voice. Enough room to catch the idea.",
+    "heads": [
+      "Sketch the pattern",
+      "Keep or hand off the sketch"
+    ],
+    "visual_html": "<div style=\"display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;max-width:700px;margin:25px auto\"><span style=\"aspect-ratio:1;border:1px solid currentColor;background:var(--accent);opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:transparent;opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:transparent;opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:var(--accent);opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:var(--accent);opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:transparent;opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:transparent;opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:var(--accent);opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:var(--accent);opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:transparent;opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:var(--accent);opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:transparent;opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:var(--accent);opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:transparent;opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:transparent;opacity:.8\" aria-hidden=\"true\"></span><span style=\"aspect-ratio:1;border:1px solid currentColor;background:var(--accent);opacity:.8\" aria-hidden=\"true\"></span></div>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.opening{padding-right:15px}.purpose-visual{margin:50px 45px 0 0;padding:20px;border:0}.opening h1{font-size:clamp(58px,6.8vw,98px)}.purpose-visual{border:1px solid var(--accent);border-radius:25px;background:#c7d4bc;box-shadow:inset 0 3px 0 #eef4e6}.story-tracklist .feature{border-top:3px double var(--accent)}.story-tracklist h3{font-family:monospace;font-size:23px}.release-section{background:#bfcfb5} .purpose-visual>div{min-width:0;width:100%}.purpose-visual span{min-width:0}"
+  },
+  {
+    "slug": "press",
+    "title": "Your story.\nReady for the room.",
+    "layout": "artist-dossier",
+    "motif": "custom",
+    "story": "annotations",
+    "bg": "#f6efe9",
+    "ink": "#362b2a",
+    "accent": "#804936",
+    "theme": "An artist press dossier",
+    "deck": "Gather the artist, the work and the links in a portable press-kit page.",
+    "heads": [
+      "Make the introduction",
+      "Take the page with you"
+    ],
+    "visual_html": "<div style=\"max-width:650px;margin:auto;border-block:2px solid currentColor;padding:35px 10px;display:flex;justify-content:space-between;align-items:end;gap:30px\"><strong style=\"font:italic clamp(50px,9vw,115px)/1 Georgia,serif\">The<br>artist.</strong><span style=\"font:11px/2 monospace\">STORY<br>MEDIA<br>CONTACT LINKS</span></div>",
+    "css": ".opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(65px,8.8vw,125px)}.purpose-visual{border:0;background:#e8d9ce}.story-heading,.feature h3{font-family:Georgia,serif}.story-annotations .feature{padding-block:45px}.release-section h2{font-family:Georgia,serif}"
+  },
+  {
+    "slug": "clean-web",
+    "title": "Give the voice\nits own space.",
+    "layout": "voice-restoration",
+    "motif": "custom",
+    "story": "rows",
+    "bg": "#e9efef",
+    "ink": "#26373c",
+    "accent": "#30616d",
+    "theme": "A voice restoration desk",
+    "deck": "A focused browser workspace for offline mono-voice cleanup, with room for honest limits.",
+    "heads": [
+      "Work with one voice",
+      "Shape the cleanup"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M50 150H850\" opacity=\".2\"/><path d=\"M50 150.0 L58 150.9538801602868 L66 153.51217492867042 L74 156.8379064486659 L82 159.76385297192013 L90 161.0821257052288 L98 159.85648908771947 L106 155.6877446184677 L114 148.87075830135876 L122 140.402991446862 L130 131.8345858577468 L138 124.98320026220449 L146 121.56624274454316 L154 122.82284809982676 L162 129.20367045149627 L170 140.19673230167032 L178 154.33365302966652 L186 169.38684013195316 L194 182.73096830737774 L202 191.80845713619422 L210 194.61534570424766 L218 190.1158135690325 L226 178.5027028755665 L234 161.24661160692258 L242 140.9132133214949 L250 120.77080918803473 L258 104.24995347897845 L266 94.34679353028145 L274 93.07568294868727 L282 101.07161777945782 L290 117.41949320911681 L298 139.74889635442403 L306 164.58674671594704 L314 187.9138106806037 L322 205.8333416730772 L330 215.23784291964262 L338 214.35754096340378 L346 203.09240716475944 L354 183.06557083923022 L362 157.38359271622068 L370 130.14000280307405 L378 105.7437481281253 L386 88.18565623609337 L394 80.36799166961461 L402 83.61237905720638 L410 97.43135719618738 L418 119.60377982356275 L426 146.54204709329454 L434 173.88889098445756 L442 197.24196992139463 L450 212.88277078869018 L458 218.3860528331255 L466 213.00727581434398 L474 197.7843213569846 L482 175.33943002405033 L490 149.41887074859534 L498 124.25238312748658 L506 103.84416365740665 L514 91.31707239864255 L522 88.4203466706048 L530 95.28073929769363 L538 110.43329588447745 L546 131.1188730249094 L554 153.78973324957494 L562 174.73014119762746 L570 190.68166594565656 L578 199.36552051225092 L586 199.8157906663778 L594 192.47350404924754 L602 179.03532819667825 L610 162.09419045706767 L618 144.64447055514975 L626 129.5454897288718 L634 119.04043084955546 L642 114.41351055886565 L650 115.83937876342898 L658 122.44112337412614 L666 132.5341481195314 L674 143.9998868691684 L682 154.7118490187407 L690 162.93049827270346 L698 167.5935729936478 L706 168.45221122733253 L714 166.03565907710632 L722 161.4618927254866 L730 156.14139083895256 L738 151.44082603730914 L746 148.3790122721504 L754 147.4182621894869 L762 148.3925035173652 L770 150.58366911080827 L778 152.9261431207344 L786 154.29186838661155 L794 153.7915978003815 L802 151.02417072885655 L810 146.2163638095997 L818 140.21868639833278 L826 134.35289262245018 L834 130.13883142317792 L842 128.95506354043712 L850 131.7038760401128\"/></g></svg>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.purpose-visual{max-width:1150px}.purpose-visual{border:0;border-radius:90px;background:#d5e4e6}.story-rows .feature h3{font-size:36px}.release-section{background:#cedee1}"
+  },
+  {
+    "slug": "lyric",
+    "title": "Make the words\nmove with the music.",
+    "layout": "lyric-title-sequence",
+    "motif": "custom",
+    "story": "timeline",
+    "bg": "#1b1521",
+    "ink": "#f5edf5",
+    "accent": "#f2b7d7",
+    "theme": "A lyric title sequence",
+    "deck": "Bring text, timing and visual style into a browser lyric-video workspace.",
+    "heads": [
+      "Place the words",
+      "Export the sequence"
+    ],
+    "visual_html": "<div style=\"font-size:clamp(42px,7vw,95px);font-weight:600;letter-spacing:-.06em;line-height:1.1;padding:30px\"><span style=\"opacity:.5\">Make the</span><br><span style=\"color:var(--accent)\">words</span> move.</div>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.purpose-visual{max-width:1150px}.opening h1{font-size:clamp(65px,8.7vw,124px);max-width:17ch}.purpose-visual{border:0;border-left:4px solid var(--accent);margin-left:auto;max-width:1000px;background:#291c30}.story-timeline{grid-template-columns:1fr 1fr}.feature h3{font-size:34px}.release-section{background:#33223a}"
+  },
+  {
+    "slug": "learn",
+    "title": "Bring a song\ninto the practice room.",
+    "layout": "practice-notebook",
+    "motif": "custom",
+    "story": "notebook",
+    "bg": "#f1eddf",
+    "ink": "#2f3838",
+    "accent": "#49657a",
+    "theme": "A practice-room notebook",
+    "deck": "A song-centered learning workspace, with illustrative starters and instrument-specific practice plans.",
+    "heads": [
+      "Find a starting point",
+      "Connect the session"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g stroke=\"currentColor\" opacity=\".5\"><path d=\"M80 95H820\"/><path d=\"M80 117H820\"/><path d=\"M80 139H820\"/><path d=\"M80 161H820\"/><path d=\"M80 183H820\"/></g><ellipse cx=\"220\" cy=\"180\" rx=\"20\" ry=\"14\" fill=\"currentColor\" transform=\"rotate(-15 220 180)\"/><path d=\"M240 180V90\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse cx=\"370\" cy=\"158\" rx=\"20\" ry=\"14\" fill=\"currentColor\" transform=\"rotate(-15 370 158)\"/><path d=\"M390 158V68\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse cx=\"520\" cy=\"136\" rx=\"20\" ry=\"14\" fill=\"currentColor\" transform=\"rotate(-15 520 136)\"/><path d=\"M540 136V46\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse cx=\"670\" cy=\"114\" rx=\"20\" ry=\"14\" fill=\"currentColor\" transform=\"rotate(-15 670 114)\"/><path d=\"M690 114V24\" stroke=\"currentColor\" stroke-width=\"3\"/></svg>",
+    "css": ".opening h1{font-family:Georgia,serif;font-weight:400;max-width:17ch}.purpose-visual{border-left:2px solid #b16d56;background:#faf7eb}.story-heading{font-family:Georgia,serif}.story-notebook h3{font-family:Georgia,serif}.release-section{border-top:1px solid var(--accent)}"
+  },
+  {
+    "slug": "locker",
+    "title": "A home for\nwork in progress.",
+    "layout": "archive-cabinet",
+    "motif": "custom",
+    "story": "ledger",
+    "bg": "#e6e8df",
+    "ink": "#303a32",
+    "accent": "#586645",
+    "theme": "A creative archive cabinet",
+    "deck": "Keep files in this browser, on this device, and send supported work between apps.",
+    "heads": [
+      "Find the file again",
+      "Continue in another tool"
+    ],
+    "visual_html": "<div style=\"max-width:650px;margin:auto;border:1px solid currentColor;padding:15px\"><div style=\"border:1px solid currentColor;padding:24px;display:flex;justify-content:space-between;font:15px monospace;margin:10px\">IMAGE<span aria-hidden=\"true\">\u25b0</span></div><div style=\"border:1px solid currentColor;padding:24px;display:flex;justify-content:space-between;font:15px monospace;margin:10px\">DOCUMENT<span aria-hidden=\"true\">\u25b0</span></div><div style=\"border:1px solid currentColor;padding:24px;display:flex;justify-content:space-between;font:15px monospace;margin:10px\">AUDIO<span aria-hidden=\"true\">\u25b0</span></div></div>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.opening{padding-right:15px}.purpose-visual{margin:50px 45px 0 0;padding:20px;border:0}.opening h1{font-size:clamp(60px,7vw,100px)}.purpose-visual{background:#cfd4c5;border-radius:4px;border:1px solid #9fa993}.story-ledger .feature{border-top:3px double var(--accent)}.release-section{background:#cbd3c2}"
+  },
+  {
+    "slug": "now-messenger",
+    "title": "A conversation.\nWith boundaries.",
+    "layout": "conversation-space",
+    "motif": "custom",
+    "story": "spreads",
+    "bg": "#f5f5ef",
+    "ink": "#2f3737",
+    "accent": "#376b64",
+    "theme": "A quiet conversation space",
+    "deck": "Direct messages, private rooms and an evolving connection to Circle.",
+    "heads": [
+      "Meet through a contact code",
+      "Set the boundaries",
+      "Know which inbox you are in"
+    ],
+    "visual_html": "<div style=\"max-width:700px;margin:auto;padding:15px\"><div style=\"border:1px solid currentColor;border-radius:30px 30px 30px 0;padding:30px;font:34px Georgia,serif;max-width:80%\">A conversation.</div><div style=\"background:var(--accent);color:var(--bg);border-radius:30px 30px 0 30px;padding:30px;font:34px Georgia,serif;max-width:80%;margin:25px 0 0 auto\">With boundaries.</div></div>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.purpose-visual{max-width:1150px}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(65px,9vw,125px)}.purpose-visual{max-width:900px;margin-inline:auto;border:0;background:#e5eee8;border-radius:45px}.story-spreads .feature:last-child{grid-column:1/-1;max-width:900px}.release-section{background:#dee8df}"
   }
 ]
