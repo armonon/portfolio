@@ -1,0 +1,865 @@
+{
+  "products": [
+    {
+      "slug": "luma",
+      "name": "Luma Studio",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Layered image editing with a shared web and desktop engine.",
+      "features": [
+        "Raster, text, shape, path, adjustment and smart-object layers.",
+        "Masks, nondestructive adjustments and editable smart filters.",
+        "Pressure-aware painting, selection and local color-management tools."
+      ],
+      "limits": "Codec and color-format support varies by edition. This page does not certify every interchange workflow.",
+      "platforms": [
+        "Web",
+        "Desktop source"
+      ],
+      "version": null,
+      "related": [],
+      "live": "https://luma.thecreatingco.com/"
+    },
+    {
+      "slug": "form",
+      "name": "Form Studio",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Precision product, jewelry and garment design in one workspace.",
+      "features": [
+        "Parametric sketches, dimensions, constraints and feature history.",
+        "Exact Open CASCADE geometry and editable product generators.",
+        "Fabric pattern drafting, cloth simulation and versioned project recovery."
+      ],
+      "limits": "An active beta; signed commercial release and full vendor-format parity are not established.",
+      "platforms": [
+        "Web",
+        "macOS beta"
+      ],
+      "version": "0.40",
+      "related": []
+    },
+    {
+      "slug": "scenepilot",
+      "name": "ScenePilot Studio",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Build an editable first cut around the music.",
+      "features": [
+        "Beat-aware first cuts and a focused Browser Lite editor.",
+        "Desktop timeline, motion-composition and render-queue workflows.",
+        "Local source-media editing; browser delivery depends on supported codecs."
+      ],
+      "limits": "Desktop preview packaging and public release qualification are separate. No new installer is offered here.",
+      "platforms": [
+        "Web",
+        "macOS preview"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "glyph",
+      "name": "Glyph Studio",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Draw a font, refine its spacing, and export it.",
+      "features": [
+        "Brush and pen drawing with smooth outline curves.",
+        "Kerning, metrics, a type tester and project save/load.",
+        "OTF and TTF export; standalone spin-off from Luma\u2019s font tools."
+      ],
+      "limits": "Exported font quality still depends on the design and downstream validation. Kerning is supported in TTF export; OTF kerning is not currently included.",
+      "platforms": [
+        "Web"
+      ],
+      "version": null,
+      "related": [],
+      "live": "https://glyph-studio-610.netlify.app/"
+    },
+    {
+      "slug": "ghost",
+      "name": "Ghost Studio",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Photo-guided garment and object construction.",
+      "features": [
+        "Add photos, adjust constructed geometry and export.",
+        "GLB and OBJ-based Blender interchange paths.",
+        "Reusable garment panels and a browser construction workflow."
+      ],
+      "limits": "Automatic garment reconstruction has not demonstrated the fidelity of the separate manually fitted collection study.",
+      "platforms": [
+        "Web",
+        "Mac preview"
+      ],
+      "version": "Web 1.2.0",
+      "related": [],
+      "live": "https://ghost.thecreatingco.com/"
+    },
+    {
+      "slug": "librarian",
+      "name": "Librarian",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Discover books with their sources still attached.",
+      "features": [
+        "Federated catalog search and cross-source deduplication.",
+        "Source, language and availability filters.",
+        "Book detail provenance and a local browser shelf."
+      ],
+      "limits": "Catalog coverage and availability depend on upstream services. Shared-backend features need their own qualification.",
+      "platforms": [
+        "Web"
+      ],
+      "version": null,
+      "related": [],
+      "live": "https://librarian.thecreatingco.com/",
+      "screenshot": "/software/screenshots/librarian.png",
+      "caption": "Current browser edition, captured 23 October 2026 in an empty session."
+    },
+    {
+      "slug": "bounce",
+      "name": "Bounce",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "A local music library and player.",
+      "features": [
+        "Browse songs, albums and artists with search and sorting.",
+        "Local file playback, shuffle, repeat and playlists.",
+        "Cover art, tag reading and saved library preferences."
+      ],
+      "limits": "Codec support depends on the platform. Source and browser editions do not establish a signed installer for every OS.",
+      "platforms": [
+        "Native source",
+        "Web edition"
+      ],
+      "version": null,
+      "related": [],
+      "live": "https://bounce.thecreatingco.com/browser/",
+      "screenshot": "/software/screenshots/bounce.png",
+      "caption": "Current browser edition, captured 23 October 2026 in an empty session."
+    },
+    {
+      "slug": "reclaim",
+      "name": "Reclaim",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Review Mac storage and quarantine deliberately.",
+      "features": [
+        "Native storage-review and reversible-quarantine workflow.",
+        "A separate browser edition provides read-only file review.",
+        "The current native interface is the storage cleaner panel."
+      ],
+      "limits": "Quarantine is reversible until it is emptied, including by an enabled retention policy. Old operator overlays are disabled; Windows support is not qualified.",
+      "platforms": [
+        "macOS alpha",
+        "Read-only Web"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "weblab",
+      "name": "WebLab",
+      "family": "Creating Co",
+      "status": "Local prototype",
+      "summary": "A bounded website checkup with an inspectable report.",
+      "features": [
+        "Inspect homepage metadata, headings, links and form labels.",
+        "Check a bounded set of links and static layout widths.",
+        "Download a JSON report with explicit unavailable checks."
+      ],
+      "limits": "The local service is loopback-only. Its single HTML request timing is not a Core Web Vitals or Lighthouse score.",
+      "platforms": [
+        "Local Node service"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "animate",
+      "name": "Animate",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Frame-by-frame drawing and tween animation in the browser.",
+      "features": [
+        "Draw frames and add transform tweens.",
+        "GIF and MP4 export paths.",
+        "Scoped Lottie export for eligible vector tween layers."
+      ],
+      "limits": "Lottie export skips redrawn frame layers and flood-filled layers rather than claiming full conversion.",
+      "platforms": [
+        "Web"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "moodboard",
+      "name": "Moodboard",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "An infinite canvas for visual references.",
+      "features": [
+        "Arrange visual references on a board.",
+        "Browser-based workspace from the Creating Co app family."
+      ],
+      "limits": "Feature and release qualification remains incomplete; no native installer is advertised.",
+      "platforms": [
+        "Web"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "portfolio-studio",
+      "name": "Portfolio Studio",
+      "family": "Creating Co",
+      "status": "Beta",
+      "summary": "Build a one-page portfolio for visual work.",
+      "features": [
+        "A dedicated portfolio-builder workspace.",
+        "Part of the Creating Co visual-tool family."
+      ],
+      "limits": "Distinct from this personal website. Detailed publishing and export qualification remains incomplete.",
+      "platforms": [
+        "Web"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "sattari-audio",
+      "name": "Sattari Audio",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "A family of native audio tools with shared foundations.",
+      "features": [
+        "Mix, Create and Vocal organize processor chains; Stack layers instruments.",
+        "Flagship tuning, analysis, MIDI and remix tools remain separately meaningful.",
+        "Shared modules power both individual wrappers and rack slots."
+      ],
+      "limits": "These are internal builds. DAW, listening, installation and release gates remain. The suite\u2019s GPL summary conflicts with the pinned JUCE AGPL/commercial license; no installer or working updater is offered.",
+      "platforms": [
+        "Native plugin source"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "sattari-mix",
+      "name": "Sattari Mix",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Build a mix chain from shared processors.",
+      "features": [
+        "Fourteen-module chain rack documented in the suite inventory.",
+        "Editable processing order and classic chain presets."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "sattari-create",
+      "name": "Sattari Create",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "A rack for creative audio processing.",
+      "features": [
+        "Ten creative-effect modules documented in the rack inventory.",
+        "A chain-based host sharing DSP with individual wrappers."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "sattari-vocal",
+      "name": "Sattari Vocal",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Arrange a focused vocal processing chain.",
+      "features": [
+        "Four shared vocal modules documented in the rack inventory.",
+        "Classic vocal-chain presets remain within the host."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "sattari-stack",
+      "name": "Sattari Stack",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Layer instruments from a shared MIDI performance.",
+      "features": [
+        "Parallel instrument layers receive the same MIDI.",
+        "Per-layer level, pan, key range and transposition."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "auto-pitch",
+      "name": "Sattari Auto Pitch",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Explore tuning and captured-note correction.",
+      "features": [
+        "Monophonic correction with a separate polyphonic tonal path.",
+        "Scale and MIDI targeting, generated harmony and Key Map."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "autokey",
+      "name": "Sattari Key / AutoKey",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Analyze song key and tempo for connected tools.",
+      "features": [
+        "Full-song, drag/drop and live analysis source.",
+        "Fixed key lock or confidence-gated Dynamic Follow."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "stemdeck",
+      "name": "StemDeck",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "A remix instrument with a separate browser workspace.",
+      "features": [
+        "Four-deck native remix instrument source.",
+        "Shared suite foundations and an independently evolving web edition."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "harmony",
+      "name": "Sattari Harmony",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Build key-aware harmony voices.",
+      "features": [
+        "Diatonic harmony with scale or chord-track follow.",
+        "Auto-tune and choir-doubler controls in the source."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "maqam",
+      "name": "Sattari Maqam",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Explore quarter-tone tuning.",
+      "features": [
+        "Quarter-tone correction for maqam-oriented scales.",
+        "A dedicated tuning tool in the Sattari vocal family."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "voxkey",
+      "name": "Sattari VoxKey",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Turn a vocal performance into MIDI.",
+      "features": [
+        "Voice-to-MIDI source implementation.",
+        "Appears in both vocal and composer families as one product."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "sattari-arp",
+      "name": "Sattari Arp",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Shape MIDI into arpeggiated patterns.",
+      "features": [
+        "MIDI arpeggiator within the Sattari composer family.",
+        "Key and tempo context documented in the suite inventory."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "sub-conjurer",
+      "name": "Sattari Sub Conjurer",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Shape a dedicated low-end voice.",
+      "features": [
+        "A standalone low-end and sub-generation tool.",
+        "Retained outside the shared rack-module list."
+      ],
+      "limits": "Internal source build; host acceptance, listening, installation and licensing qualification remain. No public package is offered.",
+      "platforms": [
+        "Native source"
+      ],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "entropy",
+      "name": "Entropy",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Freeze, scrub and reshape a cloud of audio grains.",
+      "features": [
+        "Live-input circular capture and granular freeze.",
+        "Separate spectral-freeze path and modulation controls.",
+        "Preset and randomization workflows documented in native source."
+      ],
+      "limits": "This is the native granular engine historically stored in mk-ultra. It is distinct from the later MK ULTRA browser atmosphere prototype. Format targets in source are not a qualified release.",
+      "platforms": [
+        "Native plugin source"
+      ],
+      "version": null,
+      "related": [
+        "mk-ultra",
+        "life"
+      ]
+    },
+    {
+      "slug": "mk-ultra",
+      "name": "MK ULTRA",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "A playable browser atmosphere experiment.",
+      "features": [
+        "Four layers: Foundation, Texture, Events and Space.",
+        "Capture four scenes and morph between them.",
+        "Browser Web Audio with explicit audio enable and play controls."
+      ],
+      "limits": "The browser prototype is not a native app or DAW plugin. The similarly named repository also preserves the separate Entropy engine.",
+      "platforms": [
+        "Local Web prototype"
+      ],
+      "version": null,
+      "related": [
+        "entropy",
+        "life"
+      ]
+    },
+    {
+      "slug": "poly",
+      "name": "POLY",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Explore a note editor with simulated chord data.",
+      "features": [
+        "Select synthetic notes and edit target, correction, drift and vibrato.",
+        "Independent A/B banks with undo and redo.",
+        "Local session persistence and visual curve comparison."
+      ],
+      "limits": "Illustrative interaction only: no audio is loaded, analyzed, played or processed. It is not a DAW plugin.",
+      "platforms": [
+        "Local Web prototype"
+      ],
+      "version": null,
+      "related": [],
+      "screenshot": "/software/screenshots/poly.jpg",
+      "caption": "Historical local prototype capture. All notes and analysis shown are simulated; no audio processing."
+    },
+    {
+      "slug": "precision-bass",
+      "name": "Precision Bass",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "Render a precisely tuned sine voice to WAV.",
+      "features": [
+        "Hz or fractional MIDI tuning with a selectable reference.",
+        "Pitch breakpoints, phase and a linear attack/release envelope.",
+        "Deterministic offline PCM16 WAV rendering and measurements."
+      ],
+      "limits": "This verified slice is an offline Python renderer. It is not a released real-time instrument or DAW plugin.",
+      "platforms": [
+        "Local Python renderer"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "binaural",
+      "name": "Sattari Binaural",
+      "family": "Sattari",
+      "status": "Internal build",
+      "summary": "Blend a stereo track with independently offset tones.",
+      "features": [
+        "Center and difference controls define left/right tone frequencies.",
+        "Separate dry and tone levels with bypass.",
+        "Universal macOS AU/VST3 candidate bundles have been inspected."
+      ],
+      "limits": "Current M4 DAW and release acceptance remain blocked. Unsigned candidates and numerical tests do not establish host readiness. No health or therapeutic effects are claimed.",
+      "platforms": [
+        "macOS candidate"
+      ],
+      "version": "0.1.0",
+      "related": []
+    },
+    {
+      "slug": "life",
+      "name": "Life",
+      "family": "Sattari",
+      "status": "Concept",
+      "summary": "A next-version direction joining transformation and generation.",
+      "features": [
+        "Integration checkpoint preserves an incoming-audio transformer direction.",
+        "A separate generator mode is planned."
+      ],
+      "limits": "This is a preservation and integration scaffold, not a built Life application. No product identifier, binary or installer is qualified.",
+      "platforms": [],
+      "version": null,
+      "related": [
+        "entropy",
+        "mk-ultra"
+      ]
+    },
+    {
+      "slug": "g-funk",
+      "name": "G Funk",
+      "family": "Sattari",
+      "status": "Concept",
+      "summary": "A native instrument project in preparation.",
+      "features": [
+        "A dedicated instrument plan is being prepared."
+      ],
+      "limits": "No implementation, binary, audio render or screenshot is verified yet. Planned AU, VST3 and standalone formats are not current support. Distribution is on hold pending build and license qualification.",
+      "platforms": [],
+      "version": null,
+      "related": [
+        "sattari-audio"
+      ]
+    },
+    {
+      "slug": "ghostdrop",
+      "name": "GhostDrop",
+      "family": "Independent",
+      "status": "Local prototype",
+      "summary": "An expiring-file sharing prototype under review.",
+      "features": [
+        "Local expiry and deletion behavior has been reviewed.",
+        "Source identity is preserved separately from the hosted service."
+      ],
+      "limits": "Hosted scheduling, retention, deletion monitoring and deployment readiness are not qualified. No public upload service is advertised.",
+      "platforms": [
+        "Local server prototype"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "sweet",
+      "name": "SWEET",
+      "family": "Independent",
+      "status": "Local prototype",
+      "summary": "A shared-platform experiment for visual, video and audio tools.",
+      "features": [
+        "The landed Visual phase draws basic geometry and an infinite grid.",
+        "Perspective and orthographic camera modes.",
+        "Video and audio remain architectural directions."
+      ],
+      "limits": "The Phase 0 renderer is not three completed professional applications. Do not confuse it with the current TypeScript-based Luma editor.",
+      "platforms": [
+        "Rust / wgpu source"
+      ],
+      "version": null,
+      "related": []
+    },
+    {
+      "slug": "cymatic-generator",
+      "name": "Cymatic Generator",
+      "family": "Sattari",
+      "status": "Local prototype",
+      "summary": "A browser experiment in sound-inspired patterns.",
+      "features": [
+        "Chladni Sand Plate, Water Membrane and Resonance Lattice scenes.",
+        "PNG and WebM export paths in the prototype source."
+      ],
+      "limits": "An internal visual prototype; scientific accuracy, audio measurement and production release are not established.",
+      "platforms": [
+        "Web prototype"
+      ],
+      "version": null,
+      "related": []
+    }
+  ],
+  "components": [
+    {
+      "name": "Sattari Align",
+      "slug": "align"
+    },
+    {
+      "name": "Sattari Auto Pitch",
+      "slug": "auto-pitch"
+    },
+    {
+      "name": "Sattari Compass",
+      "slug": "brain"
+    },
+    {
+      "name": "Sattari Bus",
+      "slug": "bus"
+    },
+    {
+      "name": "Sattari Chop",
+      "slug": "chop"
+    },
+    {
+      "name": "Sattari Clean",
+      "slug": "clean"
+    },
+    {
+      "name": "Sattari Comp",
+      "slug": "comp"
+    },
+    {
+      "name": "Sattari Create",
+      "slug": "create"
+    },
+    {
+      "name": "Sattari De-Ess",
+      "slug": "deess"
+    },
+    {
+      "name": "Sattari Double",
+      "slug": "double"
+    },
+    {
+      "name": "Sattari Echo",
+      "slug": "echo"
+    },
+    {
+      "name": "Sattari 808",
+      "slug": "eightoheight"
+    },
+    {
+      "name": "Sattari EQ",
+      "slug": "eq"
+    },
+    {
+      "name": "Sattari Face",
+      "slug": "face"
+    },
+    {
+      "name": "Sattari Gate",
+      "slug": "gate"
+    },
+    {
+      "name": "Sattari Glass Choir",
+      "slug": "glass-choir"
+    },
+    {
+      "name": "Sattari Granulator",
+      "slug": "granulator"
+    },
+    {
+      "name": "Sattari Harmony",
+      "slug": "harmony"
+    },
+    {
+      "name": "Sattari Heat",
+      "slug": "heat"
+    },
+    {
+      "name": "Sattari Image",
+      "slug": "imager"
+    },
+    {
+      "name": "Sattari Maqam",
+      "slug": "maqam"
+    },
+    {
+      "name": "Sattari Meter",
+      "slug": "meter"
+    },
+    {
+      "name": "Sattari Mix",
+      "slug": "mix"
+    },
+    {
+      "name": "Sattari Modular FX / Instrument",
+      "slug": "modular"
+    },
+    {
+      "name": "Sattari Morph",
+      "slug": "morph"
+    },
+    {
+      "name": "Sattari Multiband",
+      "slug": "multiband"
+    },
+    {
+      "name": "Sattari Peak",
+      "slug": "peak"
+    },
+    {
+      "name": "Sattari Pulse",
+      "slug": "pulse"
+    },
+    {
+      "name": "Sattari Rhythm Genie",
+      "slug": "rhythm-genie"
+    },
+    {
+      "name": "Sattari Riser",
+      "slug": "riser"
+    },
+    {
+      "name": "Sattari Royal Chain",
+      "slug": "royal-chain"
+    },
+    {
+      "name": "Sattari Arp",
+      "slug": "sattari-arp"
+    },
+    {
+      "name": "Sattari Scaler",
+      "slug": "scaler"
+    },
+    {
+      "name": "Sattari Scope",
+      "slug": "scope"
+    },
+    {
+      "name": "Sattari Shimmer",
+      "slug": "shimmer"
+    },
+    {
+      "name": "Side Chain Master",
+      "slug": "side-chain-master"
+    },
+    {
+      "name": "Sattari Key",
+      "slug": "song-key"
+    },
+    {
+      "name": "Sattari Space",
+      "slug": "space"
+    },
+    {
+      "name": "Sattari Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Sattari StemDeck",
+      "slug": "stemdeck"
+    },
+    {
+      "name": "Sub Conjurer",
+      "slug": "sub-conjurer"
+    },
+    {
+      "name": "Sattari Transient",
+      "slug": "transient"
+    },
+    {
+      "name": "Sattari Tuner",
+      "slug": "tuner"
+    },
+    {
+      "name": "Sattari Vocal",
+      "slug": "vocal"
+    },
+    {
+      "name": "Sattari Vocal Master",
+      "slug": "vocal-master"
+    },
+    {
+      "name": "Sattari Vocoder",
+      "slug": "vocoder"
+    },
+    {
+      "name": "Sattari VoxKey",
+      "slug": "voxkey"
+    },
+    {
+      "name": "Sattari VoxSynth",
+      "slug": "voxsynth"
+    },
+    {
+      "name": "Sattari Warble",
+      "slug": "warble"
+    },
+    {
+      "name": "Sattari Warp",
+      "slug": "warp"
+    }
+  ]
+}

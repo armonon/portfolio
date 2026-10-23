@@ -1340,22 +1340,22 @@ const projects: Project[] = [
     id: "sattari-suite",
     title: "Sattari Audio",
     section: "software",
-    subtitle: "Installer + plugin suite for music production",
+    subtitle: "Native audio tools in development",
     description:
-      "A one-download Sattari Hub that installs and updates the full Sattari Audio line — the Entropy granular engine, Auto Pitch vocal tuning, and the StemDeck DJ app — as AU, VST3, and standalone builds, with an over-the-air update feed. thecreateco's native audio suite.",
-    tech: ["JUCE 8", "C++", "AU / VST3", "macOS", "Auto-updater"],
+      "A family of internal audio builds with shared processing foundations, including Auto Pitch, key analysis, remix tools and modular racks. Public installer, updater and release qualification remain incomplete. Explore the current scope and development status in the software directory.",
+    tech: ["JUCE", "C++", "Internal builds"],
     points: [
-      "One Hub installs and updates every Sattari plugin and app from a single place.",
-      "Bundles the Entropy granular engine, Auto Pitch vocal tuning, and the StemDeck DJ app.",
-      "Ships AU/VST3/standalone builds with an over-the-air Product Radar update feed."
+      "Shared DSP modules support individual wrappers and rack hosts.",
+      "Flagship tuning, analysis and remix tools remain separately meaningful products.",
+      "No newly qualified public installer or functioning updater is claimed; build, DAW, listening and licensing review remain."
     ],
-    live: "https://sattari-audio-suite.netlify.app",
-    liveLabel: "Visit site",
+    live: "/software/sattari-audio/",
+    liveLabel: "Development status",
     github: "#",
     label: "Audio suite",
     video: "/videos/sattari-suite-demo.mp4",
     image: "/photos/sattari-suite-clip.svg",
-    status: "Public alpha",
+    status: "Internal builds",
     studio: true
   },
   {
@@ -2024,6 +2024,7 @@ function App() {
           </div>
 
           <div className="flex items-center gap-2">
+            <a href="/software/" className="rounded-full px-3 py-2 text-[13px] font-medium text-ink">Software</a>
             <a
               href={STUDIO_URL}
               target="_blank"
@@ -2566,6 +2567,7 @@ function App() {
             </span>
             <div className="flex flex-wrap gap-5">
               <a href={STUDIO_URL} target="_blank" rel="noreferrer" className="hover:text-ink">thecreatingco.com</a>
+              <a href="/software/" className="hover:text-ink">Software</a>
               <a href="#/product-radar" className="hover:text-ink">Product Radar</a>
               <a href="https://github.com/armonon" target="_blank" rel="noreferrer" className="hover:text-ink">GitHub</a>
               <span>© 2026</span>
