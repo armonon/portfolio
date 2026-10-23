@@ -1,0 +1,3 @@
+:root{--bg:#e9ede9;--ink:#24332d;--accent:#3b6251;color-scheme:light}
+.opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening h1{font-size:clamp(67px,8.7vw,125px);max-width:16ch}.purpose-visual{background:#d7e1d8;border:0}.scope-component-list{border-top:1px solid var(--accent)}.family-links{background:#d7e1d8}
+@media(max-width:600px){.hero-wrap{display:block}.opening{padding:55px 25px;margin:0;border-left:0}.opening h1{font-size:clamp(49px,11.7vw,68px)}.purpose-visual{margin:0 15px;padding:25px 15px;transform:none}.purpose-visual .motif-word{font-size:150px!important}.story-section .feature h3{font-size:27px}.opening .deck{font-size:18px}.release-section h2{font-size:35px}}

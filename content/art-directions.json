@@ -421,5 +421,223 @@
     ],
     "visual_html": "<div style=\"max-width:700px;margin:auto;padding:15px\"><div style=\"border:1px solid currentColor;border-radius:30px 30px 30px 0;padding:30px;font:34px Georgia,serif;max-width:80%\">A conversation.</div><div style=\"background:var(--accent);color:var(--bg);border-radius:30px 30px 0 30px;padding:30px;font:34px Georgia,serif;max-width:80%;margin:25px 0 0 auto\">With boundaries.</div></div>",
     "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.purpose-visual{max-width:1150px}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(65px,9vw,125px)}.purpose-visual{max-width:900px;margin-inline:auto;border:0;background:#e5eee8;border-radius:45px}.story-spreads .feature:last-child{grid-column:1/-1;max-width:900px}.release-section{background:#dee8df}"
+  },
+  {
+    "slug": "sattari-audio",
+    "title": "A studio of\nconnected ideas.",
+    "layout": "signal-atlas",
+    "motif": "custom",
+    "story": "rows",
+    "bg": "#e9ede9",
+    "ink": "#24332d",
+    "accent": "#3b6251",
+    "theme": "The studio signal atlas",
+    "deck": "Instruments, vocal tools and shared processors. One family, with room for different ways of making music.",
+    "heads": [
+      "Build a chain or a layer",
+      "Follow the meaningful tools",
+      "Understand the shared foundations"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M160 150H330 M330 150V60H590 M330 150H590 M330 150V240H590\"/><circle cx=\"160\" cy=\"150\" r=\"28\"/><rect x=\"590\" y=\"35\" width=\"155\" height=\"50\" rx=\"3\"/><rect x=\"590\" y=\"125\" width=\"155\" height=\"50\" rx=\"3\"/><rect x=\"590\" y=\"215\" width=\"155\" height=\"50\" rx=\"3\"/></g><g fill=\"currentColor\" font-family=\"monospace\" font-size=\"18\"><text x=\"625\" y=\"66\">AUDIO</text><text x=\"625\" y=\"156\">MIDI</text><text x=\"625\" y=\"246\">VOICE</text></g></svg>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening h1{font-size:clamp(67px,8.7vw,125px);max-width:16ch}.purpose-visual{background:#d7e1d8;border:0}.scope-component-list{border-top:1px solid var(--accent)}.family-links{background:#d7e1d8}"
+  },
+  {
+    "slug": "sattari-mix",
+    "title": "Build the chain.\nFind the balance.",
+    "layout": "mix-console",
+    "motif": "custom",
+    "story": "ledger",
+    "bg": "#182020",
+    "ink": "#f0f3e8",
+    "accent": "#c1d397",
+    "theme": "A mix-console signal path",
+    "deck": "A source-stage rack for shaping a mix with shared processors and editable order.",
+    "heads": [
+      "A focused processor roster",
+      "Keep the order editable"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"170\" y=\"25\" width=\"150\" height=\"250\"/><circle cx=\"245\" cy=\"90\" r=\"25\"/><path d=\"M245 135V245\"/><path d=\"M225 175H265\" stroke-width=\"10\"/><rect x=\"360\" y=\"25\" width=\"150\" height=\"250\"/><circle cx=\"435\" cy=\"90\" r=\"25\"/><path d=\"M435 135V245\"/><path d=\"M415 195H455\" stroke-width=\"10\"/><rect x=\"550\" y=\"25\" width=\"150\" height=\"250\"/><circle cx=\"625\" cy=\"90\" r=\"25\"/><path d=\"M625 135V245\"/><path d=\"M605 215H645\" stroke-width=\"10\"/></g></svg>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.opening{padding-right:15px}.purpose-visual{margin:50px 45px 0 0;padding:20px;border:0}.purpose-visual{background:#26322e;border:1px solid #5c6e5a;border-radius:8px}.story-ledger h3{font-size:24px;text-transform:uppercase}.release-section{background:#2c382f}"
+  },
+  {
+    "slug": "sattari-create",
+    "title": "Let the signal\ntake a detour.",
+    "layout": "effects-desk",
+    "motif": "custom",
+    "story": "spreads",
+    "bg": "#eee2d7",
+    "ink": "#382d34",
+    "accent": "#86415e",
+    "theme": "An experimental effects desk",
+    "deck": "A creative-effects rack for turning the chain itself into part of the idea.",
+    "heads": [
+      "Explore the effect palette",
+      "Connect shared processing"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M70 150H150M340 150C365 50 385 50 410 150M600 150C625 250 645 250 670 150M860 150H890\"/><rect x=\"150\" y=\"65\" width=\"190\" height=\"170\" rx=\"12\"/><circle cx=\"245\" cy=\"115\" r=\"20\"/><circle cx=\"245\" cy=\"190\" r=\"10\"/><rect x=\"410\" y=\"65\" width=\"190\" height=\"170\" rx=\"12\"/><circle cx=\"505\" cy=\"115\" r=\"20\"/><circle cx=\"505\" cy=\"190\" r=\"10\"/><rect x=\"670\" y=\"65\" width=\"190\" height=\"170\" rx=\"12\"/><circle cx=\"765\" cy=\"115\" r=\"20\"/><circle cx=\"765\" cy=\"190\" r=\"10\"/></g></svg>",
+    "css": ".opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(67px,8vw,115px)}.purpose-visual{background:#dec6c9;transform:rotate(-1deg);border:0}.story-spreads h3{font:34px Georgia,serif}.release-section{background:#ddc9c7}"
+  },
+  {
+    "slug": "sattari-vocal",
+    "title": "Give the voice\na considered chain.",
+    "layout": "vocal-booth",
+    "motif": "custom",
+    "story": "annotations",
+    "bg": "#eae4e9",
+    "ink": "#372e3e",
+    "accent": "#725174",
+    "theme": "The focused vocal booth",
+    "deck": "A vocal-processing host built around a small shared set of processors and editable chain presets.",
+    "heads": [
+      "Keep the vocal scope focused",
+      "Start with a chain"
+    ],
+    "visual_html": "<div style=\"text-align:center;padding:35px 0\"><span class=\"vocal-word\" style=\"font-family:Georgia,serif;font-style:italic\">Voice.</span><p style=\"font:11px monospace;letter-spacing:.2em;margin-top:30px\">INPUT \u2192 CHAIN \u2192 OUTPUT</p></div>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening h1{font-family:Georgia,serif;font-weight:400;max-width:17ch}.purpose-visual{border:0;background:#d8cadc;border-radius:120px 120px 0 0}.story-annotations h3{font-family:Georgia,serif;font-size:36px}.release-section{background:#d9cfdc}.vocal-word{display:block;font-size:clamp(80px,13vw,170px);letter-spacing:-.06em;line-height:1}@media(max-width:600px){.vocal-word{font-size:clamp(80px,28vw,120px)}}"
+  },
+  {
+    "slug": "sattari-stack",
+    "title": "One performance.\nMore than one voice.",
+    "layout": "keyboard-layers",
+    "motif": "custom",
+    "story": "rows",
+    "bg": "#20212c",
+    "ink": "#f1f0ff",
+    "accent": "#c4b7ff",
+    "theme": "A layered keyboard rig",
+    "deck": "Parallel instruments share the same MIDI performance, with their place in the layer still yours to shape.",
+    "heads": [
+      "Play the layers together",
+      "Give each layer a place"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M200 65L570 30L710 85L340 125Z\"/><path d=\"M245 130L615 95L755 150L385 190Z\"/><path d=\"M290 195L660 160L800 215L430 255Z\"/></g></svg>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.opening{padding-right:15px}.purpose-visual{margin:50px 45px 0 0;padding:20px;border:0}.purpose-visual{background:#302d43}.story-rows .feature{padding-block:45px}.story-rows h3{font-size:35px}.release-section{background:#343247}"
+  },
+  {
+    "slug": "auto-pitch",
+    "title": "Keep the note.\nShape the line.",
+    "layout": "pitch-editing",
+    "motif": "custom",
+    "story": "timeline",
+    "bg": "#e9edf1",
+    "ink": "#293448",
+    "accent": "#405d88",
+    "theme": "A pitch-editing study",
+    "deck": "Explore correction, scale context and captured-note work in the native tuning source.",
+    "heads": [
+      "Separate the tonal paths",
+      "Choose the musical target"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M80 55H820\" stroke=\"currentColor\" opacity=\".18\"/><path d=\"M80 90H820\" stroke=\"currentColor\" opacity=\".18\"/><path d=\"M80 125H820\" stroke=\"currentColor\" opacity=\".18\"/><path d=\"M80 160H820\" stroke=\"currentColor\" opacity=\".18\"/><path d=\"M80 195H820\" stroke=\"currentColor\" opacity=\".18\"/><path d=\"M80 230H820\" stroke=\"currentColor\" opacity=\".18\"/><rect x=\"120\" y=\"160\" width=\"85\" height=\"18\" rx=\"6\" fill=\"currentColor\"/><rect x=\"230\" y=\"125\" width=\"85\" height=\"18\" rx=\"6\" fill=\"currentColor\"/><rect x=\"340\" y=\"90\" width=\"85\" height=\"18\" rx=\"6\" fill=\"currentColor\"/><rect x=\"450\" y=\"160\" width=\"85\" height=\"18\" rx=\"6\" fill=\"currentColor\"/><rect x=\"560\" y=\"125\" width=\"85\" height=\"18\" rx=\"6\" fill=\"currentColor\"/><rect x=\"670\" y=\"90\" width=\"85\" height=\"18\" rx=\"6\" fill=\"currentColor\"/></svg>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening h1{font-size:clamp(68px,9vw,130px);max-width:16ch}.purpose-visual{background:#d6e0ee;border:0;border-left:3px solid var(--accent)}.story-timeline{grid-template-columns:1fr 1fr}.feature h3{font-size:35px}.release-section{background:#d0dbe8}"
+  },
+  {
+    "slug": "autokey",
+    "title": "Find a center.\nFollow the session.",
+    "layout": "key-compass",
+    "motif": "custom",
+    "story": "ledger",
+    "bg": "#e6e9dd",
+    "ink": "#323b2a",
+    "accent": "#5d6d39",
+    "theme": "The session-key compass",
+    "deck": "Key and tempo analysis groundwork, with fixed-key and confidence-gated follow directions.",
+    "heads": [
+      "Read the musical context",
+      "Hold or follow the key"
+    ],
+    "visual_html": "<svg viewBox=\"300 0 300 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><circle cx=\"450\" cy=\"150\" r=\"112\" stroke=\"currentColor\" fill=\"none\"/><path d=\"M540.0 150.0L562.0 150.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M527.9 195.0L547.0 206.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M495.0 227.9L506.0 247.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M450.0 240.0L450.0 262.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M405.0 227.9L394.0 247.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M372.1 195.0L353.0 206.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M360.0 150.0L338.0 150.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M372.1 105.0L353.0 94.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M405.0 72.1L394.0 53.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M450.0 60.0L450.0 38.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M495.0 72.1L506.0 53.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M527.9 105.0L547.0 94.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M450 150L500 60\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"450\" cy=\"150\" r=\"7\" fill=\"currentColor\"/></svg>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.opening{padding-right:15px}.purpose-visual{margin:50px 45px 0 0;padding:20px;border:0}.opening h1{font-size:clamp(63px,6.9vw,100px)}.purpose-visual{border:1px solid #929f7c;border-radius:50%;padding:35px;background:#d5dec4}.purpose-visual .illustration-note{padding-inline:20px;text-align:center}.story-ledger h3{text-transform:uppercase}.release-section{background:#cdd7bc}.purpose-visual svg{height:260px}"
+  },
+  {
+    "slug": "harmony",
+    "title": "More voices.\nA shared direction.",
+    "layout": "vocal-score",
+    "motif": "custom",
+    "story": "annotations",
+    "bg": "#f2eadd",
+    "ink": "#352f29",
+    "accent": "#7b573b",
+    "theme": "A vocal harmony score",
+    "deck": "A key-aware harmony tool with source controls for diatonic voices and vocal doubling.",
+    "heads": [
+      "Follow the musical key",
+      "Shape the vocal texture"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g transform=\"translate(0 0)\"><path d=\"M100 25H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 34H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 43H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 52H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 61H800\" stroke=\"currentColor\" opacity=\".3\"/><ellipse cx=\"220\" cy=\"60\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M234 60V10\" stroke=\"currentColor\"/><ellipse cx=\"380\" cy=\"42\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M394 42V-8\" stroke=\"currentColor\"/><ellipse cx=\"540\" cy=\"60\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M554 60V10\" stroke=\"currentColor\"/><ellipse cx=\"700\" cy=\"42\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M714 42V-8\" stroke=\"currentColor\"/></g><g transform=\"translate(0 88)\"><path d=\"M100 25H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 34H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 43H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 52H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 61H800\" stroke=\"currentColor\" opacity=\".3\"/><ellipse cx=\"220\" cy=\"60\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M234 60V10\" stroke=\"currentColor\"/><ellipse cx=\"380\" cy=\"42\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M394 42V-8\" stroke=\"currentColor\"/><ellipse cx=\"540\" cy=\"60\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M554 60V10\" stroke=\"currentColor\"/><ellipse cx=\"700\" cy=\"42\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M714 42V-8\" stroke=\"currentColor\"/></g><g transform=\"translate(0 176)\"><path d=\"M100 25H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 34H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 43H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 52H800\" stroke=\"currentColor\" opacity=\".3\"/><path d=\"M100 61H800\" stroke=\"currentColor\" opacity=\".3\"/><ellipse cx=\"220\" cy=\"60\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M234 60V10\" stroke=\"currentColor\"/><ellipse cx=\"380\" cy=\"42\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M394 42V-8\" stroke=\"currentColor\"/><ellipse cx=\"540\" cy=\"60\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M554 60V10\" stroke=\"currentColor\"/><ellipse cx=\"700\" cy=\"42\" rx=\"14\" ry=\"9\" fill=\"currentColor\"/><path d=\"M714 42V-8\" stroke=\"currentColor\"/></g></svg>",
+    "css": ".opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(65px,8.2vw,118px)}.purpose-visual{background:#e8d7bd;border:0}.story-heading,.feature h3{font-family:Georgia,serif}.feature p{font-family:Georgia,serif;font-size:21px}.release-section{background:#e2d5c0}"
+  },
+  {
+    "slug": "maqam",
+    "title": "Listen between\nthe familiar steps.",
+    "layout": "interval-study",
+    "motif": "custom",
+    "story": "notebook",
+    "bg": "#173c40",
+    "ink": "#f2f1de",
+    "accent": "#c5dcb3",
+    "theme": "A microtonal interval study",
+    "deck": "A dedicated tuning direction for quarter-tone correction and maqam-oriented scales.",
+    "heads": [
+      "Explore the finer divisions",
+      "A focused vocal tool"
+    ],
+    "visual_html": "<svg viewBox=\"300 0 300 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><circle cx=\"450\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M538.0 150.0L560.0 150.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M535.0 172.8L556.3 178.5\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M526.2 194.0L545.3 205.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M512.2 212.2L527.8 227.8\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M494.0 226.2L505.0 245.3\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M472.8 235.0L478.5 256.3\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M450.0 238.0L450.0 260.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M427.2 235.0L421.5 256.3\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M406.0 226.2L395.0 245.3\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M387.8 212.2L372.2 227.8\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M373.8 194.0L354.7 205.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M365.0 172.8L343.7 178.5\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M362.0 150.0L340.0 150.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M365.0 127.2L343.7 121.5\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M373.8 106.0L354.7 95.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M387.8 87.8L372.2 72.2\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M406.0 73.8L395.0 54.7\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M427.2 65.0L421.5 43.7\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M450.0 62.0L450.0 40.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M472.8 65.0L478.5 43.7\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M494.0 73.8L505.0 54.7\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M512.2 87.8L527.8 72.2\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M526.2 106.0L545.3 95.0\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M535.0 127.2L556.3 121.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"450\" y=\"178\" fill=\"currentColor\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"90\">\u00bc</text></svg>",
+    "css": ".hero-wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.opening{padding-right:15px}.purpose-visual{margin:50px 45px 0 0;padding:20px;border:0}.opening h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(65px,7vw,102px)}.purpose-visual{background:#204b4b;border:0}.story-notebook .feature{border-color:#a4bea2}.story-notebook h3{font-family:Georgia,serif;font-size:35px}.release-section{background:#285352}.purpose-visual svg{height:260px}",
+    "illustration_note": "Illustrative interval divisions, not a claim that every maqam uses equal steps."
+  },
+  {
+    "slug": "voxkey",
+    "title": "From a voice\nto a note event.",
+    "layout": "voice-transducer",
+    "motif": "custom",
+    "story": "chapters",
+    "bg": "#e5edf0",
+    "ink": "#293b43",
+    "accent": "#35657b",
+    "theme": "A voice-to-note transducer",
+    "deck": "A voice-to-MIDI source shared by the vocal and composer sides of Sattari.",
+    "heads": [
+      "Begin with the voice",
+      "Connect the musical families"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M50 150H380\" stroke=\"currentColor\" opacity=\".2\"/><path d=\"M50 150.0 L54 150.822735300852 L58 153.0889475595077 L62 156.23046893937203 L66 159.42000502141525 L70 161.72926977463138 L74 162.31122801653643 L78 160.5749926733808 L82 156.3225642145019 L86 149.822300602787 L90 141.80391461780582 L94 133.3723846295982 L98 125.85146750357534 L102 120.5794132534 L106 118.68808392375854 L110 120.90054618883784 L114 127.38062649470913 L118 137.6610128362953 L122 150.66520969532604 L126 164.82464650969658 L130 178.27760029381704 L134 189.12355161986596 L138 195.697180604516 L142 196.8219430939196 L146 192.0048131871096 L150 181.54122483591738 L154 166.51150659579048 L158 148.6654550416121 L162 130.2079184227128 L166 113.51298062351334 L170 100.80535007680561 L174 93.85318695224552 L178 93.71593232586306 L182 100.58373576323032 L186 113.73273590950905 L190 131.60445093837984 L194 152.00015105154236 L198 172.36480491730583 L202 190.12236681630384 L206 203.01666762659755 L210 209.41109782388037 L214 208.5058080811812 L218 200.44253329669186 L222 186.28275586306262 L226 167.86254016088725 L230 147.54448101993415 L234 127.901379031125 L238 111.37547917912775 L242 99.9600992581698 L246 94.94684671148813 L250 96.77194702101515 L254 104.98092000265159 L258 118.31403094010764 L262 134.8980439590467 L266 152.5152353214354 L270 168.91043953135798 L274 182.09249565285944 L278 190.58837213455658 L282 193.61608673579693 L286 191.15505695135943 L290 183.9078047178971 L294 173.16271214643177 L298 160.5814655766381 L302 147.94492745854558 L306 136.89603745168444 L310 128.71736722627958 L314 124.17442013400819 L318 123.44478506640391 L322 126.13957835618206 L326 131.40936683085556 L330 138.11413409938302 L334 145.02772240563658 L338 151.0428784805109 L342 155.34411684295063 L346 157.52181290342358 L350 157.6111898554913 L354 156.05249220402132 L358 153.58161961601823 L362 151.0717689971566 L366 149.3544279256026 L370 149.0511663994773\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M420 150H515M490 130L515 150L490 170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"570\" y=\"110\" width=\"50\" height=\"18\" rx=\"5\" fill=\"currentColor\"/><rect x=\"635\" y=\"75\" width=\"50\" height=\"18\" rx=\"5\" fill=\"currentColor\"/><rect x=\"700\" y=\"110\" width=\"50\" height=\"18\" rx=\"5\" fill=\"currentColor\"/><rect x=\"765\" y=\"75\" width=\"50\" height=\"18\" rx=\"5\" fill=\"currentColor\"/></svg>",
+    "css": ".opening h1{font-size:clamp(65px,8.4vw,120px);max-width:16ch}.purpose-visual{background:#cfdee6;border:0}.story-chapters h3{font-family:monospace;font-size:28px}.release-section{background:#cedee3}"
+  },
+  {
+    "slug": "sattari-arp",
+    "title": "A note becomes\na pattern.",
+    "layout": "step-sequencer",
+    "motif": "custom",
+    "story": "tracklist",
+    "bg": "#27232c",
+    "ink": "#f4edf0",
+    "accent": "#f2c1d9",
+    "theme": "The arpeggiator step study",
+    "deck": "MIDI arpeggiation within the composer family, with shared key and tempo context.",
+    "heads": [
+      "Shape the MIDI pattern",
+      "Stay in session context"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" opacity=\".2\"><path d=\"M80 30V270\"/><path d=\"M170 30V270\"/><path d=\"M260 30V270\"/><path d=\"M350 30V270\"/><path d=\"M440 30V270\"/><path d=\"M530 30V270\"/><path d=\"M620 30V270\"/><path d=\"M710 30V270\"/><path d=\"M800 30V270\"/></g><rect x=\"90\" y=\"220\" width=\"65\" height=\"19\" rx=\"3\" fill=\"currentColor\"/><rect x=\"180\" y=\"197\" width=\"65\" height=\"19\" rx=\"3\" fill=\"currentColor\"/><rect x=\"270\" y=\"174\" width=\"65\" height=\"19\" rx=\"3\" fill=\"currentColor\"/><rect x=\"360\" y=\"151\" width=\"65\" height=\"19\" rx=\"3\" fill=\"currentColor\"/><rect x=\"450\" y=\"128\" width=\"65\" height=\"19\" rx=\"3\" fill=\"currentColor\"/><rect x=\"540\" y=\"105\" width=\"65\" height=\"19\" rx=\"3\" fill=\"currentColor\"/><rect x=\"630\" y=\"82\" width=\"65\" height=\"19\" rx=\"3\" fill=\"currentColor\"/><rect x=\"720\" y=\"59\" width=\"65\" height=\"19\" rx=\"3\" fill=\"currentColor\"/></svg>",
+    "css": ".opening{text-align:center}.opening h1,.opening .deck{margin-inline:auto}.opening h1{font-size:clamp(65px,9vw,130px);max-width:16ch}.purpose-visual{background:#3b2d40;border:0}.story-tracklist .feature{border-top:3px solid var(--accent)}.story-tracklist h3{font-family:monospace;font-size:25px}.release-section{background:#453248}"
+  },
+  {
+    "slug": "sub-conjurer",
+    "title": "Low end.\nA voice of its own.",
+    "layout": "low-frequency-chamber",
+    "motif": "custom",
+    "story": "spreads",
+    "bg": "#0e1e25",
+    "ink": "#eef4ef",
+    "accent": "#9bdfd0",
+    "theme": "The low-frequency chamber",
+    "deck": "A dedicated sub-generation direction, retained as its own tool outside the shared rack-module roster.",
+    "heads": [
+      "Give the low end a source",
+      "Keep the tool distinct"
+    ],
+    "visual_html": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M50 150H850\" stroke=\"currentColor\" opacity=\".2\"/><path d=\"M50 150.00 L58 155.25 L66 160.46 L74 165.62 L82 170.69 L90 175.64 L98 180.45 L106 185.08 L114 189.52 L122 193.74 L130 197.71 L138 201.42 L146 204.83 L154 207.94 L162 210.72 L170 213.16 L178 215.24 L186 216.96 L194 218.30 L202 219.26 L210 219.82 L218 220.00 L226 219.78 L234 219.17 L242 218.17 L250 216.79 L258 215.03 L266 212.90 L274 210.42 L282 207.61 L290 204.47 L298 201.02 L306 197.28 L314 193.28 L322 189.04 L330 184.57 L338 179.92 L346 175.09 L354 170.12 L362 165.04 L370 159.88 L378 154.66 L386 149.41 L394 144.17 L402 138.96 L410 133.81 L418 128.75 L426 123.81 L434 119.02 L442 114.41 L450 109.99 L458 105.80 L466 101.86 L474 98.18 L482 94.80 L490 91.73 L498 88.99 L506 86.59 L514 84.55 L522 82.87 L530 81.57 L538 80.66 L546 80.14 L554 80.01 L562 80.27 L570 80.92 L578 81.97 L586 83.39 L594 85.19 L602 87.36 L610 89.87 L618 92.73 L626 95.91 L634 99.39 L642 103.15 L650 107.18 L658 111.45 L666 115.94 L674 120.62 L682 125.46 L690 130.44 L698 135.53 L706 140.70 L714 145.93 L722 151.18 L730 156.42 L738 161.62 L746 166.76 L754 171.81 L762 176.73 L770 181.50 L778 186.10 L786 190.49 L794 194.66 L802 198.57 L810 202.21 L818 205.56 L826 208.59 L834 211.30 L842 213.66 L850 215.66\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/></svg>",
+    "css": ".opening{padding-top:120px}.opening h1{font-size:clamp(72px,10vw,144px);max-width:17ch}.purpose-visual{border:0;background:#15313a;border-radius:120px}.story-spreads h3{font-size:38px}.release-section{background:#1c3942}"
   }
 ]

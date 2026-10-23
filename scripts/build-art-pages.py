@@ -41,18 +41,27 @@ for q in profiles:
  if p.get('screenshot'):
   media=f'<section class="media-section" aria-label="Verified project image"><figure><img src="{e(p["screenshot"],quote=True)}" alt="{e(p["name"],quote=True)} project interface" loading="lazy"><figcaption>{e(p["caption"])} <a href="{e(p["screenshot"],quote=True)}">View full size ↗</a></figcaption></figure></section>'
  related=list(p.get('related',[]))
+ if slug=='sattari-audio':related=[x for x in P if P[x]['family']=='Sattari'and x!=slug]
  if p['family']=='Sattari'and slug!='sattari-audio'and'sattari-audio'not in related:related.append('sattari-audio')
  links=''.join(f'<a href="/software/{x}/">{e(P[x]["name"])} ↗</a>'for x in related if x in P)
  live=f'<a class="action" href="{e(p["live"],quote=True)}">Open current web edition ↗</a>'if p.get('live')else'<a class="action" href="#scope">Explore the project ↓</a>'
  title=''.join('<span>'+e(t)+'</span>'for t in q['title'].split('\n'))
- visual=f'<figure class="purpose-visual">{(q.get("visual_html")or motif(q["motif"]))}<figcaption class="illustration-note">Editorial {e(q["theme"].lower())} study / illustrative, not app UI</figcaption></figure>'
+ note=q.get('illustration_note','')
+ visual=f'<figure class="purpose-visual">{(q.get("visual_html")or motif(q["motif"]))}<figcaption class="illustration-note">Editorial {e(q["theme"].lower())} study / illustrative, not app UI{(". "+e(note))if note else ""}</figcaption></figure>'
  opening=f'<section class="opening"><p class="kicker">{e(p["name"])} / {e(q["theme"])}</p><h1>{title}</h1><p class="deck">{e(q["deck"])}</p>{live}<p class="stage-label">{e(p["status"])} · {e(" / ".join(p["platforms"]))}</p></section>'
  story=f'<section class="story-section" id="scope"><p class="kicker">The reviewed project scope</p><h2 class="story-heading">{e(p["summary"])}</h2><div class="story-{q["story"]}">{feature_html}</div></section>'
  release=f'<section class="release-section" id="status"><div><p class="kicker">Where it stands</p><h2>{e(p["status"])}</h2><p>{e(p["limits"])}</p></div><div><p class="kicker">Clear expectations</p><p>This page describes the reviewed project and its current boundaries. No new public installer or plugin binary is offered here.</p><p class="fine">Development status and qualified platform support are different things. Format and release limits remain as stated.</p></div></section>'
  # Reading order deliberately follows the discipline: references before mechanics,
  # or feature chapters before the visual specimen, depending on the art direction.
  order=('<div class="hero-wrap">'+opening+visual+'</div>'+media+story)if q['layout']in['record-store','reading-room']else('<div class="hero-wrap">'+opening+visual+'</div>'+story+media)
- body=order+release+f'<section class="family-links"><a href="/software/">← Software directory</a><div>{links}</div></section>'
+ components=''
+ if slug=='sattari-audio':
+  items=[]
+  for x in D['components']:
+   key=x['slug'];target=key if key in P else ('sattari-'+key if 'sattari-'+key in P else None);name=e(x['name'].replace('${kind}','FX / Instrument'))
+   items.append(f'<li id="component-{key}">'+(f'<a href="/software/{target}/">{name}</a>'if target else name)+'</li>')
+  components='<section class="scope-component-list"><p class="kicker">The source map</p><h2>Shared components &amp; wrappers</h2><p>These names identify source components. Some reuse shared engines or exist as rack presets; this is not a list of separately released installers.</p><ul>'+''.join(items)+'</ul></section>'
+ body=order+components+release+f'<section class="family-links"><a href="/software/">← Software directory</a><div>{links}</div></section>'
  html=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(p["name"])} — {e(q["title"].replace(chr(10)," "))} | Armon Nasiri</title><meta name="description" content="{e(p["summary"],quote=True)}"><link rel="canonical" href="https://armonnasiri.com{path}"><meta property="og:title" content="{e(p["name"],quote=True)}"><meta property="og:description" content="{e(p["summary"],quote=True)}"><meta property="og:url" content="https://armonnasiri.com{path}"><meta name="theme-color" content="{q["bg"]}"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/software/art/editorial.css"><link rel="stylesheet" href="./direction.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="site-brand" href="/">Armon Nasiri <span>/ {e(p["name"])}</span></a><nav aria-label="{e(p["name"],quote=True)}"><a href="#scope">The project</a><a href="#status">Status</a><a href="/software/">All software ↗</a></nav></header><main class="page" id="main">{body}</main><footer class="site-footer"><a href="/">Armon Nasiri</a><span>{e(p["family"])}</span><a href="/software/">All software ↗</a></footer></body></html>'
  (pages/(slug+'.html')).write_text(html)
  css=f':root{{--bg:{q["bg"]};--ink:{q["ink"]};--accent:{q["accent"]};color-scheme:{"dark"if sum(int(q["bg"][i:i+2],16)for i in [1,3,5])<400 else"light"}}}\n'+(styles.get(q['layout'],'')+q.get('css',''))+'\n@media(max-width:600px){.hero-wrap{display:block}.opening{padding:55px 25px;margin:0;border-left:0}.opening h1{font-size:clamp(49px,11.7vw,68px)}.purpose-visual{margin:0 15px;padding:25px 15px;transform:none}.purpose-visual .motif-word{font-size:150px!important}.story-section .feature h3{font-size:27px}.opening .deck{font-size:18px}.release-section h2{font-size:35px}}\n'
