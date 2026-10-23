@@ -1,0 +1,3 @@
+:root{--bg:#e4e9e1;--ink:#29342d;--accent:#366444;color-scheme:light}
+.opening h1{max-width:15ch}.purpose-visual{background:#d2dcce;border:1px solid #879b85;border-radius:10px;box-shadow:inset 0 2px 0 #ffffff88}.motif-flow strong{font:clamp(20px,3.2vw,44px)/1.2 monospace;letter-spacing:-.05em}.story-ledger .feature{padding-block:40px}.story-ledger h3{font-weight:700}.release-section{background:#cdd9c8}
+@media(max-width:600px){.hero-wrap{display:block}.opening{padding:55px 25px;margin:0;border-left:0}.opening h1{font-size:clamp(49px,11.7vw,68px)}.purpose-visual{margin:0 15px;padding:25px 15px;transform:none}.purpose-visual .motif-word{font-size:150px!important}.story-section .feature h3{font-size:27px}.opening .deck{font-size:18px}.release-section h2{font-size:35px}}

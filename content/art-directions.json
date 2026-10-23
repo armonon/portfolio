@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "luma",
+    "title": "Light, layer,\nmake it yours.",
+    "layout": "light-table",
+    "motif": "layers",
+    "story": "rows",
+    "bg": "#f4f2ff",
+    "ink": "#20212b",
+    "accent": "#5b45b0",
+    "theme": "Layered image-making",
+    "deck": "A workspace for layers, masks and the decisions between them.",
+    "heads": [
+      "Layer by layer",
+      "Keep it editable",
+      "Work with the image"
+    ]
+  },
+  {
+    "slug": "form",
+    "title": "Give the idea\na precise form.",
+    "layout": "blueprint",
+    "motif": "solid",
+    "story": "ledger",
+    "bg": "#e9eee9",
+    "ink": "#1c342e",
+    "accent": "#205b4b",
+    "theme": "A digital construction atelier",
+    "deck": "From a measured sketch to the shape you want to make.",
+    "heads": [
+      "Start with constraints",
+      "Build real geometry",
+      "Follow the material"
+    ]
+  },
+  {
+    "slug": "scenepilot",
+    "title": "Find the cut.\nKeep the feeling.",
+    "layout": "cinema",
+    "motif": "film",
+    "story": "chapters",
+    "bg": "#101416",
+    "ink": "#f3f1eb",
+    "accent": "#a3d9c7",
+    "theme": "The music-led editing room",
+    "deck": "Bring the footage toward the music, with an editable first cut as your starting point.",
+    "heads": [
+      "Follow the beat",
+      "Keep the timeline yours",
+      "Work with your media"
+    ]
+  },
+  {
+    "slug": "glyph",
+    "title": "A font starts\nwith a gesture.",
+    "layout": "specimen",
+    "motif": "type",
+    "story": "annotations",
+    "bg": "#faf6e9",
+    "ink": "#28251f",
+    "accent": "#804626",
+    "theme": "A small independent type foundry",
+    "deck": "Draw the character. Refine the space around it.",
+    "heads": [
+      "Draw the letter",
+      "Find the spacing",
+      "Take the type with you"
+    ]
+  },
+  {
+    "slug": "ghost",
+    "title": "From reference\nto construction.",
+    "layout": "atelier",
+    "motif": "pattern",
+    "story": "spreads",
+    "bg": "#eee8dd",
+    "ink": "#33302c",
+    "accent": "#794c3a",
+    "theme": "The pattern-cutting table",
+    "deck": "A garment and object studio where reference and construction meet.",
+    "heads": [
+      "Begin with a reference",
+      "Build the piece",
+      "Keep the construction editable"
+    ]
+  },
+  {
+    "slug": "librarian",
+    "title": "Let curiosity\nleave a trail.",
+    "layout": "reading-room",
+    "motif": "books",
+    "story": "annotations",
+    "bg": "#f3eedf",
+    "ink": "#2c342f",
+    "accent": "#426047",
+    "theme": "A reading room for discovery",
+    "deck": "Discover books without losing the sources that brought you there.",
+    "heads": [
+      "Follow the source",
+      "Keep the context",
+      "Explore deliberately"
+    ]
+  },
+  {
+    "slug": "bounce",
+    "title": "Your library.\nYour listening room.",
+    "layout": "record-store",
+    "motif": "record",
+    "story": "tracklist",
+    "bg": "#eee9de",
+    "ink": "#312b27",
+    "accent": "#944226",
+    "theme": "The personal listening station",
+    "deck": "A local music library and player. Make a little space for listening.",
+    "heads": [
+      "Keep it local",
+      "Find your next listen",
+      "Stay with the music"
+    ]
+  },
+  {
+    "slug": "reclaim",
+    "title": "A clearer Mac.\nA considered decision.",
+    "layout": "workbench",
+    "motif": "trays",
+    "story": "ledger",
+    "bg": "#e4e9e1",
+    "ink": "#29342d",
+    "accent": "#366444",
+    "theme": "The desktop restoration bench",
+    "deck": "Review first. Quarantine deliberately. Make room with the decision still in your hands.",
+    "heads": [
+      "Inspect before acting",
+      "Keep the review visible",
+      "Quarantine deliberately"
+    ]
+  },
+  {
+    "slug": "weblab",
+    "title": "Put the website\nunder the light.",
+    "layout": "field-notes",
+    "motif": "checklist",
+    "story": "notebook",
+    "bg": "#f4efe4",
+    "ink": "#26353a",
+    "accent": "#24586d",
+    "theme": "A field notebook for websites",
+    "deck": "A bounded checkup, with a report you can inspect.",
+    "heads": [
+      "Keep the check bounded",
+      "Read the evidence",
+      "Make the next decision"
+    ]
+  },
+  {
+    "slug": "animate",
+    "title": "Draw the moment.\nThen the next.",
+    "layout": "rostrum",
+    "motif": "frames",
+    "story": "timeline",
+    "bg": "#efe9f5",
+    "ink": "#342b46",
+    "accent": "#72508e",
+    "theme": "The animation rostrum",
+    "deck": "Frame-by-frame drawing and tweening, one considered movement at a time.",
+    "heads": [
+      "Make a frame",
+      "Shape the in-between",
+      "Keep the sequence moving"
+    ]
+  },
+  {
+    "slug": "moodboard",
+    "title": "A place for\nthe almost-idea.",
+    "layout": "pin-wall",
+    "motif": "collage",
+    "story": "spreads",
+    "bg": "#f2e8de",
+    "ink": "#343a33",
+    "accent": "#7a4630",
+    "theme": "An open wall for visual thinking",
+    "deck": "Give your references enough room to start a conversation.",
+    "heads": [
+      "Gather the reference",
+      "Find a relationship",
+      "Keep the canvas open"
+    ]
+  },
+  {
+    "slug": "portfolio-studio",
+    "title": "Give the work\nroom to speak.",
+    "layout": "monograph",
+    "motif": "folio",
+    "story": "chapters",
+    "bg": "#f8f8f3",
+    "ink": "#242424",
+    "accent": "#505b33",
+    "theme": "An editorial monograph for your work",
+    "deck": "A focused one-page portfolio for a visual practice.",
+    "heads": [
+      "Choose the work",
+      "Shape the presentation",
+      "Make it yours"
+    ]
+  }
+]
