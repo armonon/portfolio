@@ -255,7 +255,7 @@ function NotFound() {
 
 // Contact is on every page. On lazy pages it renders with the page (inside Suspense),
 // so it never appears early and then gets pushed down when the page arrives.
-function ContactSection({ numbered }: { numbered: boolean }) {
+function ContactSection({ numbered, selectedPackage, onPackageChange }: { numbered: boolean; selectedPackage: string; onPackageChange: (id: string) => void }) {
   return (
       <section id="contact" aria-labelledby="contact-title" className="scroll-mt-20 px-3 pb-6 sm:px-6">
         <div className="mx-auto max-w-[1360px] rounded-[32px] border border-line bg-surface px-6 py-20 sm:px-10 md:py-28 lg:px-14">
@@ -287,7 +287,7 @@ function ContactSection({ numbered }: { numbered: boolean }) {
               </a>
             </div>
           </div>
-          <ContactForm />
+          <ContactForm selectedPackage={selectedPackage} onPackageChange={onPackageChange} />
         </div>
       </section>
   );
@@ -296,7 +296,7 @@ function ContactSection({ numbered }: { numbered: boolean }) {
 const PageFallback = () => <div className="min-h-[110vh]" aria-busy="true" />;
 
 const titleFor = (route: string) => {
-  const base = "Armon Nasiri — Designer & Engineer: Software, Immersive Websites, AI";
+  const base = "Websites from $150 & Custom Apps — Armon Nasiri";
   if (route.startsWith("/work/")) {
     const c = caseBySlug(route.slice(6));
     return c ? `${c.title} — Armon Nasiri` : "Not found — Armon Nasiri";
@@ -307,7 +307,7 @@ const titleFor = (route: string) => {
       "/work": "Work — Armon Nasiri",
       "/apps": `${appCatalogue.length} apps — Armon Nasiri`,
       "/tools": "Free tools — Armon Nasiri",
-      "/services": "Services — Armon Nasiri",
+      "/services": "Website, App & SEO Packages — Armon Nasiri",
       "/hire": "For engineering teams — Armon Nasiri"
     } as Record<string, string>
   )[route] ?? "Not found — Armon Nasiri";
@@ -315,6 +315,7 @@ const titleFor = (route: string) => {
 
 function App() {
   const [activeSection, setActiveSection] = useState("hero");
+  const [selectedPackage, setSelectedPackage] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [route, setRoute] = useState(() => {
     // Rewrite legacy single-page anchors before the first render.
@@ -468,6 +469,7 @@ function App() {
 
   const activeKey = navKeyFor(route, activeSection);
   const inquire = () => scrollToSection("contact");
+  const selectPackage = (id: string) => { setSelectedPackage(id); scrollToSection("contact"); };
   const isCase = route.startsWith("/work/");
 
   return (
@@ -567,8 +569,8 @@ function App() {
         <main id="main" tabIndex={-1} className="relative outline-none">
           {currentPage === "home" ? (
             <>
-              <Home scrollTo={scrollToSection} />
-              <ContactSection numbered />
+              <Home scrollTo={scrollToSection} onSelectPackage={selectPackage} />
+              <ContactSection numbered selectedPackage={selectedPackage} onPackageChange={setSelectedPackage} />
             </>
           ) : (
             <Suspense fallback={<PageFallback />}>
@@ -581,13 +583,13 @@ function App() {
               ) : route === "/tools" ? (
                 <ToolsPage />
               ) : route === "/services" ? (
-                <ServicesPage onInquire={inquire} setOpenProject={setOpenProject} />
+                <ServicesPage onInquire={inquire} onSelectPackage={selectPackage} setOpenProject={setOpenProject} />
               ) : route === "/hire" ? (
                 <HirePage onContact={inquire} />
               ) : (
                 <NotFound />
               )}
-              <ContactSection numbered={false} />
+              <ContactSection numbered={false} selectedPackage={selectedPackage} onPackageChange={setSelectedPackage} />
             </Suspense>
           )}
 

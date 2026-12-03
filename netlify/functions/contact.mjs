@@ -14,6 +14,7 @@
 
 export const CATEGORIES = [
   "Website",
+  "SEO / website optimization",
   "App or software",
   "Creative technology / 3D",
   "AI or automation",
@@ -22,7 +23,8 @@ export const CATEGORIES = [
   "Engineering role / hiring",
   "Something else",
 ];
-const BUDGETS = ["", "Not sure yet", "Under $5k", "$5k–$15k", "$15k–$50k", "$50k+"];
+const PACKAGES = ["", "three-page-site", "larger-site", "ecommerce", "seo", "app", "complex-project"];
+const BUDGETS = ["", "Not sure yet", "$150–$499", "$500–$999", "$1,000–$1,499", "$1,500–$4,999", "Under $5k", "$5k–$15k", "$15k–$50k", "$50k+"];
 const TIMELINES = ["", "Flexible", "Within a month", "1–3 months", "3+ months"];
 
 const MAX_BODY = 20_000;
@@ -45,6 +47,7 @@ const clean = (v, max) => (typeof v === "string" ? v.replace(/\u0000/g, "").trim
 
 export function validate(input) {
   const f = {
+    package: clean(input.package, 60),
     name: clean(input.name, 120),
     email: clean(input.email, 254),
     category: clean(input.category, 60),
@@ -53,6 +56,7 @@ export function validate(input) {
     timeline: clean(input.timeline, 40),
   };
   const fields = {};
+  if (!PACKAGES.includes(f.package)) fields.package = "Please choose a package from the list.";
   if (f.name.length < 2) fields.name = "Please enter your name.";
   if (!EMAIL_RE.test(f.email)) fields.email = "Please enter a valid email address, like name@company.com.";
   if (!CATEGORIES.includes(f.category)) fields.category = "Please choose what the project is about.";

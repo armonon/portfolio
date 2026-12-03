@@ -6,13 +6,14 @@ import { caseStudies } from './src/cases'
 import { appCatalogue } from './src/showcase'
 import { caseDetails } from './src/caseDetails'
 import { families, services } from './src/services'
+import { pricingNote, pricingPackages } from './src/pricing'
 import { entry, STATUS } from './src/registry'
 
 const SITE = 'https://armonnasiri.com'
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-type RouteMeta = { path: string; title: string; description: string; image: string; heading: string; body: string; ld?: object }
+type RouteMeta = { path: string; title: string; description: string; image: string; imageWidth?: number; imageHeight?: number; heading: string; body: string; ld?: object }
 
 // One static HTML file per route, so link previews and search engines see the right
 // title, description and share image for every page (the app still renders client-side).
@@ -36,11 +37,13 @@ function routeMeta(): RouteMeta[] {
     },
     {
       path: '/services',
-      title: 'Services — Armon Nasiri',
-      description: 'Digital products, creative technology and AI & automation, designed and built by one person: websites, web apps, 3D, AI media and local AI agent setup.',
-      image: '/og-image.jpg',
-      heading: 'Services',
-      body: families.map((f) => `<h2>${esc(f.title)}</h2><p>${esc(f.line)}</p><ul>${f.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`).join('') +
+      title: 'Website, App & SEO Packages — Armon Nasiri',
+      description: 'Three-page websites $150; larger sites around $500; ecommerce $700; SEO $150; apps $1,000; complex projects $1,500+. Explore packages with Armon Nasiri.',
+      image: '/photos/services/websites-apps-offer.png',
+      imageWidth: 1254,
+      imageHeight: 1254,
+      heading: 'Website, app & SEO packages',
+      body: '<section id="pricing"><h2>Services &amp; pricing</h2>' + pricingPackages.map((offer) => `<article><h3>${esc(offer.title)} — ${esc(offer.price)}</h3><p>${esc(offer.qualifier)}. ${esc(offer.description)}</p><ul>${offer.includes.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>`).join('') + `<p>${esc(pricingNote)}</p><p><a href="#contact">Discuss your project</a></p></section>` + families.map((f) => `<h2>${esc(f.title)}</h2><p>${esc(f.line)}</p><ul>${f.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`).join('') +
         `<h2>Everything else</h2><ul>${services.map((x) => `<li>${esc(x.title)}</li>`).join('')}</ul>`
     },
     {
@@ -95,6 +98,32 @@ function caseLd(slug: string, title: string, description: string, url?: string) 
   }
 }
 
+// Callback replacements preserve literal dollar sequences in prices and copy.
+// A replacement string would interpret "$1", "$&", and similar text as match tokens.
+export function renderRouteHtml(template: string, r: RouteMeta) {
+  const url = SITE + r.path
+  let html = template
+    .replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(r.title)}</title>`)
+    .replace(/(<meta name="description" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(r.description)}${after}`)
+    .replace(/(<link rel="canonical" href=")[^"]*(")/, (_match, before, after) => `${before}${esc(url)}${after}`)
+    .replace(/(<meta property="og:url" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(url)}${after}`)
+    .replace(/(<meta property="og:title" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(r.title)}${after}`)
+    .replace(/(<meta property="og:description" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(r.description)}${after}`)
+    .replace(/(<meta property="og:image" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(SITE + r.image)}${after}`)
+    .replace(/(<meta property="og:image:width" content=")[^"]*(")/, (_match, before, after) => `${before}${r.imageWidth ?? 1200}${after}`)
+    .replace(/(<meta property="og:image:height" content=")[^"]*(")/, (_match, before, after) => `${before}${r.imageHeight ?? 630}${after}`)
+    .replace(/(<meta name="twitter:title" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(r.title)}${after}`)
+    .replace(/(<meta name="twitter:description" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(r.description)}${after}`)
+    .replace(/(<meta name="twitter:image" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(SITE + r.image)}${after}`)
+    // Case studies get their own structured data; other pages keep the site-wide graph
+    .replace(/<script type="application\/ld\+json" id="ld-site">[\s\S]*?<\/script>/, (m) => (r.ld ? `<script type="application/ld+json">${JSON.stringify(r.ld).replace(/</g, '\\u003c')}</script>` : m))
+  html = html.replace(
+    /<div id="root">[\s\S]*?<\/div>\s*(?=<\/body>|<script)/,
+    () => `<div id="root"><main style="font-family:system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:4rem 1.25rem"><p><a href="/">Armon Nasiri</a></p><h1>${esc(r.heading)}</h1>${r.body.startsWith('<li>') ? `<ul>${r.body}</ul>` : r.body}</main></div>\n    `
+  )
+  return html
+}
+
 function seoPages(): Plugin {
   let outDir = 'dist'
   return {
@@ -107,24 +136,7 @@ function seoPages(): Plugin {
       const template = readFileSync(join(outDir, 'index.html'), 'utf8')
       const routes = routeMeta()
       for (const r of routes) {
-        const url = SITE + r.path
-        let html = template
-          .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(r.title)}</title>`)
-          .replace(/(<meta name="description" content=")[^"]*(")/, `$1${esc(r.description)}$2`)
-          .replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${url}$2`)
-          .replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${url}$2`)
-          .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${esc(r.title)}$2`)
-          .replace(/(<meta property="og:description" content=")[^"]*(")/, `$1${esc(r.description)}$2`)
-          .replace(/(<meta property="og:image" content=")[^"]*(")/, `$1${SITE}${r.image}$2`)
-          .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${esc(r.title)}$2`)
-          .replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${esc(r.description)}$2`)
-          .replace(/(<meta name="twitter:image" content=")[^"]*(")/, `$1${SITE}${r.image}$2`)
-          // Case studies get their own structured data; other pages keep the site-wide graph
-          .replace(/<script type="application\/ld\+json" id="ld-site">[\s\S]*?<\/script>/, (m) => (r.ld ? `<script type="application/ld+json">${JSON.stringify(r.ld).replace(/</g, '\\u003c')}</script>` : m))
-        html = html.replace(
-          /<div id="root">[\s\S]*?<\/div>\s*(?=<\/body>|<script)/,
-          `<div id="root"><main style="font-family:system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:4rem 1.25rem"><p><a href="/">Armon Nasiri</a></p><h1>${esc(r.heading)}</h1>${r.body.startsWith('<li>') ? `<ul>${r.body}</ul>` : r.body}</main></div>\n    `
-        )
+        const html = renderRouteHtml(template, r)
         // Flat files (work/sattari.html, not work/sattari/index.html): Netlify serves them at
         // the clean URL with no trailing-slash redirect, matching the canonical address.
         const file = join(outDir, `${r.path.slice(1)}.html`)

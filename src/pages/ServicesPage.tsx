@@ -6,6 +6,7 @@ import { projects } from "../data/projects";
 import type { Project } from "../data/projects";
 import { Kicker, StatusBadge } from "../ui";
 import { EASE } from "../lib";
+import Pricing from "../PricingSection";
 
 function AgentsSection({ onInquire }: { onInquire: () => void }) {
   return (
@@ -146,7 +147,7 @@ function ServicesList({ onOpenProject, onInquire }: { onOpenProject: (id: string
 }
 
 
-export default function ServicesPage({ onInquire, setOpenProject }: { onInquire: () => void; setOpenProject: (p: Project) => void }) {
+export default function ServicesPage({ onInquire, onSelectPackage, setOpenProject }: { onInquire: () => void; onSelectPackage: (id: string) => void; setOpenProject: (p: Project) => void }) {
   const openById = (id: string) => {
     const p = projects.find((x) => x.id === id);
     if (p) setOpenProject(p);
@@ -160,8 +161,9 @@ export default function ServicesPage({ onInquire, setOpenProject }: { onInquire:
             What I can <span className="font-serif font-normal italic text-accent-ink">build</span> for you.
           </h1>
           <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted">
-            One point of contact for design, engineering, media and AI. Pick an area below, or describe the problem and I&rsquo;ll suggest the shortest path to a working launch.
+            Three-page websites at $150, larger sites estimated around $500, ecommerce at $700, SEO optimization at $150, apps at $1,000, and complex projects from $1,500. Choose a package, then we’ll agree the scope together.
           </p>
+          <a href="#pricing" className="mt-7 inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 py-3 text-[15px] font-medium text-bg hover:opacity-85">View packages &amp; pricing <ArrowUpRight size={17} aria-hidden /></a>
           <div className="rail mt-12 grid grid-cols-1 gap-3 md:grid-cols-3">
             {families.map((f) => (
               <article key={f.id} id={f.id} className="scroll-mt-20 rounded-[22px] border border-line bg-surface p-7">
@@ -188,6 +190,7 @@ export default function ServicesPage({ onInquire, setOpenProject }: { onInquire:
           </div>
         </div>
       </section>
+      <Pricing onSelectPackage={onSelectPackage} />
       <ServicesList onOpenProject={openById} onInquire={onInquire} />
       <AgentsSection onInquire={onInquire} />
       <section id="how-it-works" className="scroll-mt-20 px-5 py-20 sm:px-8 md:py-24">

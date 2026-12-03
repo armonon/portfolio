@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { ArrowUpRight, Check, Loader2, Mail } from "lucide-react";
 import { CONTACT_EMAIL } from "./data/projects";
 import { Kicker } from "./ui";
+import { pricingPackages } from "./pricing";
 import { BUDGETS, CATEGORIES, TIMELINES, validate, type Errors, type Fields } from "./contact";
 
 // Project inquiry form. Submits to /api/contact (netlify/functions/contact.mjs), which
@@ -10,9 +11,10 @@ import { BUDGETS, CATEGORIES, TIMELINES, validate, type Errors, type Fields } fr
 
 type State = { kind: "idle" } | { kind: "sending" } | { kind: "sent"; name: string } | { kind: "error"; message: string };
 
-const empty: Fields = { name: "", email: "", category: "", description: "", budget: "", timeline: "" };
+const empty: Fields = { package: "", name: "", email: "", category: "", description: "", budget: "", timeline: "" };
 
-export default function ContactForm() {
+export default function ContactForm({ selectedPackage, onPackageChange }: { selectedPackage: string; onPackageChange: (id: string) => void }) {
+  const offer = pricingPackages.find((item) => item.id === selectedPackage);
   const uid = useId();
   const [f, setF] = useState<Fields>(empty);
   const [errors, setErrors] = useState<Errors>({});
@@ -33,7 +35,8 @@ export default function ContactForm() {
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (state.kind === "sending") return;
-    const errs = validate(f);
+    const fields = { ...f, package: selectedPackage, category: f.category || offer?.category || "" };
+    const errs = validate(fields);
     setErrors(errs);
     const first = Object.keys(errs)[0];
     if (first) {
@@ -46,12 +49,13 @@ export default function ContactForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ ...f, company_website: honeypot, elapsed: Date.now() - startedAt.current })
+        body: JSON.stringify({ ...fields, company_website: honeypot, elapsed: Date.now() - startedAt.current })
       });
       const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string; fields?: Errors };
       if (res.ok && data.ok) {
         setState({ kind: "sent", name: f.name.trim().split(/\s+/)[0] });
         setF(empty);
+        onPackageChange("");
         setTimeout(() => statusRef.current?.focus(), 30);
         return;
       }
@@ -63,8 +67,8 @@ export default function ContactForm() {
     setTimeout(() => statusRef.current?.focus(), 30);
   };
 
-  const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Project inquiry${f.category ? ` — ${f.category}` : ""}`)}&body=${encodeURIComponent(
-    `Hi Armon,\n\n${f.description || "A bit about the project:"}\n\nBudget: ${f.budget || "-"}\nTimeline: ${f.timeline || "-"}\n\n${f.name}`
+  const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Project inquiry${offer ? ` — ${offer.title}` : f.category ? ` — ${f.category}` : ""}`)}&body=${encodeURIComponent(
+    `Hi Armon,\n\n${offer ? `Package: ${offer.title} (${offer.price})\n\n` : ""}${f.description || "A bit about the project:"}\n\nBudget: ${f.budget || "-"}\nTimeline: ${f.timeline || "-"}\n\n${f.name}`
   )}`;
 
   if (state.kind === "sent") {
@@ -107,6 +111,16 @@ export default function ContactForm() {
       <Kicker>Tell me about the project</Kicker>
       <p className="mt-2 text-[13.5px] text-muted">Fields marked * are required.</p>
 
+      <div className="mt-6">
+        <label htmlFor={id("package")} className={label}>Interested in a package? <span className="font-normal text-muted">(optional)</span></label>
+        <select id={id("package")} name="package" value={selectedPackage} onChange={(e) => onPackageChange(e.target.value)} aria-invalid={!!errors.package} aria-describedby={describedBy("package")} className={input("package")}>
+          <option value="">Not sure / something else</option>
+          {pricingPackages.map((item) => <option key={item.id} value={item.id}>{item.title} — {item.price}{item.id === "larger-site" ? " estimate" : ""}</option>)}
+        </select>
+        {err("package")}
+        {offer && <p className="mt-2 text-[13px] leading-relaxed text-muted">{offer.description} We’ll confirm the scope and final quote before starting.</p>}
+      </div>
+
       <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
         <div>
           <label htmlFor={id("name")} className={label}>
@@ -128,7 +142,7 @@ export default function ContactForm() {
         <label htmlFor={id("category")} className={label}>
           What is it about? *
         </label>
-        <select id={id("category")} name="category" required value={f.category} onChange={set("category")} aria-invalid={!!errors.category} aria-describedby={describedBy("category")} className={input("category")}>
+        <select id={id("category")} name="category" required value={f.category || offer?.category || ""} onChange={set("category")} aria-invalid={!!errors.category} aria-describedby={describedBy("category")} className={input("category")}>
           <option value="" disabled>
             Choose one…
           </option>

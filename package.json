@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test": "tsx scripts/check-registry.ts && node scripts/test-contact.mjs"
+    "test": "tsx scripts/check-registry.ts && node scripts/test-contact.mjs && tsx scripts/test-seo.ts",
+    "test:seo:built": "tsx scripts/test-seo.ts --built"
   },
   "dependencies": {
     "framer-motion": "^12.38.0",

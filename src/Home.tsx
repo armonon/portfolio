@@ -1,17 +1,18 @@
 import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight, Check, Pause, Play } from "lucide-react";
-import { flagships, fullApps, heroWords, siteShowcases, type Flagship } from "./showcase";
+import { flagships, fullApps, siteShowcases, type Flagship } from "./showcase";
 import SiteWalkthrough from "./SiteWalkthrough";
+import Pricing from "./PricingSection";
 import { showreelChapters } from "./cases";
 import { engagementTypes, families, process } from "./services";
 import { appCounts, clientCount, entry } from "./registry";
-import { experience, skills, STUDIO_URL } from "./data/projects";
+import { experience, skills } from "./data/projects";
 import { DeviceVideo, Kicker, LaptopFrame, LazyVideo, PhoneFrame, SectionHead, StatusBadge } from "./ui";
 import { EASE, bentoSpans } from "./lib";
 
 /*
- * Homepage, in order: Hero → 01 Selected work → 02 Evidence → 03 Expertise → 04 Process → 05 About.
+ * Homepage, in order: Hero → Services & pricing → 01 Selected work → 02 Evidence → 03 Expertise → 04 Process → 05 About.
  * 06 Contact is rendered by App (it is shared with every page).
  */
 
@@ -22,104 +23,6 @@ function HeroGlow() {
       <div className="glow-blob glow-a absolute -right-32 top-10 h-[34rem] w-[34rem] rounded-full opacity-40 blur-3xl" style={{ background: "radial-gradient(circle, color-mix(in srgb, var(--accent) 55%, transparent), transparent 65%)" }} />
       <div className="glow-blob glow-b absolute -left-40 bottom-0 h-[28rem] w-[28rem] rounded-full opacity-25 blur-3xl" style={{ background: "radial-gradient(circle, #ff7ad9, transparent 65%)" }} />
     </div>
-  );
-}
-
-function useIsDesktop() {
-  const [desk, setDesk] = useState(() => typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches);
-  useEffect(() => {
-    const mq = window.matchMedia("(min-width: 1024px)");
-    const on = () => setDesk(mq.matches);
-    mq.addEventListener("change", on);
-    return () => mq.removeEventListener("change", on);
-  }, []);
-  return desk;
-}
-
-// Collage of real work beside the headline. Only mounted on desktop, so phones never download its media.
-// Layered parallax: each card drifts with the pointer by its own depth (transform only, rAF-throttled).
-const depth = (n: number) => ({ transform: `translate3d(calc(var(--px, 0) * ${n}px), calc(var(--py, 0) * ${n * 0.7}px), 0)`, transition: "transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)" });
-
-function HeroCollage() {
-  const desktop = useIsDesktop();
-  const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
-  useEffect(() => {
-    const el = ref.current;
-    if (!desktop || reduce || !el) return;
-    let raf = 0;
-    const onMove = (e: PointerEvent) => {
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => {
-        el.style.setProperty("--px", ((e.clientX / window.innerWidth) * 2 - 1).toFixed(3));
-        el.style.setProperty("--py", ((e.clientY / window.innerHeight) * 2 - 1).toFixed(3));
-      });
-    };
-    window.addEventListener("pointermove", onMove, { passive: true });
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener("pointermove", onMove);
-    };
-  }, [desktop, reduce]);
-  if (!desktop) return null;
-  const logos = ["form", "luma", "stemdeck", "glyph-studio", "autocut", "vox"];
-  return (
-    <div ref={ref} className="pointer-events-none absolute right-0 top-28 h-[620px] w-[46%]">
-      <a href="/work/sattari" aria-label="Sattari Music: AI video ad and website" style={depth(10)} className="float-a pointer-events-auto absolute right-[4%] top-0 block w-[78%] rotate-[2.5deg] overflow-hidden rounded-[20px] border border-line bg-[#1a1714] shadow-[0_40px_80px_-30px_rgba(0,0,0,0.5)] transition-transform hover:rotate-0">
-        <LazyVideo src="/videos/hero-ad.mp4" eagerPoster label="AI-generated video ad for Sattari Music" className="block aspect-video w-full object-cover" />
-        <span className="absolute left-3 top-3 rounded-full bg-black/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-white backdrop-blur">AI video ad</span>
-      </a>
-      <a href="/work/breakthyrule-eden" aria-label="BREAKTHYRULE Eden, an explorable 3D website" style={depth(22)} className="float-b pointer-events-auto absolute left-0 top-[44%] block w-[52%] -rotate-[4deg] overflow-hidden rounded-[18px] border border-line bg-surface shadow-[0_30px_60px_-30px_rgba(0,0,0,0.5)] transition-transform hover:rotate-0">
-        <img src="/photos/walkthrough/eden-eden.jpg" alt="" width={1280} height={800} decoding="async" className="block aspect-[16/10] w-full object-cover object-top" />
-        <span className="absolute left-3 top-3 rounded-full bg-black/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-white backdrop-blur">3D website</span>
-      </a>
-      <a href="/work/librarian" style={depth(30)} className="float-c pointer-events-auto absolute right-[6%] top-[42%] block w-[24%] rotate-[6deg] transition-transform hover:rotate-0">
-        <span className="sr-only">Librarian running on an iPhone</span>
-        <PhoneFrame url="librarian.thecreatingco.com">
-          <DeviceVideo src="/videos/hero-librarian.mp4" poster="/photos/librarian-iphone-results.jpg" label="Librarian on iPhone" className="h-full w-full object-cover object-top" />
-        </PhoneFrame>
-      </a>
-      <a href="/apps" aria-label={`Browse all ${appCounts.total} apps`} style={depth(16)} className="float-d pointer-events-auto absolute left-[12%] top-[6%] grid grid-cols-3 gap-2 rounded-[22px] border border-line bg-surface/90 p-3 shadow-[0_20px_50px_-25px_rgba(0,0,0,0.45)] backdrop-blur">
-        {logos.map((l) => (
-          <img key={l} src={`/app-logos/${l}.svg`} alt="" width={40} height={40} className="h-10 w-10 rounded-xl" />
-        ))}
-      </a>
-      <a href="/work/skybound" aria-label="SKYBOUND, a physics browser game" style={depth(38)} className="float-b pointer-events-auto absolute left-[26%] top-[76%] block w-[40%] rotate-[3deg] overflow-hidden rounded-[16px] border border-line bg-[#0d1530] shadow-[0_30px_60px_-30px_rgba(0,0,0,0.55)] transition-transform hover:rotate-0">
-        <LazyVideo src="/videos/hero-skybound.mp4" label="SKYBOUND gameplay trailer" className="block aspect-video w-full object-cover" />
-        <span className="absolute left-2.5 top-2.5 rounded-full bg-black/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-white backdrop-blur">Browser game</span>
-      </a>
-    </div>
-  );
-}
-
-// Cycles through what I make (the secondary brand line in the hero).
-function RotatingWord({ words, suffix = "" }: { words: string[]; suffix?: string }) {
-  const [i, setI] = useState(0);
-  useEffect(() => {
-    const id = window.setInterval(() => setI((n) => (n + 1) % words.length), 1800);
-    return () => window.clearInterval(id);
-  }, [words.length]);
-  // Every word is always mounted in the same grid cell; only the active one is shown.
-  return (
-    <span className="relative -mb-[0.12em] inline-grid overflow-hidden pb-[0.12em] align-bottom">
-      <span aria-hidden className="invisible col-start-1 row-start-1 whitespace-nowrap">
-        {words.reduce((a, b) => (b.length > a.length ? b : a))}
-        {suffix}
-      </span>
-      {words.map((w, k) => (
-        <motion.span
-          key={w}
-          aria-hidden={k !== i}
-          initial={false}
-          animate={{ y: k === i ? "0%" : k === (i - 1 + words.length) % words.length ? "-110%" : "110%", opacity: k === i ? 1 : 0 }}
-          transition={{ duration: 0.55, ease: EASE }}
-          className="col-start-1 row-start-1 whitespace-nowrap text-accent-ink"
-        >
-          {w}
-          <span className="text-ink">{suffix}</span>
-        </motion.span>
-      ))}
-    </span>
   );
 }
 
@@ -438,139 +341,39 @@ function ProcessSection() {
   );
 }
 
-// Phones and tablets (no collage): a moving strip of real work, each tile opening its case study.
-const tickerItems = [
-  { slug: "sattari", img: "sattari-ad", label: "AI video ad" },
-  { slug: "skybound", img: "skybound", label: "Browser game" },
-  { slug: "breakthyrule-eden", img: "eden", label: "3D website" },
-  { slug: "luma-studio", img: "luma", label: "Image editor" },
-  { slug: "synthesis", img: "synthesis", label: "3D store" },
-  { slug: "form-studio", img: "form", label: "CAD" },
-  { slug: "scenepilot", img: "scenepilot", label: "Video editor" },
-  { slug: "librarian", img: "librarian", label: "Research app" }
-];
-
-function WorkTicker() {
-  const tile = (t: (typeof tickerItems)[number], copy: boolean) => (
-    <a
-      key={`${copy ? "b" : "a"}-${t.slug}`}
-      href={`/work/${t.slug}`}
-      tabIndex={copy ? -1 : undefined}
-      aria-hidden={copy || undefined}
-      className="group relative block w-[46vw] max-w-[220px] shrink-0 overflow-hidden rounded-[14px] border border-line bg-[#1a1714] shadow-[0_16px_30px_-18px_rgba(0,0,0,0.45)]"
-    >
-      <img src={`/photos/thumbs/${t.img}.jpg`} alt="" width={360} height={225} decoding="async" className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
-      <span className="absolute bottom-2 left-2 rounded-full bg-black/60 px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.08em] text-white backdrop-blur">{t.label}</span>
-      {!copy && <span className="sr-only">Open the case study</span>}
-    </a>
-  );
-  return (
-    <nav aria-label="Recent work" className="ticker marquee-pause -mx-5 mt-10 overflow-hidden sm:-mx-8 lg:hidden">
-      <div className="marquee-mask">
-        <div className="ticker-track flex w-max gap-3 px-5 sm:px-8">
-          {tickerItems.map((t) => tile(t, false))}
-          {tickerItems.map((t) => tile(t, true))}
-        </div>
-      </div>
-    </nav>
-  );
-}
-
 function Hero({ scrollTo }: { scrollTo: (id: string) => void }) {
   return (
-    <section id="hero" className="relative isolate px-5 sm:px-8">
+    <section id="hero" aria-labelledby="hero-title" className="relative isolate border-b border-line px-5 sm:px-8">
       <HeroGlow />
-      <div className="relative mx-auto max-w-[1320px] pb-10 pt-8 sm:pb-16 sm:pt-16 md:pt-24 lg:pb-24">
-        <HeroCollage />
-        {/* min-height: the fallback font wraps taller than Inter Tight; reserving the space stops the stats strip shifting when fonts load */}
-        <div className="relative lg:min-h-[640px] lg:max-w-[52%]">
-          <a
-            href="#contact"
-            onClick={(e) => {
-              e.preventDefault();
-              scrollTo("contact");
-            }}
-            className="inline-flex items-center gap-2.5 rounded-full border border-line bg-surface py-1.5 pl-2.5 pr-4 text-[13px] text-muted transition-colors hover:border-ink/30"
-          >
-            <span className="relative flex h-2 w-2 shrink-0">
-              <span className="pulse-dot absolute inline-flex h-full w-full rounded-full bg-accent opacity-80" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-[#5f9a00]" />
-            </span>
-            <span className="whitespace-nowrap font-medium text-ink">Available for new projects</span>
-            <span className="hidden sm:inline">· Los Angeles &amp; remote</span>
-          </a>
-
-          <h1 className="mt-7 text-[clamp(3rem,7vw,7rem)] font-semibold leading-[0.92] tracking-[-0.05em] text-ink sm:mt-10">
-            Ideas into
-            <br />
-            working{" "}
-            <span className="relative inline-block">
-              <span className="shine font-serif font-normal italic tracking-[-0.02em] text-accent-ink">products.</span>
-              <svg aria-hidden viewBox="0 0 300 24" preserveAspectRatio="none" className="swash pointer-events-none absolute -bottom-[0.06em] left-[2%] h-[0.22em] w-[96%] overflow-visible">
-                <path d="M3 17 C 60 5, 140 4, 297 12" fill="none" stroke="var(--accent)" strokeWidth="7" strokeLinecap="round" />
-              </svg>
-            </span>
+      <div className="mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-10 py-10 sm:py-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14 lg:py-20">
+        <div>
+          <Kicker className="text-accent-ink">Armon Nasiri · Design & development</Kicker>
+          <h1 id="hero-title" className="mt-6 text-[clamp(3.2rem,6vw,6rem)] font-semibold leading-[0.94] tracking-[-0.05em] text-ink">
+            Websites<br />
+            <span className="font-serif font-normal italic text-accent-ink">&amp; apps.</span><br />
+            Built for you.
           </h1>
-
-          <p className="mt-6 max-w-[38rem] text-[17px] leading-relaxed text-muted sm:mt-8 sm:text-[19px]">
-            I design and build ambitious software, immersive websites, and AI-powered experiences&mdash;from the first concept to a working launch.
+          <p className="mt-6 max-w-lg text-[17px] leading-relaxed text-muted sm:text-[19px]">
+            Get your business online or bring your app idea to life. I design and build websites, online stores, and custom apps for small businesses and creators.
           </p>
-
-          <p className="mt-5 text-[15px] text-ink/75 [perspective:600px] sm:text-[17px]">
-            <span className="font-serif text-[1.25em] italic">
-              <RotatingWord words={heroWords} suffix="," />
-            </span>{" "}
-            you name it, I create it.
+          <p className="mt-6 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-[18px] bg-accent px-5 py-4 text-[#111110]">
+            <span className="text-[16px] font-medium">Three-page websites</span>
+            <strong className="text-[36px] leading-none tracking-[-0.04em]">$150</strong>
           </p>
-
-          <div className="mt-8 flex flex-wrap items-center gap-3 sm:mt-10">
-            <a
-              href="#work"
-              onClick={(e) => {
-                e.preventDefault();
-                scrollTo("work");
-              }}
-              className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-ink px-7 py-3.5 text-[15px] font-medium text-bg transition-opacity hover:opacity-85"
-            >
-              Explore selected work
-              <ArrowDown size={16} className="transition-transform group-hover:translate-y-0.5" />
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href="#pricing" onClick={(e) => { e.preventDefault(); scrollTo("pricing"); }} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-bg transition-opacity hover:opacity-85">
+              Explore packages <ArrowDown size={17} aria-hidden />
             </a>
-            <a
-              href="#contact"
-              onClick={(e) => {
-                e.preventDefault();
-                scrollTo("contact");
-              }}
-              className="group inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-7 py-3.5 text-[15px] font-medium text-ink transition-colors hover:border-ink"
-            >
-              Start a project
-              <ArrowUpRight size={16} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            <a href="#contact" onClick={(e) => { e.preventDefault(); scrollTo("contact"); }} className="inline-flex min-h-12 items-center gap-2 rounded-full border border-line px-6 py-3.5 text-[15px] font-medium text-ink transition-colors hover:border-ink">
+              Tell me your idea <ArrowUpRight size={17} aria-hidden />
             </a>
           </div>
+          <p className="mt-5 text-[13px] text-muted">Los Angeles &amp; remote · App packages at $1,000</p>
         </div>
-        <WorkTicker />
+        <a href="#pricing" onClick={(e) => { e.preventDefault(); scrollTo("pricing"); }} aria-label="Explore website and app packages, with three-page websites at $150" className="block overflow-hidden rounded-[24px] border border-line bg-[#f3f2ec] shadow-[0_28px_70px_-40px_rgba(0,0,0,0.4)] sm:rounded-[32px]">
+          <img src="/photos/services/websites-apps-offer.png" width={1254} height={1254} fetchPriority="high" alt="Armon Nasiri website and app creation: websites starting at $150, with Sattari Music, Librarian, and Luma Studio portfolio examples. Custom apps quoted separately. armonnasiri.com." className="block h-auto w-full" />
+        </a>
       </div>
-
-      <dl className="mx-auto grid max-w-[1320px] grid-cols-3 gap-px border-y border-line bg-line">
-        {[
-          { k: "Based in", v: "Los Angeles · remote" },
-          { k: "Disciplines", v: "Design · Code · AI" },
-          { k: "Studio", v: "thecreateco", href: STUDIO_URL }
-        ].map((row) => (
-          <div key={row.k} className="flex flex-col-reverse justify-end bg-bg px-2 py-4 first:pl-0 sm:px-1 sm:py-6 md:px-6">
-            <dd className="mt-1.5 text-[14px] font-semibold leading-tight tracking-[-0.02em] text-ink sm:mt-2 sm:text-[clamp(1.15rem,2vw,1.6rem)] sm:tracking-[-0.03em]">
-              {row.href ? (
-                <a href={row.href} target="_blank" rel="noreferrer" className="underline decoration-accent decoration-2 underline-offset-4 hover:decoration-ink">
-                  {row.v}
-                </a>
-              ) : (
-                row.v
-              )}
-            </dd>
-            <dt className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-faint">{row.k}</dt>
-          </div>
-        ))}
-      </dl>
     </section>
   );
 }
@@ -822,10 +625,11 @@ function SkillsMarquee() {
   );
 }
 
-export default function Home({ scrollTo }: { scrollTo: (id: string) => void }) {
+export default function Home({ scrollTo, onSelectPackage }: { scrollTo: (id: string) => void; onSelectPackage: (id: string) => void }) {
   return (
     <>
       <Hero scrollTo={scrollTo} />
+      <Pricing onSelectPackage={onSelectPackage} />
       <SkillsMarquee />
       <SelectedWork />
       <Evidence />
