@@ -106,6 +106,8 @@ export function renderRouteHtml(template: string, r: RouteMeta) {
     .replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(r.title)}</title>`)
     .replace(/(<meta name="description" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(r.description)}${after}`)
     .replace(/(<link rel="canonical" href=")[^"]*(")/, (_match, before, after) => `${before}${esc(url)}${after}`)
+          // The homepage hero image is preloaded in index.html; other pages don't show it
+          .replace(/\s*<link rel="preload" as="image"[^>]*>/, '')
     .replace(/(<meta property="og:url" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(url)}${after}`)
     .replace(/(<meta property="og:title" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(r.title)}${after}`)
     .replace(/(<meta property="og:description" content=")[^"]*(")/, (_match, before, after) => `${before}${esc(r.description)}${after}`)

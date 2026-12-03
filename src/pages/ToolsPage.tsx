@@ -69,7 +69,7 @@ function ToolCard({ tool, highlight }: { tool: Tool; highlight: boolean }) {
   );
 }
 
-function ToolboxSection() {
+export function ToolboxSection({ n, as = "h1" }: { n?: string; as?: "h1" | "h2" }) {
   const [query, setQuery] = useState("");
   const [file, setFile] = useState<{ name: string; kind: FileKind } | null>(null);
   const [dragging, setDragging] = useState(false);
@@ -105,7 +105,8 @@ function ToolboxSection() {
         }}
       >
         <SectionHead
-          as="h1"
+          as={as}
+          n={n}
           kicker="Free tools"
           title={<>Useful every day. <span className="font-serif font-normal italic">Free</span> forever.</>}
           aside={

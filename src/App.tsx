@@ -3,7 +3,7 @@ import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react"
 import { Menu, X, Code2, Mail, ArrowUpRight, Search, CornerDownLeft } from "lucide-react";
 import { appCatalogue, toolbox } from "./showcase";
 import { caseBySlug, caseStudies } from "./cases";
-import { STUDIO_URL, CONTACT_EMAIL, type Project } from "./data/projects";
+import { projects, STUDIO_URL, CONTACT_EMAIL, type Project } from "./data/projects";
 import { Kicker, ProjectModal } from "./ui";
 import { EASE, useFocusTrap } from "./lib";
 import Home from "./Home";
@@ -33,17 +33,9 @@ const navItems: NavItem[] = [
 ];
 
 // Old single-page anchors, kept working after content moved to dedicated pages.
+// (#services, #agents, #tools, #websites, #sattari, #social, #ai-video and #full-apps are homepage sections again.)
 const legacyHash: Record<string, string> = {
   "#best": "/#work",
-  "#reel": "/#reel",
-  "#full-apps": "/#evidence",
-  "#services": "/services",
-  "#agents": "/services#ai-agents",
-  "#tools": "/tools",
-  "#websites": "/work#websites",
-  "#sattari": "/work/sattari",
-  "#social": "/work#social",
-  "#ai-video": "/work#ai-video",
   "#index": "/work#index",
   "#platforms": "/work#platforms",
   "#studio": "/work#studio",
@@ -62,7 +54,13 @@ const navKeyFor = (route: string, section: string) => {
   if (route === "/apps") return "apps";
   if (route === "/hire") return "hire";
   if (route !== "/") return "";
-  return ({ work: "work", evidence: "work", reel: "work", expertise: "services", process: "services", about: "about", contact: "contact" } as Record<string, string>)[section] ?? "";
+  return (
+    {
+      work: "work", evidence: "work", reel: "work", social: "work", tools: "work", websites: "work", sattari: "work", "ai-video": "work",
+      pricing: "services", agents: "services", expertise: "services", services: "services", process: "services",
+      about: "about", contact: "contact"
+    } as Record<string, string>
+  )[section] ?? "";
 };
 
 type PaletteItem = { label: string; hint: string; group: string; run: () => void };
@@ -262,7 +260,7 @@ function ContactSection({ numbered, selectedPackage, onPackageChange }: { number
           <Kicker>
             {numbered && (
               <>
-                <span className="text-accent-ink">06</span>
+                <span className="text-accent-ink">13</span>
                 <span className="mx-2 text-line">/</span>
               </>
             )}
@@ -326,6 +324,10 @@ function App() {
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [openProject, setOpenProject] = useState<Project | null>(null);
   const closeProject = useCallback(() => setOpenProject(null), []);
+  const openProjectById = useCallback((id: string) => {
+    const p = projects.find((x) => x.id === id);
+    if (p) setOpenProject(p);
+  }, []);
   const currentPage = route === "product-radar" ? "product-radar" : route === "/" ? "home" : "page";
   const { scrollYProgress } = useScroll();
   const progressScaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 30, restDelta: 0.001 });
@@ -434,7 +436,7 @@ function App() {
     if (currentPage !== "home") return;
     const observer = new IntersectionObserver((entries) => entries.forEach((e) => e.isIntersecting && setActiveSection(e.target.id)), { rootMargin: "-30% 0px -60% 0px" });
     const t = setTimeout(() => {
-      ["hero", "work", "evidence", "reel", "expertise", "process", "about", "contact"].forEach((id) => {
+      ["hero", "pricing", "reel", "work", "evidence", "social", "tools", "websites", "sattari", "ai-video", "agents", "expertise", "services", "process", "about", "contact"].forEach((id) => {
         const el = document.getElementById(id);
         if (el) observer.observe(el);
       });
@@ -569,7 +571,7 @@ function App() {
         <main id="main" tabIndex={-1} className="relative outline-none">
           {currentPage === "home" ? (
             <>
-              <Home scrollTo={scrollToSection} onSelectPackage={selectPackage} />
+              <Home scrollTo={scrollToSection} onSelectPackage={selectPackage} openProject={openProjectById} />
               <ContactSection numbered selectedPackage={selectedPackage} onPackageChange={setSelectedPackage} />
             </>
           ) : (

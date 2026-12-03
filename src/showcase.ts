@@ -43,10 +43,17 @@ export const siteShowcases: SiteShowcase[] = [
     url: "https://breakthyrule-eden-showroom.netlify.app",
     summary:
       "A codex worn on the body: the streetwear label's world rebuilt as a garden you can explore. Each building is a chapter (library, artwork, amphitheater, vault), and an AI librarian you can talk to guides you through the brand.",
-    highlights: ["Explorable Garden of Eden scene", "Talk-to-the-librarian AI guide", "Artwork room, music amphitheater & product vault", "Multiplayer-ready: become a character"],
+    highlights: ["Explorable Garden of Eden, walked in third person", "Garment Lab: design a piece and see it on a 3D model", "Beyond Eden: a realtime temple you approach by flashlight", "Talk-to-the-librarian AI guide", "Solo, Multiplayer, Free World and COWNinja modes", "Store with 3D product pages and a Codex cover"],
     theme: "dark",
     steps: [
-      { room: "Eden", image: "/photos/walkthrough/eden-eden.jpg", caption: "Chapter 00: you start in the Garden of Eden, with water, stone paths and the buildings ahead." },
+      { room: "Codex", image: "/photos/walkthrough/btr-cover.jpg", caption: "The front door: a sticker-bombed Codex cover. Drag the stickers, spin the apple, then pick Shop, Gallery, Archive or About." },
+      { room: "Shop", image: "/photos/walkthrough/btr-shop.jpg", caption: "Every product has its own 3D page: turn the piece around, pick a size and add it to the cart." },
+      { room: "Garment Lab", image: "/photos/walkthrough/btr-garment-lab.jpg", caption: "The Garment Lab: choose a style, construction, colour and artwork, then see it on a 3D model before ordering." },
+      { room: "Eden", image: "/photos/walkthrough/eden-garden.jpg", caption: "Chapter 00: the Garden of Eden, with water, stone paths, the museum and the librarian's house ahead." },
+      { room: "Walk", image: "/photos/walkthrough/eden-walk-1.jpg", caption: "Walk it yourself in third person: your character heads past the museum and into the garden." },
+      { room: "Explore", image: "/photos/walkthrough/eden-walk-2.jpg", caption: "Keep going toward the librarian's house; characters you meet along the way talk back." },
+      { room: "Beyond Eden", image: "/photos/walkthrough/beyond-eden.jpg", caption: "Beyond Eden: the Sealed Temple, a realtime scene you approach on foot with a flashlight." },
+      { room: "Modes", image: "/photos/walkthrough/eden-modes.jpg", caption: "Pick how to play: Solo, Multiplayer, the Free World night district, or COWNinja." },
       { room: "Library", image: "/photos/walkthrough/eden-library.jpg", caption: "The Open Library holds the brand's codex. Walk up and talk to the librarian, an AI guide." },
       { room: "Artwork", image: "/photos/walkthrough/eden-gallery.jpg", caption: "A gallery of the label's art and garments, with Divine Mother at the centre." },
       { room: "Amphitheater", image: "/photos/walkthrough/eden-music.jpg", caption: "An open-air amphitheater for the label's music, tucked into the trees." },
@@ -158,7 +165,7 @@ export const flagships: Flagship[] = [
     hook: "A streetwear label rebuilt as an explorable three.js garden, with an AI librarian, an art gallery, a music amphitheater and a product vault.",
     forYou: "A website people remember, with the store inside the experience.",
     proof: "three.js world with a Blender asset pipeline",
-    media: { image: "/photos/walkthrough/eden-eden.jpg" }
+    media: { image: "/photos/walkthrough/eden-garden.jpg" }
   },
   {
     slug: "scenepilot",
