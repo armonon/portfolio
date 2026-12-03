@@ -40,6 +40,21 @@ const tests = {
     assert.equal(p.get("email"), "test@example.com");
     assert.equal(p.get("company_website"), null, "honeypot value is not forwarded");
   },
+  "stores package selection and the new budget ranges": async () => {
+    for (const [packageId, budget] of [["three-page-site", "$150–$499"], ["larger-site", "$500–$999"], ["ecommerce", "$500–$999"], ["seo", "$150–$499"], ["app", "$1,000–$1,499"], ["complex-project", "$1,500–$4,999"]]) {
+      sent.length = 0;
+      const r = await call({ ...good, package: packageId, budget, category: packageId === "seo" ? "SEO / website optimization" : good.category });
+      assert.equal(r.status, 200);
+      const p = new URLSearchParams(sent[0].body);
+      assert.equal(p.get("package"), packageId);
+      assert.equal(p.get("budget"), budget);
+    }
+  },
+  "rejects unrecognized package IDs": async () => {
+    const r = await call({ ...good, package: "invented-package" });
+    assert.equal(r.status, 422);
+    assert.ok(r.json.fields.package);
+  },
   "honeypot: pretends success, stores nothing": async () => {
     sent.length = 0;
     const r = await call({ ...good, company_website: "http://spam" });
