@@ -32,7 +32,7 @@ export default function SiteWalkthrough({ site, index }: { site: SiteShowcase; i
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
-      <div className={flip ? "lg:order-2" : ""}>
+      <div className={`min-w-0 ${flip ? "lg:order-2" : ""}`}>
         {/* browser chrome */}
         <div className="overflow-hidden rounded-[22px] border border-line bg-surface shadow-[0_40px_80px_-40px_rgba(0,0,0,0.45)]">
           <div className="flex items-center gap-3 border-b border-line px-4 py-3">
@@ -94,7 +94,7 @@ export default function SiteWalkthrough({ site, index }: { site: SiteShowcase; i
         </div>
       </div>
 
-      <div className={`self-center ${flip ? "lg:order-1" : ""}`}>
+      <div className={`min-w-0 self-center ${flip ? "lg:order-1" : ""}`}>
         <Kicker className="text-accent-ink">{site.kind}</Kicker>
         <h3 className="mt-4 text-[clamp(2rem,3.4vw,3rem)] font-semibold leading-[0.98] tracking-[-0.04em] text-ink">{site.name}</h3>
         <p className="mt-4 text-[15.5px] leading-relaxed text-muted">{site.summary}</p>

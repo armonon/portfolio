@@ -1,19 +1,23 @@
 import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight, Check, Pause, Play } from "lucide-react";
-import { flagships, fullApps, siteShowcases, type Flagship } from "./showcase";
-import SiteWalkthrough from "./SiteWalkthrough";
+import { appCatalogue, flagships, fullApps, type Flagship } from "./showcase";
+import { FeaturedAdSection, SocialSection, WebsitesSection } from "./pages/WorkPage";
+import { ToolboxSection } from "./pages/ToolsPage";
+import { AgentsSection, ServicesList } from "./pages/ServicesPage";
+import SattariShowcase from "./pages/SattariShowcase";
 import Pricing from "./PricingSection";
-import { showreelChapters } from "./cases";
+import { caseStudies, showreelChapters } from "./cases";
 import { engagementTypes, families, process } from "./services";
 import { appCounts, clientCount, entry } from "./registry";
-import { experience, skills } from "./data/projects";
+import { capabilities, experience, skills } from "./data/projects";
 import { DeviceVideo, Kicker, LaptopFrame, LazyVideo, PhoneFrame, SectionHead, StatusBadge } from "./ui";
 import { EASE, bentoSpans } from "./lib";
 
 /*
- * Homepage, in order: Hero → Services & pricing → 01 Selected work → 02 Evidence → 03 Expertise → 04 Process → 05 About.
- * 06 Contact is rendered by App (it is shared with every page).
+ * Homepage, in order: Hero → Services & pricing → skills marquee → showreel → 01 Selected work → 02 Evidence →
+ * 03 Social & messaging → 04 Free tools → 05 Websites → 06 Sattari → all-work band → 07 AI video & art →
+ * 08 Local AI agents → 09 Expertise → 10 Services → 11 Process → 12 About. 13 Contact is rendered by App.
  */
 
 // Soft background glow. CSS keyframes on the compositor (no JS animation loop); paused for reduced motion.
@@ -313,7 +317,7 @@ function ProcessSection() {
     <section id="process" className="border-t border-line px-5 py-20 sm:px-8 md:py-28">
       <div className="mx-auto max-w-[1320px]">
         <SectionHead
-          n="04"
+          n="11"
           kicker="Process"
           title={<>Clear steps, <span className="font-serif font-normal italic">visible</span> progress.</>}
           aside="You always know what's being built, what it costs and when it lands."
@@ -371,7 +375,7 @@ function Hero({ scrollTo }: { scrollTo: (id: string) => void }) {
           <p className="mt-5 text-[13px] text-muted">Los Angeles &amp; remote · App packages at $1,000</p>
         </div>
         <a href="#pricing" onClick={(e) => { e.preventDefault(); scrollTo("pricing"); }} aria-label="Explore website and app packages, with three-page websites at $150" className="block overflow-hidden rounded-[24px] border border-line bg-[#f3f2ec] shadow-[0_28px_70px_-40px_rgba(0,0,0,0.4)] sm:rounded-[32px]">
-          <img src="/photos/services/websites-apps-offer.png" width={1254} height={1254} fetchPriority="high" alt="Armon Nasiri website and app creation: websites starting at $150, with Sattari Music, Librarian, and Luma Studio portfolio examples. Custom apps quoted separately. armonnasiri.com." className="block h-auto w-full" />
+          <img src="/photos/services/websites-apps-offer-1254.webp" srcSet="/photos/services/websites-apps-offer-520.webp 520w, /photos/services/websites-apps-offer-800.webp 800w, /photos/services/websites-apps-offer-1254.webp 1254w" sizes="(min-width: 1024px) 720px, calc(100vw - 40px)" width={1254} height={1254} fetchPriority="high" decoding="async" alt="Armon Nasiri website and app creation: websites starting at $150, with Sattari Music, Librarian, and Luma Studio portfolio examples. Custom apps quoted separately. armonnasiri.com." className="block h-auto w-full" />
         </a>
       </div>
     </section>
@@ -427,21 +431,6 @@ function WorkCard({ item, index, span }: { item: Flagship; index: number; span: 
   );
 }
 
-// The Synthesis site, room by room: an explorable store as a website example.
-function WebsiteSpotlight() {
-  const site = siteShowcases.find((x) => x.id === "synthesis");
-  if (!site) return null;
-  return (
-    <div id="website-spotlight" className="mt-16 border-t border-line pt-12 md:mt-20 md:pt-16">
-      <div className="mb-8 flex flex-wrap items-baseline justify-between gap-3">
-        <Kicker className="text-accent-ink">Website spotlight · walk through it</Kicker>
-        <a href="/work#websites" className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted hover:text-ink">More websites →</a>
-      </div>
-      <SiteWalkthrough site={site} index={0} />
-    </div>
-  );
-}
-
 function SelectedWork() {
   return (
     <section id="work" className="border-t border-line px-5 py-20 sm:px-8 md:py-28">
@@ -461,7 +450,6 @@ function SelectedWork() {
             <WorkCard key={item.slug} item={item} index={i} span={bentoSpans[i % bentoSpans.length]} />
           ))}
         </div>
-        <WebsiteSpotlight />
         <div className="mt-10 flex flex-col gap-4 rounded-[22px] border border-line p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[15.5px] text-ink">
             Plus {appCounts.total} apps and tools, client websites, plugins and AI media.
@@ -488,7 +476,7 @@ function Expertise() {
     <section id="expertise" className="px-5 py-20 sm:px-8 md:py-28">
       <div className="mx-auto max-w-[1320px]">
         <SectionHead
-          n="03"
+          n="09"
           kicker="Expertise"
           title={
             <>
@@ -543,7 +531,7 @@ function About() {
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
           <div>
             <Kicker>
-              <span className="text-accent-ink">05</span>
+              <span className="text-accent-ink">12</span>
               <span className="mx-2 text-line">/</span>
               About
             </Kicker>
@@ -576,7 +564,18 @@ function About() {
             </div>
           </div>
 
-          <div className="self-start border-t border-line">
+          <div className="rail grid grid-cols-1 gap-3 self-start sm:grid-cols-2">
+            {capabilities.map((cap) => (
+              <div key={cap.title} className="rounded-[20px] border border-line bg-surface p-7">
+                <Kicker className="text-accent-ink">{cap.kicker}</Kicker>
+                <h3 className="mt-4 text-xl font-semibold tracking-[-0.02em] text-ink">{cap.title}</h3>
+                <p className="mt-2.5 text-[14.5px] leading-relaxed text-muted">{cap.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-20 grid grid-cols-1 gap-x-12 border-t border-line lg:grid-cols-3">
             {experience.map((item) => (
               <div key={item.role + item.org} className="border-b border-line py-7">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -599,7 +598,6 @@ function About() {
                 </div>
               </div>
             ))}
-          </div>
         </div>
       </div>
     </section>
@@ -625,16 +623,53 @@ function SkillsMarquee() {
   );
 }
 
-export default function Home({ scrollTo, onSelectPackage }: { scrollTo: (id: string) => void; onSelectPackage: (id: string) => void }) {
+// "There's more": case studies, the app catalogue and every build, one tap away.
+function AllWorkBand() {
+  return (
+    <section aria-label="More work" className="px-5 pb-16 pt-4 sm:px-8">
+      <div className="mx-auto grid max-w-[1320px] grid-cols-1 gap-3 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div className="flex flex-col justify-center rounded-[22px] border border-line p-7">
+          <Kicker className="text-accent-ink">There&rsquo;s more</Kicker>
+          <p className="mt-3 text-[clamp(1.5rem,2.6vw,2rem)] font-semibold leading-tight tracking-[-0.03em] text-ink">
+            {caseStudies.length} case studies, {appCatalogue.length} apps and every build.
+          </p>
+        </div>
+        <a href="/work" className="group flex min-h-36 flex-col justify-between rounded-[22px] bg-ink p-7 text-bg">
+          <Kicker className="text-accent">Case studies</Kicker>
+          <span className="mt-8 flex items-end justify-between text-[1.6rem] font-semibold tracking-[-0.03em]">
+            All work <ArrowUpRight aria-hidden className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+          </span>
+        </a>
+        <a href="/apps" className="group flex min-h-36 flex-col justify-between rounded-[22px] bg-accent p-7 text-[#111110]">
+          <Kicker className="text-[#111110]/70">Catalogue</Kicker>
+          <span className="mt-8 flex items-end justify-between text-[1.6rem] font-semibold tracking-[-0.03em]">
+            All {appCatalogue.length} apps <ArrowUpRight aria-hidden className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+          </span>
+        </a>
+      </div>
+    </section>
+  );
+}
+
+export default function Home({ scrollTo, onSelectPackage, openProject }: { scrollTo: (id: string) => void; onSelectPackage: (id: string) => void; openProject: (id: string) => void }) {
+  const inquire = () => scrollTo("contact");
   return (
     <>
       <Hero scrollTo={scrollTo} />
       <Pricing onSelectPackage={onSelectPackage} />
       <SkillsMarquee />
+      <ShowreelSection />
       <SelectedWork />
       <Evidence />
-      <ShowreelSection />
+      <SocialSection n="03" />
+      <ToolboxSection n="04" as="h2" />
+      <WebsitesSection n="05" onInquire={inquire} />
+      <SattariShowcase n="06" id="sattari" kicker="Case study · Sattari" onInquire={inquire} />
+      <AllWorkBand />
+      <FeaturedAdSection n="07" onOpenProject={openProject} onInquire={inquire} />
+      <AgentsSection n="08" id="agents" onInquire={inquire} />
       <Expertise />
+      <ServicesList n="10" id="services" onOpenProject={openProject} onInquire={inquire} />
       <ProcessSection />
       <About />
     </>

@@ -119,7 +119,7 @@ export const caseDetails: Record<string, CaseDetail> = {
   "breakthyrule-eden": {
     problem:
       "BREAKTHYRULE wanted its brand to be a place, not a page: a world people explore, with the shop, music and community inside it rather than in a sidebar.",
-    role: ["World and art direction", "3D asset pipeline", "three.js engineering", "AI character (the Librarian)", "Shop and character creator", "Mobile touch controls"],
+    role: ["World and art direction", "3D asset pipeline", "three.js engineering", "AI character (the Librarian)", "Store, 3D product pages and Garment Lab", "Character creator and play modes", "Mobile touch controls"],
     process: [
       { title: "World plan", body: "Rooms and districts mapped to what the brand sells and shares." },
       { title: "Asset pipeline", body: "Models lit and baked in Blender, then optimised for the web." },
@@ -135,12 +135,14 @@ export const caseDetails: Record<string, CaseDetail> = {
     challenges: [
       { challenge: "Heavy 3D on mobile networks.", solution: "Baked lighting and compressed, optimised assets." },
       { challenge: "Navigation for people who don't play games.", solution: "Touch controls and a play menu that jumps straight to each area." },
-      { challenge: "Commerce inside a world.", solution: "A shop and character creator that live in the scene, not in an overlay." }
+      { challenge: "Commerce inside a world.", solution: "A shop and character creator that live in the scene, not in an overlay." },
+      { challenge: "Letting people design their own piece.", solution: "The Garment Lab: pick style, construction, colour and artwork, then preview it on a 3D model before ordering." }
     ],
     outcomes: [
       { v: "Public", k: "preview, live and explorable" },
       { v: "Public", k: "source repository" },
-      { v: "Phone", k: "and desktop, with touch controls" }
+      { v: "Phone", k: "and desktop, with touch controls" },
+      { v: "4", k: "ways to play: Solo, Multiplayer, Free World, COWNinja" }
     ],
     tech: ["three.js", "Blender", "glTF-transform", "JavaScript", "Netlify", "LLM integration"],
     source: { href: "https://github.com/armonon/breakthyrule-eden-showroom", label: "breakthyrule-eden-showroom on GitHub" }
