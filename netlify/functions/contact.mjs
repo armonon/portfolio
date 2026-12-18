@@ -24,7 +24,6 @@ export const CATEGORIES = [
   "Something else",
 ];
 const PACKAGES = ["", "three-page-site", "larger-site", "ecommerce", "seo", "app", "complex-project"];
-const BUDGETS = ["", "Not sure yet", "$150–$499", "$500–$999", "$1,000–$1,499", "$1,500–$4,999", "Under $5k", "$5k–$15k", "$15k–$50k", "$50k+"];
 const TIMELINES = ["", "Flexible", "Within a month", "1–3 months", "3+ months"];
 
 const MAX_BODY = 20_000;
@@ -52,7 +51,6 @@ export function validate(input) {
     email: clean(input.email, 254),
     category: clean(input.category, 60),
     description: clean(input.description, 5000),
-    budget: clean(input.budget, 40),
     timeline: clean(input.timeline, 40),
   };
   const fields = {};
@@ -61,7 +59,6 @@ export function validate(input) {
   if (!EMAIL_RE.test(f.email)) fields.email = "Please enter a valid email address, like name@company.com.";
   if (!CATEGORIES.includes(f.category)) fields.category = "Please choose what the project is about.";
   if (f.description.length < 20) fields.description = "Please add a little more detail (at least 20 characters).";
-  if (!BUDGETS.includes(f.budget)) fields.budget = "Please choose a budget from the list.";
   if (!TIMELINES.includes(f.timeline)) fields.timeline = "Please choose a timeline from the list.";
   return { f, fields };
 }

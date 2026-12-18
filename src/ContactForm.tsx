@@ -3,7 +3,7 @@ import { ArrowUpRight, Check, Loader2, Mail } from "lucide-react";
 import { CONTACT_EMAIL } from "./data/projects";
 import { Kicker } from "./ui";
 import { pricingPackages } from "./pricing";
-import { BUDGETS, CATEGORIES, TIMELINES, validate, type Errors, type Fields } from "./contact";
+import { CATEGORIES, TIMELINES, validate, type Errors, type Fields } from "./contact";
 
 // Project inquiry form. Submits to /api/contact (netlify/functions/contact.mjs), which
 // validates again on the server, filters spam and stores the inquiry in Netlify Forms.
@@ -11,7 +11,7 @@ import { BUDGETS, CATEGORIES, TIMELINES, validate, type Errors, type Fields } fr
 
 type State = { kind: "idle" } | { kind: "sending" } | { kind: "sent"; name: string } | { kind: "error"; message: string };
 
-const empty: Fields = { package: "", name: "", email: "", category: "", description: "", budget: "", timeline: "" };
+const empty: Fields = { package: "", name: "", email: "", category: "", description: "", timeline: "" };
 
 export default function ContactForm({ selectedPackage, onPackageChange }: { selectedPackage: string; onPackageChange: (id: string) => void }) {
   const offer = pricingPackages.find((item) => item.id === selectedPackage);
@@ -68,7 +68,7 @@ export default function ContactForm({ selectedPackage, onPackageChange }: { sele
   };
 
   const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Project inquiry${offer ? ` — ${offer.title}` : f.category ? ` — ${f.category}` : ""}`)}&body=${encodeURIComponent(
-    `Hi Armon,\n\n${offer ? `Package: ${offer.title} (${offer.price})\n\n` : ""}${f.description || "A bit about the project:"}\n\nBudget: ${f.budget || "-"}\nTimeline: ${f.timeline || "-"}\n\n${f.name}`
+    `Hi Armon,\n\n${offer ? `Package: ${offer.title}\n\n` : ""}${f.description || "A bit about the project:"}\n\nTimeline: ${f.timeline || "-"}\n\n${f.name}`
   )}`;
 
   if (state.kind === "sent") {
@@ -115,7 +115,7 @@ export default function ContactForm({ selectedPackage, onPackageChange }: { sele
         <label htmlFor={id("package")} className={label}>Interested in a package? <span className="font-normal text-muted">(optional)</span></label>
         <select id={id("package")} name="package" value={selectedPackage} onChange={(e) => onPackageChange(e.target.value)} aria-invalid={!!errors.package} aria-describedby={describedBy("package")} className={input("package")}>
           <option value="">Not sure / something else</option>
-          {pricingPackages.map((item) => <option key={item.id} value={item.id}>{item.title} — {item.price}{item.id === "larger-site" ? " estimate" : ""}</option>)}
+          {pricingPackages.map((item) => <option key={item.id} value={item.id}>{item.title}</option>)}
         </select>
         {err("package")}
         {offer && <p className="mt-2 text-[13px] leading-relaxed text-muted">{offer.description} We’ll confirm the scope and final quote before starting.</p>}
@@ -177,17 +177,6 @@ export default function ContactForm({ selectedPackage, onPackageChange }: { sele
       </div>
 
       <div className="mt-5 grid grid-cols-1 gap-5 md:grid-cols-2">
-        <div>
-          <label htmlFor={id("budget")} className={label}>
-            Budget <span className="font-normal text-muted">(optional)</span>
-          </label>
-          <select id={id("budget")} name="budget" value={f.budget} onChange={set("budget")} className={input("budget")}>
-            <option value="">Prefer not to say</option>
-            {BUDGETS.map((b) => (
-              <option key={b}>{b}</option>
-            ))}
-          </select>
-        </div>
         <div>
           <label htmlFor={id("timeline")} className={label}>
             Timeline <span className="font-normal text-muted">(optional)</span>
