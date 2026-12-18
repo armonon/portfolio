@@ -42,7 +42,7 @@ console.log('✓ Route HTML preserves literal prices, replacement tokens, quotes
 
 if (process.argv.includes('--built')) {
   const services = readFileSync('dist/services.html', 'utf8')
-  const description = 'Three-page websites $150; larger sites around $500; ecommerce $700; SEO $150; apps $1,000; complex projects $1,500+. Explore packages with Armon Nasiri.'
+  const description = 'Website, online store, SEO and app packages by Armon Nasiri, from a focused three-page site to complex builds. Scope and quote agreed together.'
   for (const selector of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
     expectMeta(services, selector, description)
   }
@@ -50,7 +50,12 @@ if (process.argv.includes('--built')) {
     expectMeta(services, selector, 'Website, App &amp; SEO Packages — Armon Nasiri')
   }
   assert.ok(services.includes('<title>Website, App &amp; SEO Packages — Armon Nasiri</title>'))
-  assert.ok(services.includes('<h3>Three-page website — $150</h3>'))
-  assert.ok(services.includes('<h3>Complex projects — $1,500+</h3>'))
-  console.log('✓ Built services HTML contains complete pricing metadata and escaped titles')
+  assert.ok(services.includes('<h3>Three-page website</h3>'))
+  assert.ok(services.includes('<h3>Complex projects</h3>'))
+  // No prices anywhere on the built site's pages
+  for (const file of ['index.html', 'services.html', 'work.html', 'hire.html', 'apps.html']) {
+    const page = readFileSync(`dist/${file}`, 'utf8').replace(/<script[\s\S]*?<\/script>/g, '')
+    assert.ok(!/\$\s?\d/.test(page), `${file} still shows a price`)
+  }
+  console.log('✓ Built services HTML has complete package metadata, escaped titles and no prices')
 }

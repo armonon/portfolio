@@ -8,13 +8,13 @@ import { Kicker, StatusBadge } from "../ui";
 import { EASE } from "../lib";
 import Pricing from "../PricingSection";
 
-function AgentsSection({ onInquire }: { onInquire: () => void }) {
+export function AgentsSection({ onInquire, n, id = "ai-agents" }: { onInquire: () => void; n?: string; id?: string }) {
   return (
-    <section id="ai-agents" className="scroll-mt-20 px-3 py-10 sm:px-6 md:py-16">
+    <section id={id} className="scroll-mt-20 px-3 py-10 sm:px-6 md:py-16">
       <div className="mx-auto max-w-[1360px] overflow-hidden rounded-[32px] bg-band text-band-fg">
         <div className="grid grid-cols-1 gap-12 px-6 py-12 sm:px-10 md:py-16 lg:grid-cols-[1fr_1fr] lg:gap-16 lg:px-14">
           <div>
-            <Kicker className="text-band-muted">Local AI agents</Kicker>
+            <Kicker className="text-band-muted">{n && (<><span className="text-accent">{n}</span><span className="mx-2 opacity-40">/</span></>)}Local AI agents</Kicker>
             <div className="mt-6 grid h-12 w-12 place-items-center rounded-2xl bg-accent text-[#111110]">
               <Bot size={24} />
             </div>
@@ -58,13 +58,13 @@ function AgentsSection({ onInquire }: { onInquire: () => void }) {
   );
 }
 
-function ServicesList({ onOpenProject, onInquire }: { onOpenProject: (id: string) => void; onInquire: () => void }) {
+export function ServicesList({ onOpenProject, onInquire, n, id = "services-list" }: { onOpenProject: (id: string) => void; onInquire: () => void; n?: string; id?: string }) {
   const [open, setOpen] = useState<string | null>(null);
   return (
-    <section id="services-list" className="scroll-mt-20 border-t border-line px-5 py-16 sm:px-8 md:py-24">
+    <section id={id} className="scroll-mt-20 border-t border-line px-5 py-16 sm:px-8 md:py-24">
       <div className="mx-auto grid max-w-[1320px] grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <Kicker>Services</Kicker>
+          <Kicker>{n && (<><span className="text-accent-ink">{n}</span><span className="mx-2 text-line">/</span></>)}Services</Kicker>
           <h2 className="mt-5 max-w-[14ch] text-[clamp(2.1rem,4vw,3.3rem)] font-semibold leading-[0.98] tracking-[-0.035em] text-ink">
             Everything you&rsquo;ve seen, <span className="font-serif font-normal italic">for hire.</span>
           </h2>
@@ -161,9 +161,9 @@ export default function ServicesPage({ onInquire, onSelectPackage, setOpenProjec
             What I can <span className="font-serif font-normal italic text-accent-ink">build</span> for you.
           </h1>
           <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted">
-            Three-page websites at $150, larger sites estimated around $500, ecommerce at $700, SEO optimization at $150, apps at $1,000, and complex projects from $1,500. Choose a package, then we’ll agree the scope together.
+            Websites, online stores, SEO tune-ups and custom apps, from a focused three-page site to complex builds. Choose a package, then we’ll agree the scope and quote together.
           </p>
-          <a href="#pricing" className="mt-7 inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 py-3 text-[15px] font-medium text-bg hover:opacity-85">View packages &amp; pricing <ArrowUpRight size={17} aria-hidden /></a>
+          <a href="#pricing" className="mt-7 inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 py-3 text-[15px] font-medium text-bg hover:opacity-85">View packages <ArrowUpRight size={17} aria-hidden /></a>
           <div className="rail mt-12 grid grid-cols-1 gap-3 md:grid-cols-3">
             {families.map((f) => (
               <article key={f.id} id={f.id} className="scroll-mt-20 rounded-[22px] border border-line bg-surface p-7">

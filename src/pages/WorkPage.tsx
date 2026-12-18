@@ -152,17 +152,18 @@ function ArtGallery() {
 }
 
 
-function WebsitesSection({ onInquire }: { onInquire: () => void }) {
+export function WebsitesSection({ onInquire, n }: { onInquire: () => void; n?: string }) {
   return (
     <section id="websites" className="scroll-mt-20 border-t border-line px-5 py-20 sm:px-8 md:py-28">
       <div className="mx-auto max-w-[1320px]">
         <SectionHead
+          n={n}
           kicker="Website creation"
           title={<>Not pages. <span className="font-serif font-normal italic">Places</span> people explore.</>}
           aside={<>Sites built as worlds: walkable 3D showrooms, AI guides and stores woven into the experience. Here are two, room by room. Hover to pause, or tap any room.</>}
         />
         <div className="space-y-24">
-          {siteShowcases.map((site, i) => (
+          {[...siteShowcases].sort((a, b) => (a.id === "eden" ? -1 : b.id === "eden" ? 1 : 0)).map((site, i) => (
             <SiteWalkthrough key={site.id} site={site} index={i} />
           ))}
         </div>
@@ -180,14 +181,14 @@ function WebsitesSection({ onInquire }: { onInquire: () => void }) {
 }
 
 
-function FeaturedAdSection({ onOpenProject, onInquire }: { onOpenProject: (id: string) => void; onInquire: () => void }) {
+export function FeaturedAdSection({ onOpenProject, onInquire, n }: { onOpenProject: (id: string) => void; onInquire: () => void; n?: string }) {
   return (
-    <section id="ai-video" className="scroll-mt-20 px-5 pb-20 sm:px-8 md:pb-28">
+    <section id="ai-video" className={`scroll-mt-20 px-5 pb-20 sm:px-8 md:pb-28 ${n ? "border-t border-line pt-20 md:pt-28" : ""}`}>
       <div className="mx-auto max-w-[1320px]">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.35fr_0.65fr] lg:items-center">
           <ShowreelVideo src="/videos/sattari-ai-ad.mp4" poster="/photos/sattari-ai-ad-poster.jpg" label="Sattari Music AI-generated video ad" />
           <div>
-            <Kicker className="text-accent-ink">Featured · AI video</Kicker>
+            <Kicker className="text-accent-ink">{n && (<><span>{n}</span><span className="mx-2 opacity-40">/</span></>)}Featured · AI video</Kicker>
             <h2 className="mt-4 text-[clamp(1.9rem,3.2vw,2.75rem)] font-semibold leading-[1.02] tracking-[-0.035em] text-ink">
               A full ad, <span className="font-serif font-normal italic">generated</span> and directed.
             </h2>
@@ -212,7 +213,7 @@ function FeaturedAdSection({ onOpenProject, onInquire }: { onOpenProject: (id: s
   );
 }
 
-function SocialSection() {
+export function SocialSection({ n }: { n?: string }) {
   const features = [
     { t: "Chatrooms & DMs", d: "Public rooms, invite-only rooms and one-to-one messages." },
     { t: "Group video", d: "Video chat and group cameras inside the conversation." },
@@ -227,7 +228,7 @@ function SocialSection() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-14">
           <div>
             <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#5b4fa8]">
-              <span>✳</span>
+              <span>{n ?? "✳"}</span>
               <span className="mx-2 opacity-40">/</span>
               Social & private messaging
             </div>

@@ -7,15 +7,16 @@ import { EASE } from "../lib";
 
 // Tabbed tour of everything built for Sattari Music (store, music lab, plugins, AI ad).
 // Every tab swaps the live clip and screenshots in place; nothing opens a bare image.
-export default function SattariShowcase({ onInquire }: { onInquire: () => void }) {
+export default function SattariShowcase({ onInquire, n, id = "sattari-suite", kicker = "The whole engagement" }: { onInquire: () => void; n?: string; id?: string; kicker?: string }) {
   const [tab, setTab] = useState(0);
   const [shot, setShot] = useState<number | null>(null);
   const t = sattariCase.tabs[tab];
   return (
-    <section id="sattari-suite" aria-label="Everything built for Sattari" className="border-t border-line px-5 py-20 sm:px-8 md:py-28">
+    <section id={id} aria-label="Everything built for Sattari" className="border-t border-line px-5 py-20 sm:px-8 md:py-28">
       <div className="mx-auto max-w-[1320px]">
         <SectionHead
-          kicker="The whole engagement"
+          n={n}
+          kicker={kicker}
           title={<>One brand. <span className="font-serif font-normal italic">Everything</span> digital, built by me.</>}
           aside={<>For Sattari Music I built the store website, a free browser music lab, a native plugin suite and an AI video campaign. It shows what &ldquo;design, code and AI under one roof&rdquo; looks like in practice.</>}
         />

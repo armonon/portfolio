@@ -192,7 +192,7 @@ export const caseStudies: CaseStudy[] = [
     summary: eden.summary,
     url: eden.url,
     urlLabel: "Walk through it live",
-    hero: { image: eden.steps[0].image },
+    hero: { image: "/photos/walkthrough/eden-garden.jpg" },
     steps: eden.steps.map((s) => ({ image: s.image, label: s.room, caption: s.caption })),
     footage: [],
     features: eden.highlights,

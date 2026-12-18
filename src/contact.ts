@@ -15,10 +15,9 @@ export const CATEGORIES = [
   "Something else"
 ] as const;
 
-export const BUDGETS = ["Not sure yet", "$150–$499", "$500–$999", "$1,000–$1,499", "$1,500–$4,999", "$5k–$15k", "$15k–$50k", "$50k+"] as const;
 export const TIMELINES = ["Flexible", "Within a month", "1–3 months", "3+ months"] as const;
 
-export type Fields = { package: string; name: string; email: string; category: string; description: string; budget: string; timeline: string };
+export type Fields = { package: string; name: string; email: string; category: string; description: string; timeline: string };
 export type Errors = Partial<Record<keyof Fields, string>>;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
