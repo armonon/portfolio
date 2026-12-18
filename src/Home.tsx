@@ -15,7 +15,7 @@ import { DeviceVideo, Kicker, LaptopFrame, LazyVideo, PhoneFrame, SectionHead, S
 import { EASE, bentoSpans } from "./lib";
 
 /*
- * Homepage, in order: Hero → Services & pricing → skills marquee → showreel → 01 Selected work → 02 Evidence →
+ * Homepage, in order: Hero → Services & packages → skills marquee → showreel → 01 Selected work → 02 Evidence →
  * 03 Social & messaging → 04 Free tools → 05 Websites → 06 Sattari → all-work band → 07 AI video & art →
  * 08 Local AI agents → 09 Expertise → 10 Services → 11 Process → 12 About. 13 Contact is rendered by App.
  */
@@ -360,9 +360,12 @@ function Hero({ scrollTo }: { scrollTo: (id: string) => void }) {
           <p className="mt-6 max-w-lg text-[17px] leading-relaxed text-muted sm:text-[19px]">
             Get your business online or bring your app idea to life. I design and build websites, online stores, and custom apps for small businesses and creators.
           </p>
-          <p className="mt-6 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-[18px] bg-accent px-5 py-4 text-[#111110]">
-            <span className="text-[16px] font-medium">Three-page websites</span>
-            <strong className="text-[36px] leading-none tracking-[-0.04em]">$150</strong>
+          <p className="mt-6 inline-flex flex-wrap items-center gap-x-3 gap-y-1 rounded-[18px] bg-accent px-5 py-4 text-[17px] font-semibold tracking-[-0.01em] text-[#111110]">
+            <span>Websites</span>
+            <span aria-hidden className="opacity-40">·</span>
+            <span>Online stores</span>
+            <span aria-hidden className="opacity-40">·</span>
+            <span>Custom apps</span>
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#pricing" onClick={(e) => { e.preventDefault(); scrollTo("pricing"); }} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-[15px] font-medium text-bg transition-opacity hover:opacity-85">
@@ -372,10 +375,20 @@ function Hero({ scrollTo }: { scrollTo: (id: string) => void }) {
               Tell me your idea <ArrowUpRight size={17} aria-hidden />
             </a>
           </div>
-          <p className="mt-5 text-[13px] text-muted">Los Angeles &amp; remote · App packages at $1,000</p>
+          <p className="mt-5 text-[13px] text-muted">Los Angeles &amp; remote · Every project quoted to its scope</p>
         </div>
-        <a href="#pricing" onClick={(e) => { e.preventDefault(); scrollTo("pricing"); }} aria-label="Explore website and app packages, with three-page websites at $150" className="block overflow-hidden rounded-[24px] border border-line bg-[#f3f2ec] shadow-[0_28px_70px_-40px_rgba(0,0,0,0.4)] sm:rounded-[32px]">
-          <img src="/photos/services/websites-apps-offer-1254.webp" srcSet="/photos/services/websites-apps-offer-520.webp 520w, /photos/services/websites-apps-offer-800.webp 800w, /photos/services/websites-apps-offer-1254.webp 1254w" sizes="(min-width: 1024px) 720px, calc(100vw - 40px)" width={1254} height={1254} fetchPriority="high" decoding="async" alt="Armon Nasiri website and app creation: websites starting at $150, with Sattari Music, Librarian, and Luma Studio portfolio examples. Custom apps quoted separately. armonnasiri.com." className="block h-auto w-full" />
+        <a href="#pricing" onClick={(e) => { e.preventDefault(); scrollTo("pricing"); }} aria-label="Explore website and app packages" className="block overflow-hidden rounded-[24px] border border-line bg-[#f3f2ec] shadow-[0_28px_70px_-40px_rgba(0,0,0,0.4)] sm:rounded-[32px]">
+          <img
+            src="/photos/services/websites-apps-showcase-1254.webp"
+            srcSet="/photos/services/websites-apps-showcase-520.webp 520w, /photos/services/websites-apps-showcase-800.webp 800w, /photos/services/websites-apps-showcase-1254.webp 1254w"
+            sizes="(min-width: 1024px) 720px, calc(100vw - 40px)"
+            width={1254}
+            height={820}
+            fetchPriority="high"
+            decoding="async"
+            alt="Websites and apps by Armon Nasiri: Sattari Music, Librarian and Luma Studio. Let's build your idea at armonnasiri.com."
+            className="block h-auto w-full"
+          />
         </a>
       </div>
     </section>

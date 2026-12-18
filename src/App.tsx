@@ -294,7 +294,7 @@ function ContactSection({ numbered, selectedPackage, onPackageChange }: { number
 const PageFallback = () => <div className="min-h-[110vh]" aria-busy="true" />;
 
 const titleFor = (route: string) => {
-  const base = "Websites from $150 & Custom Apps — Armon Nasiri";
+  const base = "Websites & Custom Apps — Armon Nasiri";
   if (route.startsWith("/work/")) {
     const c = caseBySlug(route.slice(6));
     return c ? `${c.title} — Armon Nasiri` : "Not found — Armon Nasiri";

@@ -161,9 +161,9 @@ export default function ServicesPage({ onInquire, onSelectPackage, setOpenProjec
             What I can <span className="font-serif font-normal italic text-accent-ink">build</span> for you.
           </h1>
           <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted">
-            Three-page websites at $150, larger sites estimated around $500, ecommerce at $700, SEO optimization at $150, apps at $1,000, and complex projects from $1,500. Choose a package, then we’ll agree the scope together.
+            Websites, online stores, SEO tune-ups and custom apps, from a focused three-page site to complex builds. Choose a package, then we’ll agree the scope and quote together.
           </p>
-          <a href="#pricing" className="mt-7 inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 py-3 text-[15px] font-medium text-bg hover:opacity-85">View packages &amp; pricing <ArrowUpRight size={17} aria-hidden /></a>
+          <a href="#pricing" className="mt-7 inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 py-3 text-[15px] font-medium text-bg hover:opacity-85">View packages <ArrowUpRight size={17} aria-hidden /></a>
           <div className="rail mt-12 grid grid-cols-1 gap-3 md:grid-cols-3">
             {families.map((f) => (
               <article key={f.id} id={f.id} className="scroll-mt-20 rounded-[22px] border border-line bg-surface p-7">

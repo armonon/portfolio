@@ -26,7 +26,7 @@ const tests = {
   "validates every field": async () => {
     const r = await call({ name: "", email: "bad", category: "Nope", description: "short", budget: "a lot", timeline: "?" });
     assert.equal(r.status, 422);
-    assert.deepEqual(Object.keys(r.json.fields).sort(), ["budget", "category", "description", "email", "name", "timeline"]);
+    assert.deepEqual(Object.keys(r.json.fields).sort(), ["category", "description", "email", "name", "timeline"]);
   },
   "stores a valid inquiry in Netlify Forms": async () => {
     sent.length = 0;
@@ -40,14 +40,15 @@ const tests = {
     assert.equal(p.get("email"), "test@example.com");
     assert.equal(p.get("company_website"), null, "honeypot value is not forwarded");
   },
-  "stores package selection and the new budget ranges": async () => {
-    for (const [packageId, budget] of [["three-page-site", "$150–$499"], ["larger-site", "$500–$999"], ["ecommerce", "$500–$999"], ["seo", "$150–$499"], ["app", "$1,000–$1,499"], ["complex-project", "$1,500–$4,999"]]) {
+  "stores package selection (no budget field)": async () => {
+    for (const packageId of ["three-page-site", "larger-site", "ecommerce", "seo", "app", "complex-project"]) {
       sent.length = 0;
-      const r = await call({ ...good, package: packageId, budget, category: packageId === "seo" ? "SEO / website optimization" : good.category });
+      // An older cached page may still send a budget: it is ignored, not rejected or stored.
+      const r = await call({ ...good, package: packageId, budget: "$150–$499", category: packageId === "seo" ? "SEO / website optimization" : good.category });
       assert.equal(r.status, 200);
       const p = new URLSearchParams(sent[0].body);
       assert.equal(p.get("package"), packageId);
-      assert.equal(p.get("budget"), budget);
+      assert.equal(p.get("budget"), null);
     }
   },
   "rejects unrecognized package IDs": async () => {

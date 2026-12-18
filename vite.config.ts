@@ -38,12 +38,12 @@ function routeMeta(): RouteMeta[] {
     {
       path: '/services',
       title: 'Website, App & SEO Packages — Armon Nasiri',
-      description: 'Three-page websites $150; larger sites around $500; ecommerce $700; SEO $150; apps $1,000; complex projects $1,500+. Explore packages with Armon Nasiri.',
-      image: '/photos/services/websites-apps-offer.png',
-      imageWidth: 1254,
-      imageHeight: 1254,
+      description: 'Website, online store, SEO and app packages by Armon Nasiri, from a focused three-page site to complex builds. Scope and quote agreed together.',
+      image: '/og/home.jpg',
+      imageWidth: 1200,
+      imageHeight: 630,
       heading: 'Website, app & SEO packages',
-      body: '<section id="pricing"><h2>Services &amp; pricing</h2>' + pricingPackages.map((offer) => `<article><h3>${esc(offer.title)} — ${esc(offer.price)}</h3><p>${esc(offer.qualifier)}. ${esc(offer.description)}</p><ul>${offer.includes.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>`).join('') + `<p>${esc(pricingNote)}</p><p><a href="#contact">Discuss your project</a></p></section>` + families.map((f) => `<h2>${esc(f.title)}</h2><p>${esc(f.line)}</p><ul>${f.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`).join('') +
+      body: '<section id="pricing"><h2>Services &amp; packages</h2>' + pricingPackages.map((offer) => `<article><h3>${esc(offer.title)}</h3><p>${esc(offer.qualifier)}. ${esc(offer.description)}</p><ul>${offer.includes.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>`).join('') + `<p>${esc(pricingNote)}</p><p><a href="#contact">Discuss your project</a></p></section>` + families.map((f) => `<h2>${esc(f.title)}</h2><p>${esc(f.line)}</p><ul>${f.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`).join('') +
         `<h2>Everything else</h2><ul>${services.map((x) => `<li>${esc(x.title)}</li>`).join('')}</ul>`
     },
     {
