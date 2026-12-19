@@ -10,8 +10,8 @@ const blockPreviewToolbar = (ctx) => ctx.route(/app\.netlify\.com|cdn\.segment\.
 
 // Homepage sections, top to bottom, with the number each must show (null = unnumbered).
 const HOME = [
-  ['hero', null], ['pricing', null], ['reel', null], ['work', '01'], ['evidence', '02'], ['social', '03'], ['tools', '04'],
-  ['websites', '05'], ['sattari', '06'], ['plugins', '07'], ['ai-video', '08'], ['agents', '09'], ['expertise', '10'], ['services', '11'],
+  ['hero', null], ['plugins', '01'], ['sattari', '02'], ['reel', null], ['work', '03'], ['evidence', '04'],
+  ['social', '05'], ['tools', '06'], ['websites', '07'], ['ai-video', '08'], ['agents', '09'], ['expertise', '10'], ['pricing', null], ['services', '11'],
   ['process', '12'], ['about', '13'], ['contact', '14']
 ];
 const ROUTES = ['/', '/work', '/work/music-plugins', '/work/breakthyrule-eden', '/work/sattari', '/work/skybound', '/work/synthesis', '/apps', '/tools', '/services', '/hire'];
@@ -71,8 +71,8 @@ const ROUTES = ['/', '/work', '/work/music-plugins', '/work/breakthyrule-eden', 
   // 4. Old single-page anchors land on the homepage sections again.
   for (const id of ['websites', 'social', 'tools', 'sattari', 'agents', 'services', 'ai-video']) {
     await p.goto(`${BASE}/#${id}`, { waitUntil: 'load' });
-    await p.waitForTimeout(1200);
-    const inView = await p.evaluate((id) => { const r = document.getElementById(id)?.getBoundingClientRect(); return !!r && r.top < innerHeight && r.bottom > 0; }, id);
+    // Same-page hash changes smooth-scroll natively, which takes longer for far sections: wait for arrival.
+    const inView = await p.waitForFunction((id) => { const r = document.getElementById(id)?.getBoundingClientRect(); return !!r && r.top < innerHeight && r.bottom > 0 && r.top > -200; }, id, { timeout: 4000 }).then(() => true, () => false);
     ok(new URL(p.url()).pathname === '/' && inView, `/#${id} scrolls to the homepage section`);
   }
 

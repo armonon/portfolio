@@ -16,9 +16,10 @@ import { DeviceVideo, Kicker, LaptopFrame, LazyVideo, PhoneFrame, SectionHead, S
 import { EASE, bentoSpans } from "./lib";
 
 /*
- * Homepage, in order: Hero → Services & packages → skills marquee → showreel → 01 Selected work → 02 Evidence →
- * 03 Social & messaging → 04 Free tools → 05 Websites → 06 Sattari → 07 Music plugins → all-work band →
- * 08 AI video & art → 09 Local AI agents → 10 Expertise → 11 Services → 12 Process → 13 About. 14 Contact is rendered by App.
+ * Homepage, in order: Hero → 01 Music plugins → 02 Sattari Music → skills marquee → showreel →
+ * 03 Selected work → 04 Evidence → 05 Social & messaging → 06 Free tools → 07 Websites → all-work band →
+ * 08 AI video & art → 09 Local AI agents → 10 Expertise → Services & packages → 11 Services → 12 Process → 13 About.
+ * 14 Contact is rendered by App.
  */
 
 // Soft background glow. CSS keyframes on the compositor (no JS animation loop); paused for reduced motion.
@@ -63,7 +64,7 @@ function Evidence() {
         <div className="flex flex-col gap-6 pb-10 md:flex-row md:items-end md:justify-between">
           <div>
             <Kicker className="text-band-muted">
-              <span className="text-accent">02</span>
+              <span className="text-accent">04</span>
               <span className="mx-2 opacity-40">/</span>
               Evidence
             </Kicker>
@@ -450,7 +451,7 @@ function SelectedWork() {
     <section id="work" className="border-t border-line px-5 py-20 sm:px-8 md:py-28">
       <div className="mx-auto max-w-[1320px]">
         <SectionHead
-          n="01"
+          n="03"
           kicker="Selected work"
           title={
             <>
@@ -670,20 +671,20 @@ export default function Home({ scrollTo, onSelectPackage, openProject }: { scrol
   return (
     <>
       <Hero scrollTo={scrollTo} />
-      <Pricing onSelectPackage={onSelectPackage} />
+      <PluginsSection n="01" />
+      <SattariShowcase n="02" id="sattari" kicker="Case study · Sattari Music" onInquire={inquire} />
       <SkillsMarquee />
       <ShowreelSection />
       <SelectedWork />
       <Evidence />
-      <SocialSection n="03" />
-      <ToolboxSection n="04" as="h2" />
-      <WebsitesSection n="05" onInquire={inquire} />
-      <SattariShowcase n="06" id="sattari" kicker="Case study · Sattari" onInquire={inquire} />
-      <PluginsSection n="07" />
+      <SocialSection n="05" />
+      <ToolboxSection n="06" as="h2" />
+      <WebsitesSection n="07" onInquire={inquire} />
       <AllWorkBand />
       <FeaturedAdSection n="08" onOpenProject={openProject} onInquire={inquire} />
       <AgentsSection n="09" id="agents" onInquire={inquire} />
       <Expertise />
+      <Pricing onSelectPackage={onSelectPackage} />
       <ServicesList n="11" id="services" onOpenProject={openProject} onInquire={inquire} />
       <ProcessSection />
       <About />

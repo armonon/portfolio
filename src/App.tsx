@@ -350,8 +350,25 @@ function App() {
     let tries = 0;
     const attempt = () => {
       const el = document.getElementById(id);
-      if (el) el.scrollIntoView({ behavior: smooth && !window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "auto" });
-      else if (tries++ < 40) setTimeout(attempt, 50);
+      if (!el) {
+        if (tries++ < 40) setTimeout(attempt, 50);
+        return;
+      }
+      if (smooth && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        el.scrollIntoView({ behavior: "smooth" });
+        return;
+      }
+      // Direct links jump straight there ("auto" would inherit the page's CSS smooth scrolling),
+      // then re-align while images and fonts above settle, unless the visitor has scrolled since.
+      el.scrollIntoView({ behavior: "instant" as ScrollBehavior });
+      let expected = window.scrollY;
+      for (const delay of [400, 1200]) {
+        setTimeout(() => {
+          if (Math.abs(window.scrollY - expected) > 2) return;
+          el.scrollIntoView({ behavior: "instant" as ScrollBehavior });
+          expected = window.scrollY;
+        }, delay);
+      }
     };
     attempt();
   }, []);
