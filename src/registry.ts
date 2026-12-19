@@ -95,6 +95,20 @@ export const registry: Entry[] = [
   { id: "digital-human-mvp", name: "Digital Human", status: "prototype", family: "ai", type: "work", evidence: "'Working demo'; private repo." },
   { id: "sweet", name: "SWEET", status: "prototype", family: "creative", type: "work", source: `${GH}sweet-suite`, evidence: "README: Phase 0 renderer landed." },
 
+  // ── thecreatingco music plugins (Mac). All are free public downloads "while we test", so Public Beta. ──
+  { id: "retrovox", name: "RetroVox", status: "beta", family: "creative", type: "work", live: "https://retrovox-thecreatingco.netlify.app/", evidence: "Public test build 0.7.1 download." },
+  { id: "solfeggio-retuner", name: "Solfeggio Retuner", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/solfeggio-retuner/", evidence: "Free plugin and browser tool, listed as free while testing." },
+  { id: "auto-pitch-poly", name: "Auto Pitch + POLY", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/auto-pitch-poly/", aliases: ["Auto Pitch"], evidence: "Labelled public alpha (0.1.0-alpha.2)." },
+  { id: "vocal-engine", name: "Vocal Engine by Prem", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/vocal-engine/", aliases: ["Vocal Engine"], evidence: "Public test build 0.4.0." },
+  { id: "voxstack", name: "VOXSTACK", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/music/voxstack/", evidence: "Labelled beta, 0.9.2." },
+  { id: "mk-ultra", name: "MK Ultra", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/music/mk-ultra/", source: `${GH}mk-ultra`, evidence: "Labelled preview, 1.0.6, with matching source download." },
+  { id: "sub-conjurer", name: "Sub Conjurer", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/music/sub-conjurer/", evidence: "Labelled beta, 0.1.6." },
+  { id: "prem-emx-studio", name: "PREM EMX Studio", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/music/emx-studio/", evidence: "Free testing preview, 0.2.0." },
+  { id: "relay-steps", name: "Relay Steps", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/relay-steps/", evidence: "Public test build 0.5.0." },
+  { id: "freq", name: "FREQ", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/solfeggio-retuner/beats/", evidence: "New 3.0.0 download, free while testing." },
+  { id: "g-funk", name: "G Funk", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/music/g-funk/", evidence: "Free early release, 0.5.1." },
+  { id: "music-plugins", name: "Music plugins", status: "beta", family: "creative", type: "work", live: "https://thecreatingco.com/music/", aliases: ["thecreatingco music plugins"], evidence: "Collection page: every plugin free while testing." },
+
   // ── Client & brand work ──────────────────────────────────────────
   { id: "sattari", name: "Sattari Music", status: "live", family: "products", type: "client", live: "https://sattarimusic.com", source: `${GH}sattari-custom-site`, aliases: ["sattari-music", "sattarimusic.com"], evidence: "Production store with Stripe checkout." },
   { id: "sattari-ai-ad", name: "Sattari — AI Video Ad", status: "live", family: "creative", type: "client", evidence: "Delivered campaign video." },
