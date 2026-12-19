@@ -56,7 +56,7 @@ const navKeyFor = (route: string, section: string) => {
   if (route !== "/") return "";
   return (
     {
-      work: "work", evidence: "work", reel: "work", social: "work", tools: "work", websites: "work", sattari: "work", "ai-video": "work",
+      work: "work", evidence: "work", reel: "work", social: "work", tools: "work", websites: "work", sattari: "work", plugins: "work", "ai-video": "work",
       pricing: "services", agents: "services", expertise: "services", services: "services", process: "services",
       about: "about", contact: "contact"
     } as Record<string, string>
@@ -260,7 +260,7 @@ function ContactSection({ numbered, selectedPackage, onPackageChange }: { number
           <Kicker>
             {numbered && (
               <>
-                <span className="text-accent-ink">13</span>
+                <span className="text-accent-ink">14</span>
                 <span className="mx-2 text-line">/</span>
               </>
             )}
@@ -436,7 +436,7 @@ function App() {
     if (currentPage !== "home") return;
     const observer = new IntersectionObserver((entries) => entries.forEach((e) => e.isIntersecting && setActiveSection(e.target.id)), { rootMargin: "-30% 0px -60% 0px" });
     const t = setTimeout(() => {
-      ["hero", "pricing", "reel", "work", "evidence", "social", "tools", "websites", "sattari", "ai-video", "agents", "expertise", "services", "process", "about", "contact"].forEach((id) => {
+      ["hero", "pricing", "reel", "work", "evidence", "social", "tools", "websites", "sattari", "plugins", "ai-video", "agents", "expertise", "services", "process", "about", "contact"].forEach((id) => {
         const el = document.getElementById(id);
         if (el) observer.observe(el);
       });

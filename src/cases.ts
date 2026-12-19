@@ -1,5 +1,6 @@
 // Case-study pages at /work/:slug. Every clip and still here was recorded from the live product.
 import { fullApps, siteShowcases } from "./showcase";
+import { plugins } from "./plugins";
 
 export type Step = { image: string; label: string; caption?: string };
 export type Footage = { video: string; poster?: string; label: string; phone?: boolean };
@@ -298,6 +299,22 @@ export const caseStudies: CaseStudy[] = [
     features: ["Tempo and downbeat detection", "Beat-locked cuts", "GPU colour grading", "MP4 rendered in the browser"],
     built: ["WebGL", "Web Audio", "Beat detection", "Video pipeline"],
     platforms: "Web · Mac in development"
+  },
+  {
+    slug: "music-plugins",
+    title: "thecreatingco music plugins",
+    kind: "Audio plugins for Mac · AU · VST3",
+    group: "App",
+    summary:
+      "Eleven free audio plugins for Mac: vocal tuning and harmonies, a text-to-speech instrument, effects chains, a groovebox, a step sequencer, a patchable synth and tools for retuning and feel. Each is a real download from thecreatingco.com, free while we test.",
+    url: "https://thecreatingco.com/music/",
+    urlLabel: "Open thecreatingco.com/music",
+    hero: { image: "/photos/plugins/g-funk.webp" },
+    steps: plugins.map((p) => ({ image: p.image, label: p.name, caption: `${p.role}. ${p.body}${p.version ? ` Version ${p.version}` : ""} · ${p.formats}.` })),
+    footage: [],
+    features: plugins.map((p) => `${p.name}: ${p.role.charAt(0).toLowerCase()}${p.role.slice(1)}`),
+    built: ["Audio DSP", "Plugin UI design", "AU / VST3 / CLAP", "Mac installers", "Product pages"],
+    platforms: "macOS · Audio Unit · VST3"
   },
   {
     slug: "skybound",

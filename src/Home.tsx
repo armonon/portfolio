@@ -7,6 +7,7 @@ import { ToolboxSection } from "./pages/ToolsPage";
 import { AgentsSection, ServicesList } from "./pages/ServicesPage";
 import SattariShowcase from "./pages/SattariShowcase";
 import Pricing from "./PricingSection";
+import PluginsSection from "./PluginsSection";
 import { caseStudies, showreelChapters } from "./cases";
 import { engagementTypes, families, process } from "./services";
 import { appCounts, clientCount, entry } from "./registry";
@@ -16,8 +17,8 @@ import { EASE, bentoSpans } from "./lib";
 
 /*
  * Homepage, in order: Hero → Services & packages → skills marquee → showreel → 01 Selected work → 02 Evidence →
- * 03 Social & messaging → 04 Free tools → 05 Websites → 06 Sattari → all-work band → 07 AI video & art →
- * 08 Local AI agents → 09 Expertise → 10 Services → 11 Process → 12 About. 13 Contact is rendered by App.
+ * 03 Social & messaging → 04 Free tools → 05 Websites → 06 Sattari → 07 Music plugins → all-work band →
+ * 08 AI video & art → 09 Local AI agents → 10 Expertise → 11 Services → 12 Process → 13 About. 14 Contact is rendered by App.
  */
 
 // Soft background glow. CSS keyframes on the compositor (no JS animation loop); paused for reduced motion.
@@ -317,7 +318,7 @@ function ProcessSection() {
     <section id="process" className="border-t border-line px-5 py-20 sm:px-8 md:py-28">
       <div className="mx-auto max-w-[1320px]">
         <SectionHead
-          n="11"
+          n="12"
           kicker="Process"
           title={<>Clear steps, <span className="font-serif font-normal italic">visible</span> progress.</>}
           aside="You always know what's being built, what it costs and when it lands."
@@ -489,7 +490,7 @@ function Expertise() {
     <section id="expertise" className="px-5 py-20 sm:px-8 md:py-28">
       <div className="mx-auto max-w-[1320px]">
         <SectionHead
-          n="09"
+          n="10"
           kicker="Expertise"
           title={
             <>
@@ -544,7 +545,7 @@ function About() {
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
           <div>
             <Kicker>
-              <span className="text-accent-ink">12</span>
+              <span className="text-accent-ink">13</span>
               <span className="mx-2 text-line">/</span>
               About
             </Kicker>
@@ -678,11 +679,12 @@ export default function Home({ scrollTo, onSelectPackage, openProject }: { scrol
       <ToolboxSection n="04" as="h2" />
       <WebsitesSection n="05" onInquire={inquire} />
       <SattariShowcase n="06" id="sattari" kicker="Case study · Sattari" onInquire={inquire} />
+      <PluginsSection n="07" />
       <AllWorkBand />
-      <FeaturedAdSection n="07" onOpenProject={openProject} onInquire={inquire} />
-      <AgentsSection n="08" id="agents" onInquire={inquire} />
+      <FeaturedAdSection n="08" onOpenProject={openProject} onInquire={inquire} />
+      <AgentsSection n="09" id="agents" onInquire={inquire} />
       <Expertise />
-      <ServicesList n="10" id="services" onOpenProject={openProject} onInquire={inquire} />
+      <ServicesList n="11" id="services" onOpenProject={openProject} onInquire={inquire} />
       <ProcessSection />
       <About />
     </>

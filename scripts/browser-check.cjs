@@ -11,10 +11,10 @@ const blockPreviewToolbar = (ctx) => ctx.route(/app\.netlify\.com|cdn\.segment\.
 // Homepage sections, top to bottom, with the number each must show (null = unnumbered).
 const HOME = [
   ['hero', null], ['pricing', null], ['reel', null], ['work', '01'], ['evidence', '02'], ['social', '03'], ['tools', '04'],
-  ['websites', '05'], ['sattari', '06'], ['ai-video', '07'], ['agents', '08'], ['expertise', '09'], ['services', '10'],
-  ['process', '11'], ['about', '12'], ['contact', '13']
+  ['websites', '05'], ['sattari', '06'], ['plugins', '07'], ['ai-video', '08'], ['agents', '09'], ['expertise', '10'], ['services', '11'],
+  ['process', '12'], ['about', '13'], ['contact', '14']
 ];
-const ROUTES = ['/', '/work', '/work/breakthyrule-eden', '/work/sattari', '/work/skybound', '/work/synthesis', '/apps', '/tools', '/services', '/hire'];
+const ROUTES = ['/', '/work', '/work/music-plugins', '/work/breakthyrule-eden', '/work/sattari', '/work/skybound', '/work/synthesis', '/apps', '/tools', '/services', '/hire'];
 
 (async () => {
   const browser = await chromium.launch();
@@ -49,6 +49,8 @@ const ROUTES = ['/', '/work', '/work/breakthyrule-eden', '/work/sattari', '/work
   ok(await has('#websites', 'BREAKTHYRULE') && (await has('#websites', 'Synthesis')), 'Websites: BREAKTHYRULE Eden + Synthesis walkthroughs');
   ok(await p.locator('#sattari button[aria-pressed]').count() >= 3, 'Sattari: tabbed showcase');
   ok(await p.locator('section[aria-label="More work"] a[href="/work"]').count() === 1, 'All-work band');
+  ok(await p.locator('#plugins li').count() === 11, 'Music plugins: all 11 plugins');
+  ok(await p.locator('#plugins img[src^="/photos/plugins/"]').count() === 11, 'Music plugins: every plugin window image');
   ok(await has('#ai-video', 'generated'), 'AI video ad + art gallery');
   ok(await has('#agents', 'agent'), 'Local AI agents');
   ok(await p.locator('#services li button[aria-expanded]').count() >= 5, 'Services: full expandable list');
